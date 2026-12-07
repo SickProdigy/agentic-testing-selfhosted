@@ -6,3 +6,12 @@ __pycache__/
 llama.cpp/models/
 hermes-agent/state/
 hermes-agent/workspace/
+
+# Local model and training artifacts
+*.gguf
+*.safetensors
+*.pt
+*.pth
+*.ckpt
+adapter_model.bin
+pytorch_model*.bin
