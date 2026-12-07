@@ -1,0 +1,49 @@
+model:
+  provider: custom
+  base_url: http://llama-cpp:8080/v1
+  default: Qwen3.6-27B.i1-IQ3_S.gguf
+  # The local server accepts unauthenticated requests on the inference network.
+  api_key: local-only
+  context_length: 65536
+  max_tokens: 4096
+
+terminal:
+  backend: local
+  cwd: /workspace
+
+agent:
+  disabled_toolsets: [mcp-gitea]
+  max_turns: 60
+  environment_hint: >-
+    The current checkout is the selected project. Infer the upstream from its
+    Git remote. Use the configured Gitea tools for repository work. For a
+    contribution, open the issue upstream and publish tested changes from a
+    feature branch on your personal fork. Open the PR against the upstream
+    default branch. For a follow-up, update that same PR. Check its actual head,
+    report the tests you ran and provide its review URL.
+
+mcp_servers:
+  gitea:
+    enabled: true
+    url: http://gitea-mcp:8080/mcp
+
+plugins:
+  enabled: [gitea-focused, gitea-workspace]
+  entries:
+    gitea-focused:
+      settings:
+        allowed_upstream_repositories: &upstreams [owner/project]
+        public_url: &forge https://git.example.org
+        workspace_publication_only: true
+        require_linked_issue: true
+        explicit_reference_numbers: true
+        regression_socket: &socket /run/verified-publisher/check.sock
+    gitea-workspace:
+      settings:
+        workspace_root: /workspace
+        baseline_ref: REPLACE_WITH_FULL_BASELINE_SHA
+        allowed_upstream_repositories: *upstreams
+        public_url: *forge
+        allowed_paths: [project/bookcode.py, tests/test_bookcode.py]
+        explicit_object_ids: true
+        regression_socket: *socket

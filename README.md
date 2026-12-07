@@ -12,4 +12,4 @@ Can a local model take an ordinary coding request, fix the project, run its test
 
 Start with llama.cpp, then bring up Hermes. Each directory has its own Docker Compose project. The two projects share a Docker network named `agentic-testing-inference`. Hermes reaches llama.cpp by service name. A separate network connects Hermes to the Gitea MCP service.
 
-The Compose examples use public images and native Gitea tools. The scored runs also used a custom focused toolset and workspace publisher to verify the tested commit. The [Hermes guide](hermes-agent/README.md#differences-from-the-scored-profile) explains that difference before you compare your run times or handoffs with ours.
+Use the [focused Gitea profile](hermes-agent/focused/README.md) to publish a tested checkout and verify the PR handoff. For the broader P100 comparison, see the [28-configuration pass/fail matrix](testing/history/README.md) and [individual model breakdowns](testing/history/models/README.md).

@@ -1,0 +1,21 @@
+services:
+  hermes:
+    volumes:
+      - type: bind
+        source: ${FOCUSED_PLUGIN_DIR:-./focused}/gitea-focused
+        target: /opt/data/plugins/gitea-focused
+        read_only: true
+        bind:
+          create_host_path: false
+      - type: bind
+        source: ${FOCUSED_PLUGIN_DIR:-./focused}/gitea-workspace
+        target: /opt/data/plugins/gitea-workspace
+        read_only: true
+        bind:
+          create_host_path: false
+      - type: bind
+        source: ${PUBLISHER_SOCKET_DIR:?Set the host directory containing the checker socket}
+        target: /run/verified-publisher
+        read_only: true
+        bind:
+          create_host_path: false

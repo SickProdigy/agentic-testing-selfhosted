@@ -31,11 +31,11 @@ docker compose exec -T -u hermes -e HOME=/opt/data -w /workspace hermes \
 
 Use the [library repair prompts and grading procedure](../testing/README.md) for a write test. For a dependent request, add `--resume SESSION_ID` to the same command and pass the follow-up prompt. The model alias, endpoint and context are configured in `config.example.yaml`. The tested profile set `model.max_tokens` to 4,096. In a native gateway smoke test, generation exceeded a smaller value set in that field. For bounded tests, use the explicit wall-clock and turn limits in the grading procedure. The server separately sets its reasoning budget to 512 tokens.
 
-## Differences from the scored profile
+## Choose the Gitea tools
 
-The published example exposes the upstream MCP server's native tools for repository discovery, issues, forks, branches and PRs. It has no host port for the token-bearing MCP endpoint. Check the discovered method list with `hermes mcp test gitea`. Hermes prefixes tool names with the configured server name.
+The default Compose example exposes the upstream MCP server's native tools for repository discovery, issues, forks, branches and PRs. It has no host port for the token-bearing MCP endpoint. Check the discovered method list with `hermes mcp test gitea`. Hermes prefixes tool names with the configured server name.
 
-The measured runs enabled terminal, file, skills, focused Gitea tools v0.1.11 and a workspace publisher v0.1.6. Those custom plugins tied a tested local diff to the personal fork, checked the upstream PR head and rendered an owner handoff with the exact commit and test totals. The example uses the public native integration. A local Git commit created by Hermes therefore still needs a publication mechanism, and a model's final text alone cannot establish that any PR contains its tested code. Use an independent clone of the actual review head to verify delivery. [Observed handoffs](../testing/results.md).
+The scored December 7 runs used focused Gitea tools v0.1.11 and workspace publisher v0.1.6 with terminal, file and skills. The optional public profile includes portable versions of both plugins, the regression checker and the handoff renderer. Follow its setup to tie a local change to the actual tested PR head. The native profile above exercises a different tool surface. [Focused publisher setup](focused/README.md) · [Measured handoffs](../testing/results.md).
 
 For comparison, the historical actor used the following CLI options with those plugins installed. The checkout and server hostname below use the public example’s paths.
 

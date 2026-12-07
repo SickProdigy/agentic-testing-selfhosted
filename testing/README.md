@@ -2,6 +2,8 @@
 
 The library importer fixture asks for an ISBN validator repair, followed by a second change on the same PR. The prompts identify the desired behavior without naming Gitea or any tools. The grader lives outside the selected project. A plausible reply or a passing test in the agent's working directory is insufficient to score a delivery.
 
+For historical comparisons see the [matched P100 matrix and request timings](history/README.md) and [per-model evidence](history/models/README.md). To run this fixture with verified publication, use the [focused Hermes profile](../hermes-agent/focused/README.md).
+
 ## Prepare the baseline
 
 1. Create an empty disposable upstream on your Gitea instance and enable issues and pull requests. From the [seed directory](library-importer/seed), copy **only its contents** into a new checkout, commit them on `main` and push that baseline using the fixture owner's account. Record the commit SHA. Give the agent its own account for issues, a fork and the PR.

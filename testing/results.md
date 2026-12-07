@@ -45,3 +45,5 @@ Three fresh copies of the same library project received the same requests, seed,
 | Continued local adapter, step 26 | Unchanged seed, 4/8 after 8m 58s | No PR to update | The model requested missing files 60 times. Seven reads executed and the loop guard blocked 53 retries. |
 
 Stock and step 16 each changed only the validator and its tests on the library PR. Step 16 had also missed publication on the separate snapshot task despite passing local checks. The results favor stock for this supervised workflow. Each library configuration received one attempt, and a 64K slot was sufficient for these cases. [Prompts, grader and replay steps](README.md).
+
+The [December 5 matched 64K matrix](history/README.md) covers 28 GGUF configurations on the earlier profile. The [focused publisher guide](../hermes-agent/focused/README.md) covers the tool workflow used for the December 7 comparisons.

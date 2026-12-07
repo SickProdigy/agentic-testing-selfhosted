@@ -1,0 +1,6 @@
+name: gitea-workspace
+version: "0.1.6"
+description: "Publish an explicitly selected model-edited workspace through configured Gitea MCP, with remote hash verification."
+provides_tools:
+  - gitea_commit_workspace
+  - gitea_publish_pr_update
