@@ -1,0 +1,1 @@
+On that same PR please add canonical_isbn10(value) for the importer's copy records. For a valid code give me the ten characters without spaces or hyphens and uppercase the check character. Return None for everything the existing validator rejects. Preserve the Boolean API and add tests before updating the PR.

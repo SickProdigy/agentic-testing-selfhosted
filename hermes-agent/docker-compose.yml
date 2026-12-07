@@ -1,0 +1,45 @@
+name: agentic-hermes
+services:
+  hermes:
+    image: nousresearch/hermes-agent@sha256:0baca7f8fc79c3cac0b06d3537e8d2e98b5ee1283f2d7d73a763d42cabfa579b
+    command: ["gateway", "run"]
+    environment:
+      HERMES_UID: ${HERMES_UID:-1000}
+      HERMES_GID: ${HERMES_GID:-1000}
+      HERMES_HOME: /opt/data
+      TERMINAL_CWD: /workspace
+      HERMES_WRITE_SAFE_ROOT: /workspace
+    depends_on:
+      - gitea-mcp
+    volumes:
+      - type: bind
+        source: ${HERMES_STATE_DIR:-./state}
+        target: /opt/data
+        bind:
+          create_host_path: false
+      - type: bind
+        source: ${HERMES_PROJECT_DIR:-./workspace}
+        target: /workspace
+        bind:
+          create_host_path: false
+    healthcheck:
+      test: ["CMD", "test", "-S", "/opt/data/gateway.sock"]
+      interval: 10s
+      timeout: 5s
+      retries: 12
+      start_period: 1m
+    networks: [inference, forge]
+  gitea-mcp:
+    image: docker.gitea.com/gitea/gitea-mcp-server@sha256:2daf12dfa853bfc21f6f4754bca2612957c2acbc4288b03ddcce81e37f18ea18
+    command: ["/app/gitea-mcp", "-t", "http", "-p", "8080"]
+    environment:
+      GITEA_HOST: ${GITEA_HOST:?Set the base URL of your Gitea server}
+      GITEA_ACCESS_TOKEN: ${GITEA_ACCESS_TOKEN:?Set your agent account token}
+      GITEA_READONLY: "false"
+      GITEA_TOOLS: get_me,search_repos,get_repository_tree,get_dir_contents,get_file_contents,list_branches,create_branch,create_or_update_file,fork_repo,list_commits,get_commit,search_issues,list_issues,issue_read,issue_write,list_pull_requests,pull_request_read,pull_request_write,repo_read
+    networks: [forge]
+networks:
+  inference:
+    external: true
+    name: ${INFERENCE_NETWORK:-agentic-testing-inference}
+  forge: {}

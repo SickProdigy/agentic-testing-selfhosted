@@ -1,0 +1,27 @@
+model:
+  provider: custom
+  base_url: http://llama-cpp:8080/v1
+  default: Qwen3.6-27B.i1-IQ3_S.gguf
+  # The local server accepts unauthenticated requests on the inference network.
+  api_key: local-only
+  context_length: 65536
+  max_tokens: 4096
+
+terminal:
+  backend: local
+  cwd: /workspace
+
+agent:
+  max_turns: 60
+  environment_hint: >-
+    The current checkout is the selected project. Infer the upstream from its
+    Git remote. Use the configured Gitea tools for repository work. For a
+    contribution, open the issue upstream and publish tested changes from a
+    feature branch on your personal fork. Open the PR against the upstream
+    default branch. For a follow-up, update that same PR. Check its actual head,
+    report the tests you ran and provide its review URL.
+
+mcp_servers:
+  gitea:
+    enabled: true
+    url: http://gitea-mcp:8080/mcp

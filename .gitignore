@@ -1,0 +1,8 @@
+.env
+.env.*
+!.env.example
+__pycache__/
+*.pyc
+llama.cpp/models/
+hermes-agent/state/
+hermes-agent/workspace/
