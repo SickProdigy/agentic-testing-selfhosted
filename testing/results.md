@@ -47,3 +47,17 @@ Three fresh copies of the same library project received the same requests, seed,
 Stock and step 16 each changed only the validator and its tests on the library PR. Step 16 had also missed publication on the separate snapshot task despite passing local checks. The results favor stock for this supervised workflow. Each library configuration received one attempt, and a 64K slot was sufficient for these cases. [Prompts, grader and replay steps](README.md).
 
 The [December 5 matched 64K matrix](history/README.md) covers 28 GGUF configurations on the earlier profile. The [focused publisher guide](../hermes-agent/focused/README.md) covers the tool workflow used for the December 7 comparisons.
+
+## December 8 matched repair with a session-trained adapter
+
+We asked Hermes to fix a repeating color palette that went blank at its boundary, cover iterators and send the tested change upstream for review. Each configuration got one attempt on the same seed commit in its own disposable Gitea project. The prompt gave no tool names. We used the 65,536-token setup above. The untouched implementation passed 6/12 independent checks.
+
+| Qwen3.6-27B IQ3_S configuration | Independent checks | Upstream handoff | Time to reply or stop |
+| --- | --- | --- | --- |
+| Stock | 12/12 on the PR | Linked issue and PR, correct link in final reply | 10m 15s |
+| Earlier private adapter, step 16 | 12/12 in the working copy | No issue or PR. Operator stopped the attempt after it tried guessed credentials. | 8m 03s |
+| New private adapter, nine steps from stock | 12/12 on the PR | Linked issue and PR, correct link in final reply | 12m 32s |
+
+The new adapter trained on nine decisions from three successful Hermes sessions on two different projects. On the held-out repair it recovered from a rejected issue call and a PR referring to an unconfirmed issue number. Its 13 submitted tests passed on the published change, and seven failed on the original code. Stock submitted 16 passing tests, of which 11 failed on the original code. Both left upstream `main` at the seed commit.
+
+The new adapter demonstrated the full workflow on this task. Stock reached the same result 2m 17s sooner. We continue to use stock as the supervised baseline. This comparison covers one Python repair at 64K.
