@@ -20,3 +20,7 @@ The operator fetched each published head, checked the upstream issue link and fo
 Startup through grading used a 16 GiB Docker reservation, a 24 GiB host limit and disabled container swap. The resource logger read the cgroup memory peak (including file cache) and sampled anonymous memory and GPU memory about every ten seconds. Sampled container swap stayed at zero. Earlier batching-trial RAM values cover the graded requests only. One fresh attempt per model on each project measures observed delivery and timing; no hosted Codex control was run.
 
 [Model comparison and memory measurements](../README.md#multi-file-cli-repair)
+
+## Same model across harnesses
+
+On this seed and Qwen4 checkpoint, focused Hermes delivered both passing revisions in **10m 39s**, and OpenCode 2.5.0 delivered both in **14m 22s**. Both linked the upstream issue and returned the correct PR link twice. OpenHands agent-server 1.19.1-python passed the independent initial checks locally and opened the issue, but its replacement repository lacked a fork relationship. It finished in **15m 58s** with zero upstream PRs. This compares the configured harnesses, one attempt each. The repeatable runner and cross-harness results live in the companion repository named `llm-harness-testing`.
