@@ -2,9 +2,20 @@
 
 The goal is a self-hosted coding agent I can work with the way I use Codex or Claude. I want to describe a feature or bug once, leave the agent working, and come back to a change I can review. It should find its way around the repository, choose the right tools, fix problems it discovers while testing, and carry a follow-up request through to the same pull request without needing each step spelled out.
 
-We test that workflow with Hermes Agent and models served by llama.cpp on a single 16 GiB Tesla P100. In the trial below, each agent gets a project checkout, a bug report and access to a disposable Gitea forge. We grade two commits independently: the fix it publishes from its fork and the update it makes when the requirements change.
+We test that workflow with Hermes Agent and models served by llama.cpp on a single 16 GiB Tesla P100. In the trials below, each agent gets a project checkout, a bug report and access to a disposable Gitea forge. We grade two commits independently: the fix it publishes from its fork and the update it makes when the requirements change.
 
-[Latest four-model comparison](#results-from-the-two-turn-coding-trial) · [Original 28 tested configurations](#original-28-tested-configurations) · [Model-by-model history, including earlier trials](testing/history/models/README.md)
+[Multi-file CLI repair](#multi-file-cli-repair) · [Four-model batching comparison](#results-from-the-two-turn-coding-trial) · [Original 28 tested configurations](#original-28-tested-configurations) · [Model-by-model history, including earlier trials](testing/history/models/README.md)
+
+## Multi-file CLI repair
+
+**Qwen4 is our current first choice for supervised Python repairs.** It passed both requests on two distinct projects and finished fastest in both comparisons. Glimmer passed both projects too. In this second trial the CLI read a JSON setting but the worker ignored it. Each agent fixed that bug, added tests, opened an upstream issue and sent a fork PR. On the second turn each added a command-line override to the same PR. Both preserved the original Python caller and passed independent checks on the published commits.
+
+| Model at 64K | Initial PR | Follow-up | Total graded time | Peak host RAM incl. load | Peak anonymous RAM sampled | Peak VRAM sampled |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Qwen4-35B-A3B UD-IQ2_XXS | Pass · 5m 35s | Pass · 5m 04s | 10m 39s | 12.01 GiB | 2.57 GiB | 11,652 MiB |
+| Muse Glimmer 1.5 30B UD-IQ3_XXS | Pass · 11m 40s | Pass · 10m 06s | 21m 46s | 11.95 GiB | 1.20 GiB | 12,840 MiB |
+
+Both stayed within the preferred 16 GiB host budget, including charged file cache, with a 24 GiB container ceiling. These times exclude model startup. Broader language coverage, long-running work and a matched Codex trial remain open. [Requests, independent checks and PR revisions](testing/worker-limit.md)
 
 ## Results from the two-turn coding trial
 
@@ -21,7 +32,7 @@ We test that workflow with Hermes Agent and models served by llama.cpp on a sing
 
 The bug merged records for the same destination even when another destination came between them. The first request was to preserve those boundaries and input order. The follow-up added a batch-size limit. All four agents opened a linked fork PR and updated it. Qwen3.6 changed the public function’s return type and adjusted the tests to accept it. Its submitted tests passed both times, but independent checks caught the broken contract. [Read the requests, grading procedure and commit-level results](testing/publish-batches.md).
 
-**What to take away:** Qwen4 and Glimmer are the first two we’d compare on a fresh multi-file repair. This trial used a focused Hermes tool profile, and the runs span different llama.cpp builds. The timings describe these setups on this task. Qwen3.6 remains the documented setup below and passed three other Python repairs. [Earlier repairs and JavaScript results](testing/results.md) · [Historical 28-configuration matrix](testing/history/README.md)
+**What to take away:** Qwen4 and Glimmer advanced to the multi-file CLI repair above. This trial used a focused Hermes tool profile, and the runs span different llama.cpp builds. The timings describe these setups on this task. Qwen3.6 remains the documented setup below and passed three other Python repairs. [Earlier repairs and JavaScript results](testing/results.md) · [Historical 28-configuration matrix](testing/history/README.md)
 
 ## Original 28 tested configurations
 
