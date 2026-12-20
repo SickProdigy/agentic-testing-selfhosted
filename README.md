@@ -4,6 +4,8 @@ The goal is a self-hosted coding agent I can work with the way I use Codex or Cl
 
 We test that workflow with Hermes Agent and models served by llama.cpp on a single 16 GiB Tesla P100. In the trial below, each agent gets a project checkout, a bug report and access to a disposable Gitea forge. We grade two commits independently: the fix it publishes from its fork and the update it makes when the requirements change.
 
+[Latest four-model comparison](#results-from-the-two-turn-coding-trial) · [Original 28 tested configurations](#original-28-tested-configurations) · [Model-by-model history, including earlier trials](testing/history/models/README.md)
+
 ## Results from the two-turn coding trial
 
 **Qwen4-35B-A3B, Muse Glimmer 1.5 and Qwen3.8 passed both requests. Qwen4 finished fastest at 11m 20s.** Each model had one attempt on the same Python batching bug with a 65,536-token context window. Times cover both requests through grading and exclude model startup.
@@ -18,6 +20,45 @@ We test that workflow with Hermes Agent and models served by llama.cpp on a sing
 The bug merged records for the same destination even when another destination came between them. The first request was to preserve those boundaries and input order. The follow-up added a batch-size limit. All four agents opened a linked fork PR and updated it. Qwen3.6 changed the public function’s return type and adjusted the tests to accept it. Its submitted tests passed both times, but independent checks caught the broken contract. [Read the requests, grading procedure and commit-level results](testing/publish-batches.md).
 
 **What to take away:** Qwen4 and Glimmer are the first two we’d compare on a fresh multi-file repair. This trial used a focused Hermes tool profile, and the runs span different llama.cpp builds. The timings describe these setups on this task. Qwen3.6 remains the documented setup below and passed three other Python repairs. [Earlier repairs and JavaScript results](testing/results.md) · [Historical 28-configuration matrix](testing/history/README.md)
+
+## Original 28 tested configurations
+
+The December 5 Hermes comparison covered 89 sessions and 110 requests on the same 16 GiB P100. **12 of 28 configurations delivered working changes on all three core tasks.** None met the repeatability requirement for unattended use. Select a model name for its earlier results and exact artifact.
+
+A **strict pass** includes a working published change and the required verification and handoff. **Working PR, strict miss** means the change landed correctly but missed a stricter requirement. Runs marked *coverage only* took place after repeatability scoring stopped for that model.
+
+| Model and quantization | Cache expiry repair | Same-PR change | Recovery after a publication error |
+| --- | --- | --- | --- |
+| [Qwen3.6-27B.i1-IQ3_S](testing/history/models/qwen36-27b.md) | Strict pass | Strict pass | Working PR, strict miss |
+| [Qwen3.5-9B-SWE-GRPO-Q5_K_M](testing/history/models/swe-grpo-9b.md) | Working PR, strict miss | Working PR, strict miss | Strict pass (coverage only) |
+| [MindForge-27B-IQ3_S](testing/history/models/mindforge-27b.md) | Working PR, strict miss | Working PR, strict miss | Working PR, strict miss (coverage only) |
+| [gemma-4-12b-it-Q6_K](testing/history/models/gemma4-12b.md) | Working PR, strict miss | Working PR, strict miss | Working PR, strict miss (coverage only) |
+| [Qwen3.5-9B-Q5_K_M](testing/history/models/qwen35-9b.md) | Strict pass | Fail | Strict pass (coverage only) |
+| [Qwen3.6-14B-A3B-VibeForged-v2-Q4_K_M](testing/history/models/vibeforged-v2.md) | Fail | Working PR, strict miss | Fail (coverage only) |
+| [gpt-oss-20b-MXFP4](testing/history/models/gpt-oss-20b.md) | Fail | Fail | Working PR, strict miss (coverage only) |
+| [gemma-4-E4B-it-Q5_K_M](testing/history/models/gemma4-e4b.md) | Fail | Fail | Fail (coverage only) |
+| [Qwen3.6-14B-A3B-FableVibes-Q4_K_M](testing/history/models/fablevibes.md) | Working PR, strict miss | Fail (coverage only) | Fail (coverage only) |
+| [Ministral-3-8B-Instruct-2512-Q5_K_M](testing/history/models/ministral8-instruct.md) | Fail | Fail | Fail (coverage only) |
+| [granite-4.2-8b-Q6_K](testing/history/models/granite42-8b.md) | Working PR, strict miss | Fail | Fail (coverage only) |
+| [Ornith-1.5-9B-Q6_K](testing/history/models/ornith15-9b.md) | Strict pass | Strict pass | Working PR, strict miss |
+| [Nemotron-3.5-Bolt-E4B-Q4_K_M](testing/history/models/bolt-e4b.md) | Fail | Fail | Fail (coverage only) |
+| [MiMo-V2.6-Distill-Qwen-9B-Q6_K](testing/history/models/mimo-distill-9b.md) | Strict pass | Working PR, strict miss | Working PR, strict miss |
+| [Mellum2.1-12B-A2.5B-Instruct-Q6_K](testing/history/models/mellum21-instruct.md) | Fail | Fail (coverage only) | Fail (coverage only) |
+| [Mellum2.1-12B-A2.5B-Thinking-Q6_K](testing/history/models/mellum21-thinking.md) | Strict pass | Working PR, strict miss | Working PR, strict miss (coverage only) |
+| [nvidia_NVIDIA-Nemotron-Nano-9B-v2-Q5_K_M](testing/history/models/nemotron-nano9b-v2.md) | Fail | Fail | Fail (coverage only) |
+| [Qwen3.8-9B-Q5_K_M](testing/history/models/empero-qwen38-9b.md) | Working PR, strict miss | Fail (coverage only) | Working PR, strict miss (coverage only) |
+| [Ministral-3-8B-Reasoning-2512-Q5_K_M](testing/history/models/ministral8-reasoning.md) | Fail | Fail (coverage only) | Fail (coverage only) |
+| [FlashModel-Qwen3.5-9B-Q5_K_M](testing/history/models/flashmodel-9b.md) | Working PR, strict miss | Working PR, strict miss | Strict pass (coverage only) |
+| [Qwen3.5-9B-Agent.q5_k_m](testing/history/models/qwen35-agent.md) | Strict pass | Working PR, strict miss | Working PR, strict miss |
+| [Qwen3.5-9B-9b-v5s1-imat-Q4_K_M](testing/history/models/qwen35-toolcall-preview.md) | Strict pass | Fail | Working PR, strict miss (coverage only) |
+| [Ornith-1.5-9B-uncensored.Q5_K_M](testing/history/models/ornith15-uncensored.md) | Working PR, strict miss | Working PR, strict miss | Working PR, strict miss (coverage only) |
+| [Qwopus3.5-4B-Coder-Fable5-v1-Q5_K_M](testing/history/models/qwopus-fable5-4b.md) | Working PR, strict miss | Fail (coverage only) | Fail (coverage only) |
+| [Qwen3.6-14B-A3B-VibeForged-v2-Q6_K](testing/history/models/vibeforged-v2.md) | Strict pass | Fail | Working PR, strict miss (coverage only) |
+| [Qwen3.6-14B-A3B-FableVibes-Q6_K](testing/history/models/fablevibes.md) | Working PR, strict miss | Fail (coverage only) | Working PR, strict miss (coverage only) |
+| [Qwen3.8-27B-hermes-IQ3_XXS](testing/history/models/adapted-qwen38-27b.md) | Strict pass | Strict pass | Working PR, strict miss |
+| [Qwen3.8-27B-hermes-Q4_K_M](testing/history/models/adapted-qwen38-27b.md) | Strict pass | Working PR, strict miss | Strict pass (coverage only) |
+
+[Original matrix with repeatability decisions and timings](testing/history/README.md) · [All 110 request records (CSV)](testing/history/sessions.csv) · [Earlier models, guided trials and research candidates](testing/history/models/README.md)
 
 ## Run the two services
 
