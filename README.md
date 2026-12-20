@@ -1,8 +1,10 @@
-# Can a self-hosted coding agent deliver a working pull request?
+# Self-hosted coding agent trials
 
-We give a local model a bug report, a project checkout and access to a disposable Gitea forge. Through Hermes Agent, it can edit files, run tests, open an upstream issue and send a pull request from its own fork. Then we ask for a change to that same PR. We fetch the commits it actually published and run independent checks against them. The setup uses llama.cpp and one 16 GiB Tesla P100.
+The goal is a self-hosted coding agent I can work with the way I use Codex or Claude. I want to describe a feature or bug once, leave the agent working, and come back to a change I can review. It should find its way around the repository, choose the right tools, fix problems it discovers while testing, and carry a follow-up request through to the same pull request without needing each step spelled out.
 
-## Which models finished the job?
+We test that workflow with Hermes Agent and models served by llama.cpp on a single 16 GiB Tesla P100. In the trial below, each agent gets a project checkout, a bug report and access to a disposable Gitea forge. We grade two commits independently: the fix it publishes from its fork and the update it makes when the requirements change.
+
+## Results from the two-turn coding trial
 
 **Qwen4-35B-A3B, Muse Glimmer 1.5 and Qwen3.8 passed both requests. Qwen4 finished fastest at 11m 20s.** Each model had one attempt on the same Python batching bug with a 65,536-token context window. Times cover both requests through grading and exclude model startup.
 
