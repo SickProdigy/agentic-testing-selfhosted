@@ -17,6 +17,8 @@ We test that workflow with Hermes Agent and models served by llama.cpp on a sing
 | Qwen3.8-27B · IQ3_S | 3/3 | 7/7 | 29m 03s |
 | Qwen3.6-27B · IQ3_S | 0/3 | 2/7 | 29m 41s |
 
+**Qwen4 used the P100 and system RAM.** Its two GGUF shards total 21.8 GiB on disk. With a 65,536-token slot, GPU memory use at readiness was 11,576 MiB. The run log also shows an attention operation assigned to the CPU. Peak host RAM and the exact weight split were unmeasured. Qwen4 activates about 3B parameters per token in its 35B mixture-of-experts model, which helps explain how a model larger than VRAM can still generate quickly. The 11m 20s includes both rounds of editing, testing and PR handoff. [Qwen4 architecture](https://huggingface.co/Qwen/Qwen4-35B-A3B#model-overview)
+
 The bug merged records for the same destination even when another destination came between them. The first request was to preserve those boundaries and input order. The follow-up added a batch-size limit. All four agents opened a linked fork PR and updated it. Qwen3.6 changed the public function’s return type and adjusted the tests to accept it. Its submitted tests passed both times, but independent checks caught the broken contract. [Read the requests, grading procedure and commit-level results](testing/publish-batches.md).
 
 **What to take away:** Qwen4 and Glimmer are the first two we’d compare on a fresh multi-file repair. This trial used a focused Hermes tool profile, and the runs span different llama.cpp builds. The timings describe these setups on this task. Qwen3.6 remains the documented setup below and passed three other Python repairs. [Earlier repairs and JavaScript results](testing/results.md) · [Historical 28-configuration matrix](testing/history/README.md)
