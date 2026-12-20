@@ -22,3 +22,9 @@ For each request, the runner fetched the published PR head and ran the project s
 | Qwen3.6 | `7c45157d` | 0/3 · 8/8 | `22b3680b` | 2/7 · 22/22 |
 
 Project test counts vary because the agents added their own regression tests. Each published revision faced the same independent checks for its phase. [Model quantizations and elapsed times](../README.md#results-from-the-two-turn-coding-trial)
+
+## Memory and timing for repeat runs
+
+Run the coding task with the model loaded and the host page cache under normal operating conditions. Measure cold-start load time separately when startup is the question. Clearing the shared host cache would also disturb unrelated services, and loading the GGUF can immediately repopulate it.
+
+Capture the llama.cpp startup report for layer placement and CPU/GPU model, KV-cache and compute buffer sizes. During the task, sample GPU memory plus container total memory, anonymous RSS, file cache and swap. Record memory pressure or repeated disk reads if a trial slows down. Distinguish configured buffer sizes from resident pages. Compare time to a passing published PR across fresh tasks; a mixed CPU/GPU configuration can qualify on the same correctness criteria.

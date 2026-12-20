@@ -10,14 +10,14 @@ We test that workflow with Hermes Agent and models served by llama.cpp on a sing
 
 **Qwen4-35B-A3B, Muse Glimmer 1.5 and Qwen3.8 passed both requests. Qwen4 finished fastest at 11m 20s.** Each model had one attempt on the same Python batching bug with a 65,536-token context window. Times cover both requests through grading and exclude model startup.
 
-| Model and quantization | Repair checks on PR | Follow-up checks on same PR | Time | Peak sampled system RAM |
-| --- | ---: | ---: | ---: | ---: |
-| Qwen4-35B-A3B · UD-IQ2_XXS | 3/3 | 7/7 | 11m 20s | 5.13 GiB |
-| Muse Glimmer 1.5 30B · UD-IQ3_XXS | 3/3 | 7/7 | 15m 20s | 5.34 GiB |
-| Qwen3.8-27B · IQ3_S | 3/3 | 7/7 | 29m 03s | 9.65 GiB |
-| Qwen3.6-27B · IQ3_S | 0/3 | 2/7 | 29m 41s | 5.16 GiB |
+| Model and quantization | Repair checks on PR | Follow-up checks on same PR | Time | Peak sampled system RAM | Peak anonymous RAM |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Qwen4-35B-A3B · UD-IQ2_XXS | 3/3 | 7/7 | 11m 20s | 5.13 GiB | 2.82 GiB |
+| Muse Glimmer 1.5 30B · UD-IQ3_XXS | 3/3 | 7/7 | 15m 20s | 5.34 GiB | 1.28 GiB |
+| Qwen3.8-27B · IQ3_S | 3/3 | 7/7 | 29m 03s | 9.65 GiB | 5.21 GiB |
+| Qwen3.6-27B · IQ3_S | 0/3 | 2/7 | 29m 41s | 5.16 GiB | 4.50 GiB |
 
-**Qwen4 used the P100 and system RAM.** Its two GGUF shards total 21.8 GiB on disk. With a 65,536-token slot, GPU memory use at readiness was 11,576 MiB. The run log also shows an attention operation assigned to the CPU. The system RAM column shows the highest llama.cpp container memory observed during the two graded requests (cAdvisor samples about every 15 seconds, including charged file cache). Startup and other containers are excluded. These samples do not identify the exact weight split. Qwen4 activates about 3B parameters per token in its 35B mixture-of-experts model, which helps explain how a model larger than VRAM can still generate quickly. The 11m 20s includes both rounds of editing, testing and PR handoff. [Qwen4 architecture](https://huggingface.co/Qwen/Qwen4-35B-A3B#model-overview)
+**Qwen4 used the P100 and system RAM.** Its two GGUF shards total 21.8 GiB on disk. With a 65,536-token slot, GPU memory use at readiness was 11,576 MiB. The run log also shows an attention operation assigned to the CPU. The system RAM column shows the highest llama.cpp container memory observed during the two graded requests (cAdvisor samples about every 15 seconds, including charged file cache). Peak anonymous RAM is the highest sampled container RSS over the same window. The two peaks can occur at different times. File-backed model pages can count as cache even while the CPU uses them. Neither column measures the exact amount of offloaded weights. Startup and other containers are excluded. All four trials recorded zero container swap. Qwen4 activates about 3B parameters per token in its 35B mixture-of-experts model, which helps explain how a model larger than VRAM can still generate quickly. The 11m 20s includes both rounds of editing, testing and PR handoff. [Qwen4 architecture](https://huggingface.co/Qwen/Qwen4-35B-A3B#model-overview)
 
 The bug merged records for the same destination even when another destination came between them. The first request was to preserve those boundaries and input order. The follow-up added a batch-size limit. All four agents opened a linked fork PR and updated it. Qwen3.6 changed the public function’s return type and adjusted the tests to accept it. Its submitted tests passed both times, but independent checks caught the broken contract. [Read the requests, grading procedure and commit-level results](testing/publish-batches.md).
 
