@@ -1,6 +1,21 @@
-# Agentic testing on self-hosted hardware
+# Can a self-hosted coding agent deliver a working pull request?
 
-Can a local model take an ordinary coding request, fix the project, run its tests and leave a pull request you can review? On a single 16 GiB Tesla P100, stock Qwen3.6-27B IQ3_S with Hermes delivered three Python repairs and both requested updates to existing Gitea PRs. A separate JavaScript build exposed a limit worth checking before a merge. [Results, timings and model comparisons](testing/results.md).
+We give a local model a bug report, a project checkout and access to a disposable Gitea forge. Through Hermes Agent, it can edit files, run tests, open an upstream issue and send a pull request from its own fork. Then we ask for a change to that same PR. We fetch the commits it actually published and run independent checks against them. The setup uses llama.cpp and one 16 GiB Tesla P100.
+
+## Which models finished the job?
+
+**Qwen4-35B-A3B, Muse Glimmer 1.5 and Qwen3.8 passed both requests. Qwen4 finished fastest at 11m 20s.** Each model had one attempt on the same Python batching bug with a 65,536-token context window. Times cover both requests through grading and exclude model startup.
+
+| Model and quantization | Repair checks on PR | Follow-up checks on same PR | Time |
+| --- | ---: | ---: | ---: |
+| Qwen4-35B-A3B · UD-IQ2_XXS | 3/3 | 7/7 | 11m 20s |
+| Muse Glimmer 1.5 30B · UD-IQ3_XXS | 3/3 | 7/7 | 15m 20s |
+| Qwen3.8-27B · IQ3_S | 3/3 | 7/7 | 29m 03s |
+| Qwen3.6-27B · IQ3_S | 0/3 | 2/7 | 29m 41s |
+
+The bug merged records for the same destination even when another destination came between them. The first request was to preserve those boundaries and input order. The follow-up added a batch-size limit. All four agents opened a linked fork PR and updated it. Qwen3.6 changed the public function’s return type and adjusted the tests to accept it. Its submitted tests passed both times, but independent checks caught the broken contract. [Task and grading procedure](https://github.com/SickProdigy/llm-harness-testing/tree/bb07210a8d75009a1f9b6b65a32aa8d3e36faa99/fixtures/publish-batches) · [Run results and published commit IDs](https://github.com/SickProdigy/llm-harness-testing/blob/bb07210a8d75009a1f9b6b65a32aa8d3e36faa99/results.md)
+
+**What to take away:** Qwen4 and Glimmer are the first two we’d compare on a fresh multi-file repair. This trial used a focused Hermes tool profile, and the runs span different llama.cpp builds. The timings describe these setups on this task. Qwen3.6 remains the documented setup below and passed three other Python repairs. [Earlier repairs and JavaScript results](testing/results.md) · [Historical 28-configuration matrix](testing/history/README.md)
 
 ## Run the two services
 
