@@ -17,6 +17,8 @@ We test that workflow with Hermes Agent and models served by llama.cpp on a sing
 
 Both stayed within the preferred 16 GiB host budget, including charged file cache, with a 24 GiB container ceiling. These times exclude model startup. Broader language coverage, long-running work and a matched Codex trial remain open. [Requests, independent checks and PR revisions](testing/worker-limit.md)
 
+A later [focused Hermes repeat](testing/worker-limit.md#backend-comparison) tested three Qwen4 quantizations on the same repair. All passed. IQ2_XXS used the least sampled VRAM and finished in 9m 29s with ordinary decoding. Built-in speculative decoding took 9m 18s.
+
 ## Results from the two-turn coding trial
 
 **Qwen4-35B-A3B, Muse Glimmer 1.5 and Qwen3.8 passed both requests. Qwen4 finished fastest at 11m 20s.** Each model had one attempt on the same Python batching bug with a 65,536-token context window. Times cover both requests through grading and exclude model startup.
