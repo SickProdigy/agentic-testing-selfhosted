@@ -4,6 +4,18 @@ The library importer fixture asks for an ISBN validator repair, followed by a se
 
 For historical comparisons see the [matched P100 matrix and request timings](history/README.md) and [per-model evidence](history/models/README.md). To run this fixture with verified publication, use the [focused Hermes profile](../hermes-agent/focused/README.md).
 
+## Compare worker-limit runs
+
+The [worker-limit repair](worker-limit.md) exercises a JSON setting, its Python caller and a follow-up CLI override. Each row below describes a separate comparison. The library importer instructions that follow exercise a different task.
+
+| Comparison | What changed | Qwen4 reference time for both turns |
+| --- | --- | --- |
+| [Model selection](worker-limit.md) | Qwen4 versus Glimmer with focused Hermes | 10m 39s |
+| [Harness selection](/SickProdigy/llm-harness-testing) | Focused Hermes versus OpenCode and OpenHands with Qwen4 | 10m 39s, the same Hermes run on `25903043` as above |
+| [Backend settings](/SickProdigy/llm-backend-testing) | Decoding, reasoning budget and quantization with focused Hermes on a fresh source-only seed `0c72d814` | 9m 29s ordinary IQ2_XXS and 9m 18s with MTP |
+
+Count the shared Hermes result once. Use 9m 29s as the control for speculative decoding. Comparing 9m 18s with 10m 39s would mix runs from different starting commits. Each setting had one attempt. For new results, record the seed commit, tool profile, model revision, server build, context, timing boundaries and both graded PR heads.
+
 ## Prepare the baseline
 
 1. Create an empty disposable upstream on your Gitea instance and enable issues and pull requests. From the [seed directory](library-importer/seed), copy **only its contents** into a new checkout, commit them on `main` and push that baseline using the fixture owner's account. Record the commit SHA. Give the agent its own account for issues, a fork and the PR.

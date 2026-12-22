@@ -6,9 +6,22 @@ We test that workflow with Hermes Agent and models served by llama.cpp on a sing
 
 [Multi-file CLI repair](#multi-file-cli-repair) · [Four-model batching comparison](#results-from-the-two-turn-coding-trial) · [Original 28 tested configurations](#original-28-tested-configurations) · [Model-by-model history, including earlier trials](testing/history/models/README.md)
 
+**Start with Qwen4-35B-A3B UD-IQ2_XXS for the fastest verified Python repairs so far.** We used focused Hermes, llama.cpp, a 65,536-token slot and a 512-token reasoning budget for the worker-limit comparison. The [Compose walkthrough](#run-the-two-services) still uses Qwen3.6-27B IQ3_S, the earlier baseline. The two setups use different model files and server builds.
+
+## Find the right experiment
+
+| What you want to compare | Where to start | What to look for |
+| --- | --- | --- |
+| Models on the same task | [Batching repair](testing/publish-batches.md) and [worker configuration](testing/worker-limit.md) | Which published fixes survived a change in requirements? |
+| Agents using the same model | [llm-harness-testing](/SickProdigy/llm-harness-testing) → `results.md` | Hermes and OpenCode delivered both revisions. OpenHands passed locally but never delivered a PR. |
+| Serving speed and memory | [llm-backend-testing](/SickProdigy/llm-backend-testing) → `p100.md` | Compare quantization, CPU placement, speculative decoding and actual context used. |
+| Stock versus fine-tuned models | [llm-training-testing](/SickProdigy/llm-training-testing) | Compare the held-out PR results before trying the synthetic training pipeline. |
+
+The worker-limit task appears in three projects. The [trial guide](testing/README.md#compare-worker-limit-runs) explains which timings belong together.
+
 ## Multi-file CLI repair
 
-**Qwen4 is our current first choice for supervised Python repairs.** It passed both requests on two distinct projects and finished fastest in both comparisons. Glimmer passed both projects too. In this second trial the CLI read a JSON setting but the worker ignored it. Each agent fixed that bug, added tests, opened an upstream issue and sent a fork PR. On the second turn each added a command-line override to the same PR. Both preserved the original Python caller and passed independent checks on the published commits.
+Qwen4 passed both requests on two distinct projects and finished fastest in both comparisons. Glimmer passed both projects too. In this second trial the CLI read a JSON setting but the worker ignored it. Each agent fixed that bug, added tests, opened an upstream issue and sent a fork PR. On the second turn each added a command-line override to the same PR. Both preserved the original Python caller and passed independent checks on the published commits.
 
 | Model at 64K | Initial PR | Follow-up | Total graded time | Peak host RAM incl. load | Peak anonymous RAM sampled | Peak VRAM sampled |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -79,7 +92,7 @@ A **strict pass** includes a working published change and the required verificat
 
 | Directory | What you run |
 | --- | --- |
-| [llama.cpp](llama.cpp/README.md) | Download the pinned 11.57 GiB GGUF and serve its OpenAI-compatible API with a 64K slot. |
+| [llama.cpp](llama.cpp/README.md) | Download the pinned 11.57 GiB Qwen3.6-27B IQ3_S GGUF and serve its OpenAI-compatible API with a 64K slot. |
 | [hermes-agent](hermes-agent/README.md) | Point Hermes at that API, mount one project checkout and connect its Gitea MCP server to your own forge. |
 | [testing](testing/README.md) | Run a two-request library repair, independently grade both PR heads and reproduce the grader controls. |
 

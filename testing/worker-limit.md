@@ -23,7 +23,7 @@ Startup through grading used a 16 GiB Docker reservation, a 24 GiB host limit an
 
 ## Same model across harnesses
 
-On this seed and Qwen4 checkpoint, focused Hermes delivered both passing revisions in **10m 39s**, and OpenCode 2.5.0 delivered both in **14m 22s**. Both linked the upstream issue and returned the correct PR link twice. OpenHands agent-server 1.19.1-python passed the independent initial checks locally and opened the issue, but its replacement repository lacked a fork relationship. It finished in **15m 58s** with zero upstream PRs. This compares the configured harnesses, one attempt each. The repeatable runner and cross-harness results live in the companion repository named `llm-harness-testing`.
+On this seed and Qwen4 checkpoint, focused Hermes delivered both passing revisions in **10m 39s**, and OpenCode 2.5.0 delivered both in **14m 22s**. Both linked the upstream issue and returned the correct PR link twice. OpenHands agent-server 1.19.1-python passed the independent initial checks locally and opened the issue, but its replacement repository lacked a fork relationship. It finished in **15m 58s** with zero upstream PRs. This compares the configured harnesses, one attempt each. The repeatable runner and cross-harness results live in [llm-harness-testing](/SickProdigy/llm-harness-testing) under `trials/` and `results.md`.
 
 ## Backend comparison
 
@@ -39,4 +39,4 @@ The December 21 focused Hermes runs used seed `0c72d814`, which has the same fou
 | IQ3_XXS, 512 | 7m 16s | 5m 31s | 12m 47s | 15,590 MiB |
 | Q3_K_XL, 512 | 9m 52s | 6m 11s | 16m 03s | 15,506 MiB |
 
-MTP generated 43.7 tokens/s during agent work versus 29.9 for ordinary IQ2 decoding, but generated 2,890 additional tokens. An 11-second difference across one attempt each is too small to establish a repeatable winner. Two Qwen3-Next 80B attempts stopped for resource pressure before publication. The companion repository `llm-backend-testing` records the settings and timings in `p100.md` and revision-level grading in `results/worker-limit.json`.
+MTP generated 43.7 tokens/s during agent work versus 29.9 for ordinary IQ2 decoding, but generated 2,890 additional tokens. An 11-second difference across one attempt each is too small to establish a repeatable winner. Two Qwen3-Next 80B attempts stopped for resource pressure before publication. [llm-backend-testing](/SickProdigy/llm-backend-testing) records the settings and timings in `p100.md` and revision-level grading in `results/worker-limit.json`.

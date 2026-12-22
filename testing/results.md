@@ -2,6 +2,8 @@
 
 Stock Qwen3.6-27B IQ3_S handled three fresh Python repairs and both requested follow-ups through Hermes. Each repair had to reach an upstream Gitea pull request from the agent’s fork. For each follow-up, the agent had to update the existing PR. We recommend this setup for coding with human review.
 
+This page covers the original Qwen3.6 Compose baseline and its adapter comparisons. For the later Qwen4 and Glimmer trials, see the [current model comparison](../README.md#multi-file-cli-repair). The [training project](/SickProdigy/llm-training-testing) contains the public recipes and P100 measurements.
+
 ## Tested configuration
 
 | Component | Setting |
