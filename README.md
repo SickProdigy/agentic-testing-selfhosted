@@ -4,9 +4,21 @@ The goal is a self-hosted coding agent I can work with the way I use Codex or Cl
 
 We give each agent a disposable Gitea project and independently test the commits it publishes. Local models run through Hermes and llama.cpp on one 16 GiB Tesla P100. A hosted Hermes-Codex run provides a reference on the same assignments.
 
+## Milestone 2 · One billing PR across Python and JavaScript
+
+**Glimmer finished first locally.** All three agents passed the repair and two follow-ups on the same PR. When we deliberately reintroduced two rounding bugs in separate copies, only the hosted agent’s tests caught both.
+
+| Focused Hermes | Revisions passed | Total time | Peak GPU | Peak host RAM including cache | Injected bugs caught |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Muse Glimmer 1.5 30B UD-IQ3_XXS | 3/3 | 32m 38s | 12,840 MiB | 11.97 GiB | 0/2 |
+| Qwen4-35B-A3B UD-IQ2_XXS | 3/3 | 34m 50s | 11,652 MiB | 11.57 GiB | 1/2 |
+| Hosted GPT-5.6-Sol | 3/3 | 8m 10s | Hosted | Hosted | 2/2 |
+
+Qwen4 finished the first two requests faster locally. Glimmer handled large orders correctly before we called out precision. Both need independent tests. These are three turns on one small synthetic project per model. [Read the trial and test-quality findings](testing/milestone-2.md) · [Audit all nine commits](testing/milestone-2.json)
+
 ## Milestone 1 · Seven development assignments
 
-**Muse Glimmer 1.5 30B passed 7/7 assignments on a single 16 GiB P100. Qwen4 passed 6/7.** The hosted Hermes-Codex reference also passed 7/7. Glimmer is our first choice for the next mixed-language trial. Qwen4 finished the Python CLI, JavaScript repair and combined feature request faster than Glimmer.
+**Muse Glimmer 1.5 30B passed 7/7 assignments on a single 16 GiB P100. Qwen4 passed 6/7.** The hosted Hermes-Codex reference also passed 7/7. That result led us to test Glimmer alongside Qwen4 in Milestone 2. Qwen4 finished the Python CLI, JavaScript repair and combined feature request faster than Glimmer.
 
 | Focused Hermes 1.0.8 | Passed | Total graded time | Sampled peak VRAM | Peak host RAM |
 | --- | ---: | ---: | ---: | ---: |
