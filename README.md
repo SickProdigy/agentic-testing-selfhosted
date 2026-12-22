@@ -90,3 +90,7 @@ Use the [focused Gitea profile](hermes-agent/focused/README.md) to publish a tes
 ## Private model results
 
 The downloadable stock Qwen model is the public baseline. You can run the same fixture and grader with your own model. When reporting a private fine-tune, use a stable run label and include the baseline, hardware, quantization, context, tool profile, elapsed time, and checks passed on the actual PR head. That lets readers repeat the method and compare outcomes using weights they have. SickGaming custom weights, adapters, checkpoints and training data stay private. [Stock and private adapter results](testing/results.md).
+
+## License
+
+This project's original code and documentation are available under the [MIT License](LICENSE). Third-party models, datasets and tools retain their own licenses.
