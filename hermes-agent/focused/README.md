@@ -69,3 +69,7 @@ The report gives the review URL, tested head, original commit, submitted test co
 A deterministic integration run used the pinned Hermes and MCP images and a disposable Gitea instance. Through Hermes's registered tools it opened the upstream issue, forked the repository, created a branch, rejected a publication without a regression, published the corrected tree, opened a linked PR, and advanced that same PR. An independent clone passed 8/8 initial checks and 15/15 follow-up checks. The last handoff reported four submitted tests passed, with one failure and one error when those tests ran on the original code. This run exercised the release tooling with scripted edits. [Recorded model runs](../../testing/results.md).
 
 Run the plugin and checker unit tests from this directory with `python3 -B -m unittest discover -s .` and `python3 -B -m unittest discover -s operator`.
+
+## Compiled test projects
+
+The [Milestone 1 suite](/SickProdigy/llm-harness-testing) uses Python unittest wrappers around C++ and C# programs. For those two projects the operator passes `--compiled-tests` to regression_receipt.py, permitting temporary binaries to execute in a 128 MiB tmpfs inside the offline checker. Use an image with a compiler and supply the .NET SDK through a read-only dependency mount when needed. Keep the default 32 MiB temporary filesystem for Python projects. Neither mode gives the agent the Docker socket.

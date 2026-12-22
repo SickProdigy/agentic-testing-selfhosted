@@ -182,7 +182,8 @@ def suite(files, settings):
         "--user",
         "1000:1000",
         "--tmpfs",
-        "/tmp:rw,nosuid,nodev,size=32m",
+        ("/tmp:rw,exec,nosuid,nodev,size=128m" if getattr(settings, "compiled_tests", False)
+         else "/tmp:rw,nosuid,nodev,size=32m"),
         "--tmpfs",
         "/case:rw,nosuid,nodev,size=32m,mode=1777",
         "-w",
@@ -329,6 +330,8 @@ def verify(request, original, settings):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--compiled-tests", action="store_true",
+                        help="Allow offline C++ and .NET suites to execute temporary builds")
     for key in ("socket", "repository", "baseline", "image", "tests"):
         parser.add_argument("--" + key, required=True)
     parser.add_argument(
