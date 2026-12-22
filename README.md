@@ -4,6 +4,18 @@ The goal is a self-hosted coding agent I can work with the way I use Codex or Cl
 
 We give each agent a disposable Gitea project and independently test the commits it publishes. Local models run through Hermes and llama.cpp on one 16 GiB Tesla P100. A hosted Hermes-Codex run provides a reference on the same assignments.
 
+## Milestone 3 · Two fresh runs per model
+
+**All six scanner repairs passed.** Qwen4 was faster locally. Glimmer's tests caught all six deliberately introduced replay errors in both runs. We tested each PR on separate copies to measure what its tests would catch later.
+
+| Model | PRs passed | Run 1 | Run 2 | Mean | Faults caught per run | Peak GPU | Peak host RAM including cache |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| Muse Glimmer 1.5 30B UD-IQ3_XXS | 2/2 | 15m 29s | 18m 23s | 16m 56s | 6/6, 6/6 | 12,840 MiB | 12.29 GiB |
+| Qwen4-35B-A3B UD-IQ2_XXS | 2/2 | 11m 03s | 9m 32s | 10m 17.5s | 2/6, 2/6 | 11,652 MiB | 11.96 GiB |
+| Hosted GPT-5.6-Sol | 2/2 | 3m 25s | 3m 33s | 3m 29s | 6/6, 6/6 | Hosted | Hosted |
+
+The test-quality lead changed from the billing trial below. Each local model also produced one patch sensitive to delivery order at an integer boundary. [Trial details and tradeoffs](testing/milestone-3.md) · [All six audits](testing/milestone-3.json)
+
 ## Milestone 2 · One billing PR across Python and JavaScript
 
 **Glimmer finished first locally.** All three agents passed the repair and two follow-ups on the same PR. When we deliberately reintroduced two rounding bugs in separate copies, only the hosted agent’s tests caught both.
