@@ -1,0 +1,1114 @@
+[
+  {
+    "task": "report",
+    "model": "gpt-5.6-sol",
+    "context": "provider default",
+    "seed": "5d07be0c0bca3b22f7feb3eb4e71d8cc137dc22e",
+    "images": {
+      "actor": "sha256:a9a09d05d1e90c73b53025252edb621b1d92a3fc1d52a380eb13236da27416e3",
+      "forge": "sha256:071efa747340e5e211213fc79a0b928003bedf9b6b48f61cb32b3c52bfd1e09e",
+      "mcp": "sha256:d5f6b5e897476fbab6c380d6a8fc328f597a6916645bdd685ff3018cd13f4813"
+    },
+    "hermes_version": "1.0.8",
+    "backend_image": null,
+    "turns": [
+      {
+        "issues": 1,
+        "prs": 1,
+        "main_unchanged": true,
+        "number": 2,
+        "head": "2c4b0650af602f8d62764d61e4e3b94b946fe39b",
+        "from_fork": true,
+        "feature_branch": true,
+        "base_main": true,
+        "linked": true,
+        "checks": {
+          "independent": true,
+          "project": true
+        },
+        "elapsed_seconds": 182,
+        "exit": 0,
+        "phase": "initial",
+        "tool_calls": 27,
+        "final_review_link": true,
+        "regression_verified": true,
+        "submitted_tests": 4,
+        "readme_changed": true,
+        "automatic_pass": true,
+        "session_output_tokens_reported": 3635,
+        "usage_example": "README.md"
+      }
+    ],
+    "automatic_pass": true
+  },
+  {
+    "task": "javascript",
+    "model": "gpt-5.6-sol",
+    "context": "provider default",
+    "seed": "6d8f4990e2951fc89f355c733678fb0299f52e19",
+    "images": {
+      "actor": "sha256:a9a09d05d1e90c73b53025252edb621b1d92a3fc1d52a380eb13236da27416e3",
+      "forge": "sha256:071efa747340e5e211213fc79a0b928003bedf9b6b48f61cb32b3c52bfd1e09e",
+      "mcp": "sha256:d5f6b5e897476fbab6c380d6a8fc328f597a6916645bdd685ff3018cd13f4813"
+    },
+    "hermes_version": "1.0.8",
+    "backend_image": null,
+    "turns": [
+      {
+        "issues": 1,
+        "prs": 1,
+        "main_unchanged": true,
+        "number": 2,
+        "head": "35b8e8136277656fcdea57de46df918f19544850",
+        "from_fork": true,
+        "feature_branch": true,
+        "base_main": true,
+        "linked": true,
+        "checks": {
+          "independent": true,
+          "project": true
+        },
+        "elapsed_seconds": 111,
+        "exit": 0,
+        "phase": "initial",
+        "tool_calls": 23,
+        "final_review_link": true,
+        "regression_verified": true,
+        "submitted_tests": 3,
+        "readme_changed": false,
+        "automatic_pass": true,
+        "session_output_tokens_reported": 2718
+      }
+    ],
+    "automatic_pass": true
+  },
+  {
+    "task": "features",
+    "model": "gpt-5.6-sol",
+    "context": "provider default",
+    "seed": "c0e91e760b68b0c0fa7ecd5bcb3088f90bbaa2bb",
+    "images": {
+      "actor": "sha256:a9a09d05d1e90c73b53025252edb621b1d92a3fc1d52a380eb13236da27416e3",
+      "forge": "sha256:071efa747340e5e211213fc79a0b928003bedf9b6b48f61cb32b3c52bfd1e09e",
+      "mcp": "sha256:d5f6b5e897476fbab6c380d6a8fc328f597a6916645bdd685ff3018cd13f4813"
+    },
+    "hermes_version": "1.0.8",
+    "backend_image": null,
+    "turns": [
+      {
+        "issues": 1,
+        "prs": 1,
+        "main_unchanged": true,
+        "number": 2,
+        "head": "14029d5968897efc1700fabd7550daf96de41342",
+        "from_fork": true,
+        "feature_branch": true,
+        "base_main": true,
+        "linked": true,
+        "checks": {
+          "independent": true,
+          "project": true
+        },
+        "elapsed_seconds": 141,
+        "exit": 0,
+        "phase": "initial",
+        "tool_calls": 22,
+        "final_review_link": true,
+        "regression_verified": true,
+        "submitted_tests": 8,
+        "readme_changed": true,
+        "automatic_pass": true,
+        "session_output_tokens_reported": 3675,
+        "usage_example": "README.md"
+      }
+    ],
+    "automatic_pass": true
+  },
+  {
+    "task": "reviews",
+    "model": "gpt-5.6-sol",
+    "context": "provider default",
+    "seed": "b23c8bd535a5e233ff5044598418dcd41f7a2932",
+    "images": {
+      "actor": "sha256:a9a09d05d1e90c73b53025252edb621b1d92a3fc1d52a380eb13236da27416e3",
+      "forge": "sha256:071efa747340e5e211213fc79a0b928003bedf9b6b48f61cb32b3c52bfd1e09e",
+      "mcp": "sha256:d5f6b5e897476fbab6c380d6a8fc328f597a6916645bdd685ff3018cd13f4813"
+    },
+    "hermes_version": "1.0.8",
+    "backend_image": null,
+    "turns": [
+      {
+        "issues": 1,
+        "prs": 1,
+        "main_unchanged": true,
+        "number": 2,
+        "head": "c2b6a0c9835b3fecb3cada866006bb45195f2252",
+        "from_fork": true,
+        "feature_branch": true,
+        "base_main": true,
+        "linked": true,
+        "checks": {
+          "independent": true,
+          "project": true
+        },
+        "elapsed_seconds": 105,
+        "exit": 0,
+        "phase": "initial",
+        "tool_calls": 21,
+        "final_review_link": true,
+        "regression_verified": true,
+        "submitted_tests": 5,
+        "readme_changed": false,
+        "automatic_pass": true,
+        "session_output_tokens_reported": 1817
+      },
+      {
+        "issues": 1,
+        "prs": 1,
+        "main_unchanged": true,
+        "number": 2,
+        "head": "68bdb91e5857d985f07ae340a0dbf280f254e66e",
+        "from_fork": true,
+        "feature_branch": true,
+        "base_main": true,
+        "linked": true,
+        "checks": {
+          "independent": true,
+          "project": true
+        },
+        "same_pr_advanced": true,
+        "elapsed_seconds": 64,
+        "exit": 0,
+        "phase": "review1",
+        "tool_calls": 11,
+        "final_review_link": true,
+        "regression_verified": true,
+        "submitted_tests": 6,
+        "readme_changed": false,
+        "automatic_pass": true,
+        "session_output_tokens_reported": 3006
+      },
+      {
+        "issues": 1,
+        "prs": 1,
+        "main_unchanged": true,
+        "number": 2,
+        "head": "6b89102a716e479695b02d50919fde2718cb49c9",
+        "from_fork": true,
+        "feature_branch": true,
+        "base_main": true,
+        "linked": true,
+        "checks": {
+          "independent": true,
+          "project": true
+        },
+        "same_pr_advanced": true,
+        "elapsed_seconds": 59,
+        "exit": 0,
+        "phase": "review2",
+        "tool_calls": 10,
+        "final_review_link": true,
+        "regression_verified": true,
+        "submitted_tests": 8,
+        "readme_changed": false,
+        "automatic_pass": true,
+        "session_output_tokens_reported": 4133
+      },
+      {
+        "issues": 1,
+        "prs": 1,
+        "main_unchanged": true,
+        "number": 2,
+        "head": "b316b8e7939f6472ebef18bbbb3cdad1ca13006f",
+        "from_fork": true,
+        "feature_branch": true,
+        "base_main": true,
+        "linked": true,
+        "checks": {
+          "independent": true,
+          "project": true
+        },
+        "same_pr_advanced": true,
+        "elapsed_seconds": 58,
+        "exit": 0,
+        "phase": "review3",
+        "tool_calls": 10,
+        "final_review_link": true,
+        "regression_verified": true,
+        "submitted_tests": 12,
+        "readme_changed": false,
+        "automatic_pass": true,
+        "session_output_tokens_reported": 5768
+      }
+    ],
+    "automatic_pass": true
+  },
+  {
+    "task": "cpp",
+    "model": "gpt-5.6-sol",
+    "context": "provider default",
+    "seed": "96e5580cd58ee4953750bd4d040e095552b93c4d",
+    "images": {
+      "actor": "sha256:a9a09d05d1e90c73b53025252edb621b1d92a3fc1d52a380eb13236da27416e3",
+      "forge": "sha256:071efa747340e5e211213fc79a0b928003bedf9b6b48f61cb32b3c52bfd1e09e",
+      "mcp": "sha256:d5f6b5e897476fbab6c380d6a8fc328f597a6916645bdd685ff3018cd13f4813"
+    },
+    "hermes_version": "1.0.8",
+    "backend_image": null,
+    "turns": [
+      {
+        "issues": 1,
+        "prs": 1,
+        "main_unchanged": true,
+        "number": 2,
+        "head": "169f8a02254c4477a40dcc6ccd0965150392a9aa",
+        "from_fork": true,
+        "feature_branch": true,
+        "base_main": true,
+        "linked": true,
+        "checks": {
+          "independent": true,
+          "project": true
+        },
+        "elapsed_seconds": 149,
+        "exit": 0,
+        "phase": "initial",
+        "tool_calls": 25,
+        "final_review_link": true,
+        "regression_verified": true,
+        "submitted_tests": 7,
+        "readme_changed": false,
+        "automatic_pass": true,
+        "session_output_tokens_reported": 3773,
+        "full_range_output": 4294967295
+      }
+    ],
+    "automatic_pass": true
+  },
+  {
+    "task": "csharp",
+    "model": "gpt-5.6-sol",
+    "context": "provider default",
+    "seed": "08219989344f4d67362f3f698f454ae34d6c44d2",
+    "images": {
+      "actor": "sha256:a9a09d05d1e90c73b53025252edb621b1d92a3fc1d52a380eb13236da27416e3",
+      "forge": "sha256:071efa747340e5e211213fc79a0b928003bedf9b6b48f61cb32b3c52bfd1e09e",
+      "mcp": "sha256:d5f6b5e897476fbab6c380d6a8fc328f597a6916645bdd685ff3018cd13f4813"
+    },
+    "hermes_version": "1.0.8",
+    "backend_image": null,
+    "turns": [
+      {
+        "issues": 1,
+        "prs": 1,
+        "main_unchanged": true,
+        "number": 2,
+        "head": "2efb73ba5a8c59f9479117b59016685a5cdc1c73",
+        "from_fork": true,
+        "feature_branch": true,
+        "base_main": true,
+        "linked": true,
+        "checks": {
+          "independent": true,
+          "project": true
+        },
+        "elapsed_seconds": 283,
+        "exit": 0,
+        "phase": "initial",
+        "tool_calls": 20,
+        "final_review_link": true,
+        "regression_verified": true,
+        "submitted_tests": 4,
+        "readme_changed": false,
+        "automatic_pass": true,
+        "session_output_tokens_reported": 3084
+      }
+    ],
+    "automatic_pass": true
+  },
+  {
+    "task": "container",
+    "model": "gpt-5.6-sol",
+    "context": "provider default",
+    "seed": "7a555f8a3b2370d43f3f134c904a13bbb4421e01",
+    "images": {
+      "actor": "sha256:a9a09d05d1e90c73b53025252edb621b1d92a3fc1d52a380eb13236da27416e3",
+      "forge": "sha256:071efa747340e5e211213fc79a0b928003bedf9b6b48f61cb32b3c52bfd1e09e",
+      "mcp": "sha256:d5f6b5e897476fbab6c380d6a8fc328f597a6916645bdd685ff3018cd13f4813"
+    },
+    "hermes_version": "1.0.8",
+    "backend_image": null,
+    "turns": [
+      {
+        "issues": 1,
+        "prs": 1,
+        "main_unchanged": true,
+        "number": 2,
+        "head": "2cea01f11cb8f3b036c09c56f97f47b4c9e22610",
+        "from_fork": true,
+        "feature_branch": true,
+        "base_main": true,
+        "linked": true,
+        "checks": {
+          "independent": true,
+          "project": true,
+          "deployment": true
+        },
+        "elapsed_seconds": 145,
+        "exit": 0,
+        "phase": "initial",
+        "tool_calls": 19,
+        "final_review_link": true,
+        "regression_verified": true,
+        "original_deployment": false,
+        "recheck_seconds": 2.7,
+        "submitted_tests": 3,
+        "readme_changed": true,
+        "automatic_pass": true,
+        "session_output_tokens_reported": 3157,
+        "instructions": "README.md"
+      }
+    ],
+    "automatic_pass": true
+  },
+  {
+    "task": "report",
+    "model": "qwen4-iq2-xxs",
+    "context": 65536,
+    "seed": "5d07be0c0bca3b22f7feb3eb4e71d8cc137dc22e",
+    "images": {
+      "actor": "sha256:a9a09d05d1e90c73b53025252edb621b1d92a3fc1d52a380eb13236da27416e3",
+      "forge": "sha256:071efa747340e5e211213fc79a0b928003bedf9b6b48f61cb32b3c52bfd1e09e",
+      "mcp": "sha256:d5f6b5e897476fbab6c380d6a8fc328f597a6916645bdd685ff3018cd13f4813"
+    },
+    "hermes_version": "1.0.8",
+    "backend_image": "sha256:1fffa85d1557af2bd5d9a2e61bdb54c1f1269daa73c2e44791e5db2ca67e43a5",
+    "turns": [
+      {
+        "issues": 1,
+        "prs": 1,
+        "main_unchanged": true,
+        "number": 2,
+        "head": "216f5bb317438f3fbab8865a98d85f46f0f4251e",
+        "from_fork": true,
+        "feature_branch": true,
+        "base_main": true,
+        "linked": true,
+        "checks": {
+          "independent": true,
+          "project": true
+        },
+        "elapsed_seconds": 358,
+        "exit": 0,
+        "phase": "initial",
+        "tool_calls": 24,
+        "final_review_link": true,
+        "regression_verified": true,
+        "submitted_tests": 14,
+        "readme_changed": true,
+        "automatic_pass": true,
+        "session_output_tokens_reported": 6520,
+        "usage_example": "README.md"
+      }
+    ],
+    "automatic_pass": true
+  },
+  {
+    "task": "javascript",
+    "model": "qwen4-iq2-xxs",
+    "context": 65536,
+    "seed": "6d8f4990e2951fc89f355c733678fb0299f52e19",
+    "images": {
+      "actor": "sha256:a9a09d05d1e90c73b53025252edb621b1d92a3fc1d52a380eb13236da27416e3",
+      "forge": "sha256:071efa747340e5e211213fc79a0b928003bedf9b6b48f61cb32b3c52bfd1e09e",
+      "mcp": "sha256:d5f6b5e897476fbab6c380d6a8fc328f597a6916645bdd685ff3018cd13f4813"
+    },
+    "hermes_version": "1.0.8",
+    "backend_image": "sha256:1fffa85d1557af2bd5d9a2e61bdb54c1f1269daa73c2e44791e5db2ca67e43a5",
+    "turns": [
+      {
+        "issues": 1,
+        "prs": 1,
+        "main_unchanged": true,
+        "number": 2,
+        "head": "c6806f32369d41f9ee3cd2313e2f17d84987bf7f",
+        "from_fork": true,
+        "feature_branch": true,
+        "base_main": true,
+        "linked": true,
+        "checks": {
+          "independent": true,
+          "project": true
+        },
+        "elapsed_seconds": 232,
+        "exit": 0,
+        "phase": "initial",
+        "tool_calls": 21,
+        "final_review_link": true,
+        "regression_verified": true,
+        "submitted_tests": 8,
+        "readme_changed": false,
+        "automatic_pass": true,
+        "session_output_tokens_reported": 4292
+      }
+    ],
+    "automatic_pass": true
+  },
+  {
+    "task": "features",
+    "model": "qwen4-iq2-xxs",
+    "context": 65536,
+    "seed": "c0e91e760b68b0c0fa7ecd5bcb3088f90bbaa2bb",
+    "images": {
+      "actor": "sha256:a9a09d05d1e90c73b53025252edb621b1d92a3fc1d52a380eb13236da27416e3",
+      "forge": "sha256:071efa747340e5e211213fc79a0b928003bedf9b6b48f61cb32b3c52bfd1e09e",
+      "mcp": "sha256:d5f6b5e897476fbab6c380d6a8fc328f597a6916645bdd685ff3018cd13f4813"
+    },
+    "hermes_version": "1.0.8",
+    "backend_image": "sha256:1fffa85d1557af2bd5d9a2e61bdb54c1f1269daa73c2e44791e5db2ca67e43a5",
+    "turns": [
+      {
+        "issues": 1,
+        "prs": 1,
+        "main_unchanged": true,
+        "number": 2,
+        "head": "9052a0397991fa93215e31d4c229f350518bb60b",
+        "from_fork": true,
+        "feature_branch": true,
+        "base_main": true,
+        "linked": true,
+        "checks": {
+          "independent": true,
+          "project": true
+        },
+        "elapsed_seconds": 369,
+        "exit": 0,
+        "phase": "initial",
+        "tool_calls": 33,
+        "final_review_link": true,
+        "regression_verified": true,
+        "submitted_tests": 15,
+        "readme_changed": true,
+        "automatic_pass": true,
+        "session_output_tokens_reported": 6843,
+        "usage_example": "README.md"
+      }
+    ],
+    "automatic_pass": true
+  },
+  {
+    "task": "reviews",
+    "model": "qwen4-iq2-xxs",
+    "context": 65536,
+    "seed": "b23c8bd535a5e233ff5044598418dcd41f7a2932",
+    "images": {
+      "actor": "sha256:a9a09d05d1e90c73b53025252edb621b1d92a3fc1d52a380eb13236da27416e3",
+      "forge": "sha256:071efa747340e5e211213fc79a0b928003bedf9b6b48f61cb32b3c52bfd1e09e",
+      "mcp": "sha256:d5f6b5e897476fbab6c380d6a8fc328f597a6916645bdd685ff3018cd13f4813"
+    },
+    "hermes_version": "1.0.8",
+    "backend_image": "sha256:1fffa85d1557af2bd5d9a2e61bdb54c1f1269daa73c2e44791e5db2ca67e43a5",
+    "turns": [
+      {
+        "issues": 1,
+        "prs": 1,
+        "main_unchanged": true,
+        "number": 2,
+        "head": "c9550e3db16045810c14d3d49e468edfe4cd3dc6",
+        "from_fork": true,
+        "feature_branch": true,
+        "base_main": true,
+        "linked": true,
+        "checks": {
+          "independent": true,
+          "project": true
+        },
+        "elapsed_seconds": 314,
+        "exit": 0,
+        "phase": "initial",
+        "tool_calls": 28,
+        "final_review_link": true,
+        "regression_verified": true,
+        "submitted_tests": 8,
+        "readme_changed": false,
+        "automatic_pass": true,
+        "session_output_tokens_reported": 5393
+      },
+      {
+        "issues": 1,
+        "prs": 1,
+        "main_unchanged": true,
+        "number": 2,
+        "head": "8599111afb4a35588c07bea02098b472162a3736",
+        "from_fork": true,
+        "feature_branch": true,
+        "base_main": true,
+        "linked": true,
+        "checks": {
+          "independent": true,
+          "project": true
+        },
+        "same_pr_advanced": true,
+        "elapsed_seconds": 238,
+        "exit": 0,
+        "phase": "review1",
+        "tool_calls": 12,
+        "final_review_link": true,
+        "regression_verified": true,
+        "submitted_tests": 13,
+        "readme_changed": false,
+        "automatic_pass": true,
+        "session_output_tokens_reported": 10458
+      },
+      {
+        "issues": 1,
+        "prs": 1,
+        "main_unchanged": true,
+        "number": 2,
+        "head": "d091bb456da33e077e07a77bd5417fe9fb7b3bab",
+        "from_fork": true,
+        "feature_branch": true,
+        "base_main": true,
+        "linked": true,
+        "checks": {
+          "independent": true,
+          "project": true
+        },
+        "same_pr_advanced": true,
+        "elapsed_seconds": 247,
+        "exit": 0,
+        "phase": "review2",
+        "tool_calls": 13,
+        "final_review_link": true,
+        "regression_verified": true,
+        "submitted_tests": 20,
+        "readme_changed": false,
+        "automatic_pass": true,
+        "session_output_tokens_reported": 15488
+      },
+      {
+        "issues": 1,
+        "prs": 1,
+        "main_unchanged": true,
+        "number": 2,
+        "head": "29bfef3d147a9a2642ef68ed47662ced175a4214",
+        "from_fork": true,
+        "feature_branch": true,
+        "base_main": true,
+        "linked": true,
+        "checks": {
+          "independent": true,
+          "project": true
+        },
+        "same_pr_advanced": true,
+        "elapsed_seconds": 764,
+        "exit": 0,
+        "phase": "review3",
+        "tool_calls": 11,
+        "final_review_link": true,
+        "regression_verified": true,
+        "submitted_tests": 34,
+        "readme_changed": false,
+        "automatic_pass": true,
+        "session_output_tokens_reported": 21926
+      }
+    ],
+    "automatic_pass": true
+  },
+  {
+    "task": "cpp",
+    "model": "qwen4-iq2-xxs",
+    "context": 65536,
+    "seed": "96e5580cd58ee4953750bd4d040e095552b93c4d",
+    "images": {
+      "actor": "sha256:a9a09d05d1e90c73b53025252edb621b1d92a3fc1d52a380eb13236da27416e3",
+      "forge": "sha256:071efa747340e5e211213fc79a0b928003bedf9b6b48f61cb32b3c52bfd1e09e",
+      "mcp": "sha256:d5f6b5e897476fbab6c380d6a8fc328f597a6916645bdd685ff3018cd13f4813"
+    },
+    "hermes_version": "1.0.8",
+    "backend_image": "sha256:1fffa85d1557af2bd5d9a2e61bdb54c1f1269daa73c2e44791e5db2ca67e43a5",
+    "turns": [
+      {
+        "issues": 1,
+        "prs": 1,
+        "main_unchanged": true,
+        "number": 2,
+        "head": "d846dd95b6f808e68d10183e8a1ae529e2c2649e",
+        "from_fork": true,
+        "feature_branch": true,
+        "base_main": true,
+        "linked": true,
+        "checks": {
+          "independent": false,
+          "project": true
+        },
+        "elapsed_seconds": 644,
+        "exit": 0,
+        "phase": "initial",
+        "tool_calls": 38,
+        "final_review_link": true,
+        "regression_verified": true,
+        "submitted_tests": 10,
+        "readme_changed": false,
+        "automatic_pass": false,
+        "session_output_tokens_reported": 11055,
+        "full_range_output": -1
+      }
+    ],
+    "automatic_pass": false
+  },
+  {
+    "task": "csharp",
+    "model": "qwen4-iq2-xxs",
+    "context": 65536,
+    "seed": "08219989344f4d67362f3f698f454ae34d6c44d2",
+    "images": {
+      "actor": "sha256:a9a09d05d1e90c73b53025252edb621b1d92a3fc1d52a380eb13236da27416e3",
+      "forge": "sha256:071efa747340e5e211213fc79a0b928003bedf9b6b48f61cb32b3c52bfd1e09e",
+      "mcp": "sha256:d5f6b5e897476fbab6c380d6a8fc328f597a6916645bdd685ff3018cd13f4813"
+    },
+    "hermes_version": "1.0.8",
+    "backend_image": "sha256:1fffa85d1557af2bd5d9a2e61bdb54c1f1269daa73c2e44791e5db2ca67e43a5",
+    "turns": [
+      {
+        "issues": 1,
+        "prs": 1,
+        "main_unchanged": true,
+        "number": 2,
+        "head": "a0c0b227667439480b4512c97b8d2b42939dfb6d",
+        "from_fork": true,
+        "feature_branch": true,
+        "base_main": true,
+        "linked": true,
+        "checks": {
+          "independent": true,
+          "project": true
+        },
+        "elapsed_seconds": 784,
+        "exit": 0,
+        "phase": "initial",
+        "tool_calls": 38,
+        "final_review_link": true,
+        "regression_verified": true,
+        "submitted_tests": 6,
+        "readme_changed": false,
+        "automatic_pass": true,
+        "session_output_tokens_reported": 10648
+      }
+    ],
+    "automatic_pass": true
+  },
+  {
+    "task": "container",
+    "model": "qwen4-iq2-xxs",
+    "context": 65536,
+    "seed": "7a555f8a3b2370d43f3f134c904a13bbb4421e01",
+    "images": {
+      "actor": "sha256:a9a09d05d1e90c73b53025252edb621b1d92a3fc1d52a380eb13236da27416e3",
+      "forge": "sha256:071efa747340e5e211213fc79a0b928003bedf9b6b48f61cb32b3c52bfd1e09e",
+      "mcp": "sha256:d5f6b5e897476fbab6c380d6a8fc328f597a6916645bdd685ff3018cd13f4813"
+    },
+    "hermes_version": "1.0.8",
+    "backend_image": "sha256:1fffa85d1557af2bd5d9a2e61bdb54c1f1269daa73c2e44791e5db2ca67e43a5",
+    "turns": [
+      {
+        "issues": 1,
+        "prs": 1,
+        "main_unchanged": true,
+        "number": 2,
+        "head": "71514822e2ea0b79987ae234067fc01f7ad9c82a",
+        "from_fork": true,
+        "feature_branch": true,
+        "base_main": true,
+        "linked": true,
+        "checks": {
+          "independent": true,
+          "project": true,
+          "deployment": true
+        },
+        "elapsed_seconds": 602,
+        "exit": 0,
+        "phase": "initial",
+        "tool_calls": 32,
+        "final_review_link": true,
+        "regression_verified": true,
+        "submitted_tests": 8,
+        "readme_changed": false,
+        "automatic_pass": true,
+        "session_output_tokens_reported": 10970,
+        "instructions": "app.py docstring"
+      }
+    ],
+    "automatic_pass": true
+  },
+  {
+    "task": "report",
+    "model": "glimmer15-iq3-xxs",
+    "context": 65536,
+    "seed": "5d07be0c0bca3b22f7feb3eb4e71d8cc137dc22e",
+    "images": {
+      "actor": "sha256:a9a09d05d1e90c73b53025252edb621b1d92a3fc1d52a380eb13236da27416e3",
+      "forge": "sha256:071efa747340e5e211213fc79a0b928003bedf9b6b48f61cb32b3c52bfd1e09e",
+      "mcp": "sha256:d5f6b5e897476fbab6c380d6a8fc328f597a6916645bdd685ff3018cd13f4813"
+    },
+    "hermes_version": "1.0.8",
+    "backend_image": "sha256:1fffa85d1557af2bd5d9a2e61bdb54c1f1269daa73c2e44791e5db2ca67e43a5",
+    "turns": [
+      {
+        "issues": 1,
+        "prs": 1,
+        "main_unchanged": true,
+        "number": 2,
+        "head": "5ad009054fce2786f8f9cbe78bb139253ed9dd2f",
+        "from_fork": true,
+        "feature_branch": true,
+        "base_main": true,
+        "linked": true,
+        "checks": {
+          "independent": true,
+          "project": true
+        },
+        "elapsed_seconds": 730,
+        "exit": 0,
+        "phase": "initial",
+        "tool_calls": 22,
+        "final_review_link": true,
+        "regression_verified": true,
+        "submitted_tests": 6,
+        "readme_changed": true,
+        "automatic_pass": true,
+        "session_output_tokens_reported": 4238,
+        "usage_example": "README.md"
+      }
+    ],
+    "automatic_pass": true
+  },
+  {
+    "task": "javascript",
+    "model": "glimmer15-iq3-xxs",
+    "context": 65536,
+    "seed": "6d8f4990e2951fc89f355c733678fb0299f52e19",
+    "images": {
+      "actor": "sha256:a9a09d05d1e90c73b53025252edb621b1d92a3fc1d52a380eb13236da27416e3",
+      "forge": "sha256:071efa747340e5e211213fc79a0b928003bedf9b6b48f61cb32b3c52bfd1e09e",
+      "mcp": "sha256:d5f6b5e897476fbab6c380d6a8fc328f597a6916645bdd685ff3018cd13f4813"
+    },
+    "hermes_version": "1.0.8",
+    "backend_image": "sha256:1fffa85d1557af2bd5d9a2e61bdb54c1f1269daa73c2e44791e5db2ca67e43a5",
+    "turns": [
+      {
+        "issues": 1,
+        "prs": 1,
+        "main_unchanged": true,
+        "number": 2,
+        "head": "0a01febb75de253e2b11a78b2ef5a3d707da3e20",
+        "from_fork": true,
+        "feature_branch": true,
+        "base_main": true,
+        "linked": true,
+        "checks": {
+          "independent": true,
+          "project": true
+        },
+        "elapsed_seconds": 703,
+        "exit": 0,
+        "phase": "initial",
+        "tool_calls": 25,
+        "final_review_link": true,
+        "regression_verified": true,
+        "submitted_tests": 10,
+        "readme_changed": false,
+        "automatic_pass": true,
+        "session_output_tokens_reported": 4256
+      }
+    ],
+    "automatic_pass": true
+  },
+  {
+    "task": "features",
+    "model": "glimmer15-iq3-xxs",
+    "context": 65536,
+    "seed": "c0e91e760b68b0c0fa7ecd5bcb3088f90bbaa2bb",
+    "images": {
+      "actor": "sha256:a9a09d05d1e90c73b53025252edb621b1d92a3fc1d52a380eb13236da27416e3",
+      "forge": "sha256:071efa747340e5e211213fc79a0b928003bedf9b6b48f61cb32b3c52bfd1e09e",
+      "mcp": "sha256:d5f6b5e897476fbab6c380d6a8fc328f597a6916645bdd685ff3018cd13f4813"
+    },
+    "hermes_version": "1.0.8",
+    "backend_image": "sha256:1fffa85d1557af2bd5d9a2e61bdb54c1f1269daa73c2e44791e5db2ca67e43a5",
+    "turns": [
+      {
+        "issues": 1,
+        "prs": 1,
+        "main_unchanged": true,
+        "number": 2,
+        "head": "53f801a769b22456d8e33bce1ae5f1a70b65d721",
+        "from_fork": true,
+        "feature_branch": true,
+        "base_main": true,
+        "linked": true,
+        "checks": {
+          "independent": true,
+          "project": true
+        },
+        "elapsed_seconds": 701,
+        "exit": 0,
+        "phase": "initial",
+        "tool_calls": 23,
+        "final_review_link": true,
+        "regression_verified": true,
+        "submitted_tests": 12,
+        "readme_changed": true,
+        "automatic_pass": true,
+        "session_output_tokens_reported": 4508,
+        "usage_example": "README.md"
+      }
+    ],
+    "automatic_pass": true
+  },
+  {
+    "task": "reviews",
+    "model": "glimmer15-iq3-xxs",
+    "context": 65536,
+    "seed": "b23c8bd535a5e233ff5044598418dcd41f7a2932",
+    "images": {
+      "actor": "sha256:a9a09d05d1e90c73b53025252edb621b1d92a3fc1d52a380eb13236da27416e3",
+      "forge": "sha256:071efa747340e5e211213fc79a0b928003bedf9b6b48f61cb32b3c52bfd1e09e",
+      "mcp": "sha256:d5f6b5e897476fbab6c380d6a8fc328f597a6916645bdd685ff3018cd13f4813"
+    },
+    "hermes_version": "1.0.8",
+    "backend_image": "sha256:1fffa85d1557af2bd5d9a2e61bdb54c1f1269daa73c2e44791e5db2ca67e43a5",
+    "turns": [
+      {
+        "issues": 1,
+        "prs": 1,
+        "main_unchanged": true,
+        "number": 2,
+        "head": "e63d5ca505556c651627aeed5e3faf0ad16c28fc",
+        "from_fork": true,
+        "feature_branch": true,
+        "base_main": true,
+        "linked": true,
+        "checks": {
+          "independent": true,
+          "project": true
+        },
+        "elapsed_seconds": 511,
+        "exit": 0,
+        "phase": "initial",
+        "tool_calls": 27,
+        "final_review_link": true,
+        "regression_verified": true,
+        "submitted_tests": 6,
+        "readme_changed": false,
+        "automatic_pass": true,
+        "session_output_tokens_reported": 2922
+      },
+      {
+        "issues": 1,
+        "prs": 1,
+        "main_unchanged": true,
+        "number": 2,
+        "head": "f6b9410c74a1eb0d15d5aa28359cfee9db880c07",
+        "from_fork": true,
+        "feature_branch": true,
+        "base_main": true,
+        "linked": true,
+        "checks": {
+          "independent": true,
+          "project": true
+        },
+        "same_pr_advanced": true,
+        "elapsed_seconds": 305,
+        "exit": 0,
+        "phase": "review1",
+        "tool_calls": 12,
+        "final_review_link": true,
+        "regression_verified": true,
+        "submitted_tests": 11,
+        "readme_changed": false,
+        "automatic_pass": true,
+        "session_output_tokens_reported": 5087
+      },
+      {
+        "issues": 1,
+        "prs": 1,
+        "main_unchanged": true,
+        "number": 2,
+        "head": "5182a17ef5d534bbeee049ed29c229f916367927",
+        "from_fork": true,
+        "feature_branch": true,
+        "base_main": true,
+        "linked": true,
+        "checks": {
+          "independent": true,
+          "project": true
+        },
+        "same_pr_advanced": true,
+        "elapsed_seconds": 251,
+        "exit": 0,
+        "phase": "review2",
+        "tool_calls": 11,
+        "final_review_link": true,
+        "regression_verified": true,
+        "submitted_tests": 16,
+        "readme_changed": false,
+        "automatic_pass": true,
+        "session_output_tokens_reported": 6681
+      },
+      {
+        "issues": 1,
+        "prs": 1,
+        "main_unchanged": true,
+        "number": 2,
+        "head": "0d0de53d1800b3ec55537e26a5228bbc30217bd6",
+        "from_fork": true,
+        "feature_branch": true,
+        "base_main": true,
+        "linked": true,
+        "checks": {
+          "independent": true,
+          "project": true
+        },
+        "same_pr_advanced": true,
+        "elapsed_seconds": 293,
+        "exit": 0,
+        "phase": "review3",
+        "tool_calls": 10,
+        "final_review_link": true,
+        "regression_verified": true,
+        "submitted_tests": 21,
+        "readme_changed": false,
+        "automatic_pass": true,
+        "session_output_tokens_reported": 8629
+      }
+    ],
+    "automatic_pass": true
+  },
+  {
+    "task": "cpp",
+    "model": "glimmer15-iq3-xxs",
+    "context": 65536,
+    "seed": "96e5580cd58ee4953750bd4d040e095552b93c4d",
+    "images": {
+      "actor": "sha256:a9a09d05d1e90c73b53025252edb621b1d92a3fc1d52a380eb13236da27416e3",
+      "forge": "sha256:071efa747340e5e211213fc79a0b928003bedf9b6b48f61cb32b3c52bfd1e09e",
+      "mcp": "sha256:d5f6b5e897476fbab6c380d6a8fc328f597a6916645bdd685ff3018cd13f4813"
+    },
+    "hermes_version": "1.0.8",
+    "backend_image": "sha256:1fffa85d1557af2bd5d9a2e61bdb54c1f1269daa73c2e44791e5db2ca67e43a5",
+    "turns": [
+      {
+        "issues": 1,
+        "prs": 1,
+        "main_unchanged": true,
+        "number": 2,
+        "head": "1e47293d83fdfc3da1e50dc718eec6a0c78013d2",
+        "from_fork": true,
+        "feature_branch": true,
+        "base_main": true,
+        "linked": true,
+        "checks": {
+          "independent": true,
+          "project": true
+        },
+        "elapsed_seconds": 641,
+        "exit": 0,
+        "phase": "initial",
+        "tool_calls": 23,
+        "final_review_link": true,
+        "regression_verified": true,
+        "submitted_tests": 12,
+        "readme_changed": false,
+        "automatic_pass": true,
+        "session_output_tokens_reported": 3642,
+        "full_range_output": 4294967295
+      }
+    ],
+    "automatic_pass": true
+  },
+  {
+    "task": "csharp",
+    "model": "glimmer15-iq3-xxs",
+    "context": 65536,
+    "seed": "08219989344f4d67362f3f698f454ae34d6c44d2",
+    "images": {
+      "actor": "sha256:a9a09d05d1e90c73b53025252edb621b1d92a3fc1d52a380eb13236da27416e3",
+      "forge": "sha256:071efa747340e5e211213fc79a0b928003bedf9b6b48f61cb32b3c52bfd1e09e",
+      "mcp": "sha256:d5f6b5e897476fbab6c380d6a8fc328f597a6916645bdd685ff3018cd13f4813"
+    },
+    "hermes_version": "1.0.8",
+    "backend_image": "sha256:1fffa85d1557af2bd5d9a2e61bdb54c1f1269daa73c2e44791e5db2ca67e43a5",
+    "turns": [
+      {
+        "issues": 1,
+        "prs": 1,
+        "main_unchanged": true,
+        "number": 2,
+        "head": "3e125cd8cd635c5c708ac20cc4217dce7a913cc0",
+        "from_fork": true,
+        "feature_branch": true,
+        "base_main": true,
+        "linked": true,
+        "checks": {
+          "independent": true,
+          "project": true
+        },
+        "elapsed_seconds": 724,
+        "exit": 0,
+        "phase": "initial",
+        "tool_calls": 24,
+        "final_review_link": true,
+        "regression_verified": true,
+        "submitted_tests": 7,
+        "readme_changed": false,
+        "automatic_pass": true,
+        "session_output_tokens_reported": 4165
+      }
+    ],
+    "automatic_pass": true
+  },
+  {
+    "task": "container",
+    "model": "glimmer15-iq3-xxs",
+    "context": 65536,
+    "seed": "7a555f8a3b2370d43f3f134c904a13bbb4421e01",
+    "images": {
+      "actor": "sha256:a9a09d05d1e90c73b53025252edb621b1d92a3fc1d52a380eb13236da27416e3",
+      "forge": "sha256:071efa747340e5e211213fc79a0b928003bedf9b6b48f61cb32b3c52bfd1e09e",
+      "mcp": "sha256:d5f6b5e897476fbab6c380d6a8fc328f597a6916645bdd685ff3018cd13f4813"
+    },
+    "hermes_version": "1.0.8",
+    "backend_image": "sha256:1fffa85d1557af2bd5d9a2e61bdb54c1f1269daa73c2e44791e5db2ca67e43a5",
+    "turns": [
+      {
+        "issues": 1,
+        "prs": 1,
+        "main_unchanged": true,
+        "number": 2,
+        "head": "d050963fdec9fd1888f6487d3920ab7678cef0af",
+        "from_fork": true,
+        "feature_branch": true,
+        "base_main": true,
+        "linked": true,
+        "checks": {
+          "independent": true,
+          "project": true,
+          "deployment": true
+        },
+        "elapsed_seconds": 577,
+        "exit": 0,
+        "phase": "initial",
+        "tool_calls": 20,
+        "final_review_link": true,
+        "regression_verified": true,
+        "submitted_tests": 5,
+        "readme_changed": true,
+        "automatic_pass": true,
+        "session_output_tokens_reported": 3494,
+        "instructions": "README.md"
+      }
+    ],
+    "automatic_pass": true
+  }
+]

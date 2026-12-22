@@ -1,5 +1,7 @@
 # Test an agent against an actual pull request
 
+For the seven-assignment comparison, start with [Milestone 1](milestone-1.md). The instructions below reproduce the earlier library repair.
+
 The library importer fixture asks for an ISBN validator repair, followed by a second change on the same PR. The prompts identify the desired behavior without naming Gitea or any tools. The grader lives outside the selected project. A plausible reply or a passing test in the agent's working directory is insufficient to score a delivery.
 
 For historical comparisons see the [matched P100 matrix and request timings](history/README.md) and [per-model evidence](history/models/README.md). To run this fixture with verified publication, use the [focused Hermes profile](../hermes-agent/focused/README.md).

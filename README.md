@@ -2,11 +2,23 @@
 
 The goal is a self-hosted coding agent I can work with the way I use Codex or Claude. I want to describe a feature or bug once, leave the agent working, and come back to a change I can review. It should find its way around the repository, choose the right tools, fix problems it discovers while testing, and carry a follow-up request through to the same pull request without needing each step spelled out.
 
-We test that workflow with Hermes Agent and models served by llama.cpp on a single 16 GiB Tesla P100. In the trials below, each agent gets a project checkout, a bug report and access to a disposable Gitea forge. We grade two commits independently: the fix it publishes from its fork and the update it makes when the requirements change.
+We give each agent a disposable Gitea project and independently test the commits it publishes. Local models run through Hermes and llama.cpp on one 16 GiB Tesla P100. A hosted Hermes-Codex run provides a reference on the same assignments.
 
-[Multi-file CLI repair](#multi-file-cli-repair) · [Four-model batching comparison](#results-from-the-two-turn-coding-trial) · [Original 28 tested configurations](#original-28-tested-configurations) · [Model-by-model history, including earlier trials](testing/history/models/README.md)
+## Milestone 1 · Seven development assignments
 
-**Start with Qwen4-35B-A3B UD-IQ2_XXS for the fastest verified Python repairs so far.** We used focused Hermes, llama.cpp, a 65,536-token slot and a 512-token reasoning budget for the worker-limit comparison. The [Compose walkthrough](#run-the-two-services) still uses Qwen3.6-27B IQ3_S, the earlier baseline. The two setups use different model files and server builds.
+**Muse Glimmer 1.5 30B passed 7/7 assignments on a single 16 GiB P100. Qwen4 passed 6/7.** The hosted Hermes-Codex reference also passed 7/7. Glimmer is our first choice for the next mixed-language trial. Qwen4 finished the Python CLI, JavaScript repair and combined feature request faster than Glimmer.
+
+| Focused Hermes 1.0.8 | Passed | Total graded time | Sampled peak VRAM | Peak host RAM |
+| --- | ---: | ---: | ---: | ---: |
+| Muse Glimmer 1.5 30B UD-IQ3_XXS | 7/7 | 90m 36s | 12,840 MiB | 13.07 GiB |
+| Qwen4-35B-A3B UD-IQ2_XXS | 6/7 | 75m 52s | 11,654 MiB | 11.97 GiB |
+| Hosted GPT-5.6-Sol via Hermes-Codex | 7/7 | 21m 37s | Hosted | Hosted |
+
+Times sum all ten requests per model, including the C++ miss. Host RAM is the llama.cpp container peak including charged cache and model loading. See [backend testing](/SickProdigy/llm-backend-testing) for sampling details. One run per assignment gives us a shortlist. It cannot establish parity with Codex in an editor or predict reliability on a large project.
+
+[See all seven tasks, the four-turn PR and the C++ failure](testing/milestone-1.md) · [Per-commit evidence](testing/milestone-1.json) · [Original 28 configurations](#original-28-tested-configurations) · [Model history](testing/history/models/README.md)
+
+The [Compose walkthrough](#run-the-two-services) still uses the earlier Qwen3.6-27B IQ3_S baseline. The milestone uses different weights and server settings.
 
 ## Find the right experiment
 
@@ -28,7 +40,7 @@ Qwen4 passed both requests on two distinct projects and finished fastest in both
 | Qwen4-35B-A3B UD-IQ2_XXS | Pass · 5m 35s | Pass · 5m 04s | 10m 39s | 12.01 GiB | 2.57 GiB | 11,652 MiB |
 | Muse Glimmer 1.5 30B UD-IQ3_XXS | Pass · 11m 40s | Pass · 10m 06s | 21m 46s | 11.95 GiB | 1.20 GiB | 12,840 MiB |
 
-Both stayed within the preferred 16 GiB host budget, including charged file cache, with a 24 GiB container ceiling. These times exclude model startup. Broader language coverage, long-running work and a matched Codex trial remain open. [Requests, independent checks and PR revisions](testing/worker-limit.md)
+Both stayed within the preferred 16 GiB host budget, including charged file cache, with a 24 GiB container ceiling. These times exclude model startup. The [seven-assignment comparison](testing/milestone-1.md) extends this work to more languages and a hosted reference. [Requests, independent checks and PR revisions](testing/worker-limit.md)
 
 A later [focused Hermes repeat](testing/worker-limit.md#backend-comparison) tested three Qwen4 quantizations on the same repair. All passed. IQ2_XXS used the least sampled VRAM and finished in 9m 29s with ordinary decoding. Built-in speculative decoding took 9m 18s.
 
