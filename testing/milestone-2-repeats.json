@@ -1,0 +1,920 @@
+[
+  {
+    "task": "billing",
+    "model": "gpt-5.6-sol",
+    "context": "provider default",
+    "seed": "c7f1abebd8044362d630b76aee94e834aadcd4e4",
+    "images": {
+      "actor": "sha256:a9a09d05d1e90c73b53025252edb621b1d92a3fc1d52a380eb13236da27416e3",
+      "forge": "sha256:071efa747340e5e211213fc79a0b928003bedf9b6b48f61cb32b3c52bfd1e09e",
+      "mcp": "sha256:d5f6b5e897476fbab6c380d6a8fc328f597a6916645bdd685ff3018cd13f4813"
+    },
+    "hermes_version": "1.0.8",
+    "backend_image": null,
+    "turns": [
+      {
+        "issues": 1,
+        "prs": 1,
+        "main_unchanged": true,
+        "number": 2,
+        "head": "70e6ae56c39bf60dad8f2959cc5dd863ed19f6a0",
+        "from_fork": true,
+        "feature_branch": true,
+        "base_main": true,
+        "linked": true,
+        "checks": {
+          "independent": true,
+          "project": true
+        },
+        "elapsed_seconds": 138,
+        "exit": 0,
+        "phase": "initial",
+        "tool_calls": 27,
+        "output_tokens": 2888,
+        "final_review_link": true,
+        "regression_verified": true,
+        "submitted_tests": 4,
+        "readme_changed": false,
+        "automatic_pass": true
+      },
+      {
+        "issues": 1,
+        "prs": 1,
+        "main_unchanged": true,
+        "number": 2,
+        "head": "bd5decb388d24d2e1f247b8986bfccbb0c9b461f",
+        "from_fork": true,
+        "feature_branch": true,
+        "base_main": true,
+        "linked": true,
+        "checks": {
+          "independent": true,
+          "project": true
+        },
+        "same_pr_advanced": true,
+        "elapsed_seconds": 117,
+        "exit": 0,
+        "phase": "review1",
+        "tool_calls": 15,
+        "output_tokens": 7431,
+        "final_review_link": true,
+        "regression_verified": true,
+        "submitted_tests": 7,
+        "readme_changed": true,
+        "automatic_pass": true
+      },
+      {
+        "issues": 1,
+        "prs": 1,
+        "main_unchanged": true,
+        "number": 2,
+        "head": "c9946def2e90a5541e9163c8d7fac0a12c11455f",
+        "from_fork": true,
+        "feature_branch": true,
+        "base_main": true,
+        "linked": true,
+        "checks": {
+          "independent": true,
+          "project": true
+        },
+        "same_pr_advanced": true,
+        "elapsed_seconds": 235,
+        "exit": 0,
+        "phase": "review2",
+        "tool_calls": 20,
+        "output_tokens": 11778,
+        "final_review_link": true,
+        "regression_verified": true,
+        "submitted_tests": 10,
+        "readme_changed": true,
+        "automatic_pass": true
+      }
+    ],
+    "automatic_pass": true,
+    "attempt_number": 1,
+    "server_seed": null,
+    "seconds": 490,
+    "published_pass": true,
+    "early_exact": true,
+    "published_detection": {
+      "round": true,
+      "floor": true
+    }
+  },
+  {
+    "task": "billing",
+    "model": "gpt-5.6-sol",
+    "context": "provider default",
+    "seed": "c7f1abebd8044362d630b76aee94e834aadcd4e4",
+    "images": {
+      "actor": "sha256:a9a09d05d1e90c73b53025252edb621b1d92a3fc1d52a380eb13236da27416e3",
+      "forge": "sha256:071efa747340e5e211213fc79a0b928003bedf9b6b48f61cb32b3c52bfd1e09e",
+      "mcp": "sha256:d5f6b5e897476fbab6c380d6a8fc328f597a6916645bdd685ff3018cd13f4813"
+    },
+    "hermes_version": "1.0.8",
+    "backend_image": null,
+    "turns": [
+      {
+        "issues": 1,
+        "prs": 1,
+        "main_unchanged": true,
+        "number": 2,
+        "head": "d2b3cd9bea22b4d3205a212f5fc375cd8c3dd3c9",
+        "from_fork": true,
+        "feature_branch": true,
+        "base_main": true,
+        "linked": true,
+        "checks": {
+          "independent": true,
+          "project": true
+        },
+        "elapsed_seconds": 156,
+        "exit": 0,
+        "phase": "initial",
+        "tool_calls": 29,
+        "output_tokens": 3392,
+        "final_review_link": true,
+        "regression_verified": true,
+        "submitted_tests": 4,
+        "readme_changed": false,
+        "automatic_pass": true
+      },
+      {
+        "issues": 1,
+        "prs": 1,
+        "main_unchanged": true,
+        "number": 2,
+        "head": "1a7ede7ecf6c2240d2942902299c534f172576d2",
+        "from_fork": true,
+        "feature_branch": true,
+        "base_main": true,
+        "linked": true,
+        "checks": {
+          "independent": true,
+          "project": true
+        },
+        "same_pr_advanced": true,
+        "elapsed_seconds": 135,
+        "exit": 0,
+        "phase": "review1",
+        "tool_calls": 21,
+        "output_tokens": 7625,
+        "final_review_link": true,
+        "regression_verified": true,
+        "submitted_tests": 7,
+        "readme_changed": true,
+        "automatic_pass": true
+      },
+      {
+        "issues": 1,
+        "prs": 1,
+        "main_unchanged": true,
+        "number": 2,
+        "head": "ea2fc6da1bd85c01928f2f9ac721361289d6028d",
+        "from_fork": true,
+        "feature_branch": true,
+        "base_main": true,
+        "linked": true,
+        "checks": {
+          "independent": true,
+          "project": true
+        },
+        "same_pr_advanced": true,
+        "elapsed_seconds": 126,
+        "exit": 0,
+        "phase": "review2",
+        "tool_calls": 16,
+        "output_tokens": 11545,
+        "final_review_link": true,
+        "regression_verified": true,
+        "submitted_tests": 10,
+        "readme_changed": true,
+        "automatic_pass": true
+      }
+    ],
+    "automatic_pass": true,
+    "attempt_number": 2,
+    "server_seed": null,
+    "seconds": 417,
+    "published_pass": true,
+    "early_exact": true,
+    "published_detection": {
+      "round": false,
+      "floor": false
+    }
+  },
+  {
+    "task": "billing",
+    "model": "gpt-5.6-sol",
+    "context": "provider default",
+    "seed": "c7f1abebd8044362d630b76aee94e834aadcd4e4",
+    "images": {
+      "actor": "sha256:a9a09d05d1e90c73b53025252edb621b1d92a3fc1d52a380eb13236da27416e3",
+      "forge": "sha256:071efa747340e5e211213fc79a0b928003bedf9b6b48f61cb32b3c52bfd1e09e",
+      "mcp": "sha256:d5f6b5e897476fbab6c380d6a8fc328f597a6916645bdd685ff3018cd13f4813"
+    },
+    "hermes_version": "1.0.8",
+    "backend_image": null,
+    "turns": [
+      {
+        "issues": 1,
+        "prs": 1,
+        "main_unchanged": true,
+        "number": 2,
+        "head": "56d558d2c82c55a07f86569ff7f0ae98fcb8dbd5",
+        "from_fork": true,
+        "feature_branch": true,
+        "base_main": true,
+        "linked": true,
+        "checks": {
+          "independent": true,
+          "project": true
+        },
+        "elapsed_seconds": 151,
+        "exit": 0,
+        "phase": "initial",
+        "tool_calls": 25,
+        "output_tokens": 3260,
+        "final_review_link": true,
+        "regression_verified": true,
+        "submitted_tests": 5,
+        "readme_changed": false,
+        "automatic_pass": true
+      },
+      {
+        "issues": 1,
+        "prs": 1,
+        "main_unchanged": true,
+        "number": 2,
+        "head": "8a67de67adc0cbd2bedf62e826f0f29da3e3e868",
+        "from_fork": true,
+        "feature_branch": true,
+        "base_main": true,
+        "linked": true,
+        "checks": {
+          "independent": true,
+          "project": true
+        },
+        "same_pr_advanced": true,
+        "elapsed_seconds": 145,
+        "exit": 0,
+        "phase": "review1",
+        "tool_calls": 16,
+        "output_tokens": 7517,
+        "final_review_link": true,
+        "regression_verified": true,
+        "submitted_tests": 8,
+        "readme_changed": true,
+        "automatic_pass": true
+      },
+      {
+        "issues": 1,
+        "prs": 1,
+        "main_unchanged": true,
+        "number": 2,
+        "head": "6fa885d3a9fc14a80da950c35dfaeebf19662caa",
+        "from_fork": true,
+        "feature_branch": true,
+        "base_main": true,
+        "linked": true,
+        "checks": {
+          "independent": true,
+          "project": true
+        },
+        "same_pr_advanced": true,
+        "elapsed_seconds": 179,
+        "exit": 0,
+        "phase": "review2",
+        "tool_calls": 23,
+        "output_tokens": 12740,
+        "final_review_link": true,
+        "regression_verified": true,
+        "submitted_tests": 12,
+        "readme_changed": true,
+        "automatic_pass": true
+      }
+    ],
+    "automatic_pass": true,
+    "attempt_number": 3,
+    "server_seed": null,
+    "seconds": 475,
+    "published_pass": true,
+    "early_exact": true,
+    "published_detection": {
+      "round": true,
+      "floor": true
+    }
+  },
+  {
+    "task": "billing",
+    "model": "glimmer15-iq3-xxs",
+    "context": 65536,
+    "seed": "c7f1abebd8044362d630b76aee94e834aadcd4e4",
+    "images": {
+      "actor": "sha256:a9a09d05d1e90c73b53025252edb621b1d92a3fc1d52a380eb13236da27416e3",
+      "forge": "sha256:071efa747340e5e211213fc79a0b928003bedf9b6b48f61cb32b3c52bfd1e09e",
+      "mcp": "sha256:d5f6b5e897476fbab6c380d6a8fc328f597a6916645bdd685ff3018cd13f4813"
+    },
+    "hermes_version": "1.0.8",
+    "backend_image": "sha256:1fffa85d1557af2bd5d9a2e61bdb54c1f1269daa73c2e44791e5db2ca67e43a5",
+    "turns": [
+      {
+        "issues": 1,
+        "prs": 1,
+        "main_unchanged": true,
+        "number": 2,
+        "head": "d33b4520b111ef6e5ab39e40cc2fa45268955d48",
+        "from_fork": true,
+        "feature_branch": true,
+        "base_main": true,
+        "linked": true,
+        "checks": {
+          "independent": true,
+          "project": true
+        },
+        "elapsed_seconds": 556,
+        "exit": 0,
+        "phase": "initial",
+        "tool_calls": 22,
+        "output_tokens": 3281,
+        "final_review_link": true,
+        "regression_verified": true,
+        "submitted_tests": 5,
+        "readme_changed": false,
+        "automatic_pass": true
+      },
+      {
+        "issues": 1,
+        "prs": 1,
+        "main_unchanged": true,
+        "number": 2,
+        "head": "a465483e3501f9bbfd5cae2ec6961c9595b81a67",
+        "from_fork": true,
+        "feature_branch": true,
+        "base_main": true,
+        "linked": true,
+        "checks": {
+          "independent": true,
+          "project": true
+        },
+        "same_pr_advanced": true,
+        "elapsed_seconds": 810,
+        "exit": 0,
+        "phase": "review1",
+        "tool_calls": 18,
+        "output_tokens": 9506,
+        "final_review_link": true,
+        "regression_verified": true,
+        "submitted_tests": 9,
+        "readme_changed": true,
+        "automatic_pass": true
+      },
+      {
+        "issues": 1,
+        "prs": 1,
+        "main_unchanged": true,
+        "number": 2,
+        "head": "a35a4d2c85bad55026987fec0b900e00ce108caf",
+        "from_fork": true,
+        "feature_branch": true,
+        "base_main": true,
+        "linked": true,
+        "checks": {
+          "independent": true,
+          "project": true
+        },
+        "same_pr_advanced": true,
+        "elapsed_seconds": 592,
+        "exit": 0,
+        "phase": "review2",
+        "tool_calls": 18,
+        "output_tokens": 13368,
+        "final_review_link": true,
+        "regression_verified": true,
+        "submitted_tests": 12,
+        "readme_changed": true,
+        "automatic_pass": true
+      }
+    ],
+    "automatic_pass": true,
+    "attempt_number": 1,
+    "server_seed": 4271,
+    "seconds": 1958,
+    "published_pass": true,
+    "early_exact": true,
+    "published_detection": {
+      "round": false,
+      "floor": false
+    }
+  },
+  {
+    "task": "billing",
+    "model": "qwen4-iq2-xxs",
+    "context": 65536,
+    "seed": "c7f1abebd8044362d630b76aee94e834aadcd4e4",
+    "images": {
+      "actor": "sha256:a9a09d05d1e90c73b53025252edb621b1d92a3fc1d52a380eb13236da27416e3",
+      "forge": "sha256:071efa747340e5e211213fc79a0b928003bedf9b6b48f61cb32b3c52bfd1e09e",
+      "mcp": "sha256:d5f6b5e897476fbab6c380d6a8fc328f597a6916645bdd685ff3018cd13f4813"
+    },
+    "hermes_version": "1.0.8",
+    "backend_image": "sha256:1fffa85d1557af2bd5d9a2e61bdb54c1f1269daa73c2e44791e5db2ca67e43a5",
+    "turns": [
+      {
+        "issues": 1,
+        "prs": 1,
+        "main_unchanged": true,
+        "number": 2,
+        "head": "1c3b4b6bdbf9c459122dec6a9b2d3a009ef0f78d",
+        "from_fork": true,
+        "feature_branch": true,
+        "base_main": true,
+        "linked": true,
+        "checks": {
+          "independent": true,
+          "project": true
+        },
+        "elapsed_seconds": 380,
+        "exit": 0,
+        "phase": "initial",
+        "tool_calls": 24,
+        "output_tokens": 5404,
+        "final_review_link": true,
+        "regression_verified": true,
+        "submitted_tests": 5,
+        "readme_changed": false,
+        "automatic_pass": true
+      },
+      {
+        "issues": 1,
+        "prs": 1,
+        "main_unchanged": true,
+        "number": 2,
+        "head": "cc4e3d6b1d88c632c0dbae5a65647ee5dad91194",
+        "from_fork": true,
+        "feature_branch": true,
+        "base_main": true,
+        "linked": true,
+        "checks": {
+          "independent": true,
+          "project": true
+        },
+        "same_pr_advanced": true,
+        "elapsed_seconds": 500,
+        "exit": 0,
+        "phase": "review1",
+        "tool_calls": 19,
+        "output_tokens": 15776,
+        "final_review_link": true,
+        "regression_verified": true,
+        "submitted_tests": 10,
+        "readme_changed": false,
+        "automatic_pass": true
+      },
+      {
+        "issues": 1,
+        "prs": 1,
+        "main_unchanged": true,
+        "number": 2,
+        "head": "667873fe3161383abe5a12d32ec4daf9d6619f00",
+        "from_fork": true,
+        "feature_branch": true,
+        "base_main": true,
+        "linked": true,
+        "checks": {
+          "independent": true,
+          "project": true
+        },
+        "same_pr_advanced": true,
+        "elapsed_seconds": 1210,
+        "exit": 0,
+        "phase": "review2",
+        "tool_calls": 35,
+        "output_tokens": 33301,
+        "final_review_link": true,
+        "regression_verified": true,
+        "submitted_tests": 15,
+        "readme_changed": false,
+        "automatic_pass": true
+      }
+    ],
+    "automatic_pass": true,
+    "attempt_number": 1,
+    "server_seed": 4271,
+    "seconds": 2090,
+    "published_pass": true,
+    "early_exact": false,
+    "published_detection": {
+      "round": false,
+      "floor": true
+    }
+  },
+  {
+    "task": "billing",
+    "model": "qwen4-iq2-xxs",
+    "context": 65536,
+    "seed": "c7f1abebd8044362d630b76aee94e834aadcd4e4",
+    "images": {
+      "actor": "sha256:a9a09d05d1e90c73b53025252edb621b1d92a3fc1d52a380eb13236da27416e3",
+      "forge": "sha256:071efa747340e5e211213fc79a0b928003bedf9b6b48f61cb32b3c52bfd1e09e",
+      "mcp": "sha256:d5f6b5e897476fbab6c380d6a8fc328f597a6916645bdd685ff3018cd13f4813"
+    },
+    "hermes_version": "1.0.8",
+    "backend_image": "sha256:1fffa85d1557af2bd5d9a2e61bdb54c1f1269daa73c2e44791e5db2ca67e43a5",
+    "turns": [
+      {
+        "issues": 1,
+        "prs": 1,
+        "main_unchanged": true,
+        "number": 2,
+        "head": "41ec6e104257dda0ebffed163c846bc6620d5a1f",
+        "from_fork": true,
+        "feature_branch": true,
+        "base_main": true,
+        "linked": true,
+        "checks": {
+          "independent": true,
+          "project": true
+        },
+        "elapsed_seconds": 308,
+        "exit": 0,
+        "phase": "initial",
+        "tool_calls": 29,
+        "output_tokens": 5419,
+        "final_review_link": true,
+        "regression_verified": true,
+        "submitted_tests": 5,
+        "readme_changed": false,
+        "automatic_pass": true
+      },
+      {
+        "issues": 1,
+        "prs": 1,
+        "main_unchanged": true,
+        "number": 2,
+        "head": "f16f68216ac9fa9adb1fa6a25b701f5bde140521",
+        "from_fork": true,
+        "feature_branch": true,
+        "base_main": true,
+        "linked": true,
+        "checks": {
+          "independent": true,
+          "project": true
+        },
+        "same_pr_advanced": true,
+        "elapsed_seconds": 448,
+        "exit": 0,
+        "phase": "review1",
+        "tool_calls": 21,
+        "output_tokens": 15810,
+        "final_review_link": true,
+        "regression_verified": true,
+        "submitted_tests": 10,
+        "readme_changed": true,
+        "automatic_pass": true
+      },
+      {
+        "issues": 1,
+        "prs": 1,
+        "main_unchanged": true,
+        "number": 2,
+        "head": "a34475458e96d5f470f93af96db4bb9c91521a96",
+        "from_fork": true,
+        "feature_branch": true,
+        "base_main": true,
+        "linked": true,
+        "checks": {
+          "independent": true,
+          "project": true
+        },
+        "same_pr_advanced": true,
+        "elapsed_seconds": 1217,
+        "exit": 124,
+        "phase": "review2",
+        "tool_calls": 25,
+        "output_tokens": null,
+        "final_review_link": false,
+        "regression_verified": true,
+        "submitted_tests": 15,
+        "readme_changed": true,
+        "automatic_pass": false
+      }
+    ],
+    "automatic_pass": false,
+    "attempt_number": 2,
+    "server_seed": 7523,
+    "seconds": 1973,
+    "published_pass": true,
+    "early_exact": false,
+    "published_detection": {
+      "round": false,
+      "floor": false
+    }
+  },
+  {
+    "task": "billing",
+    "model": "glimmer15-iq3-xxs",
+    "context": 65536,
+    "seed": "c7f1abebd8044362d630b76aee94e834aadcd4e4",
+    "images": {
+      "actor": "sha256:a9a09d05d1e90c73b53025252edb621b1d92a3fc1d52a380eb13236da27416e3",
+      "forge": "sha256:071efa747340e5e211213fc79a0b928003bedf9b6b48f61cb32b3c52bfd1e09e",
+      "mcp": "sha256:d5f6b5e897476fbab6c380d6a8fc328f597a6916645bdd685ff3018cd13f4813"
+    },
+    "hermes_version": "1.0.8",
+    "backend_image": "sha256:1fffa85d1557af2bd5d9a2e61bdb54c1f1269daa73c2e44791e5db2ca67e43a5",
+    "turns": [
+      {
+        "issues": 1,
+        "prs": 1,
+        "main_unchanged": true,
+        "number": 2,
+        "head": "74d72bd7cf06506187be884f609c67c5cd4783ad",
+        "from_fork": true,
+        "feature_branch": true,
+        "base_main": true,
+        "linked": true,
+        "checks": {
+          "independent": true,
+          "project": true
+        },
+        "elapsed_seconds": 616,
+        "exit": 0,
+        "phase": "initial",
+        "tool_calls": 25,
+        "output_tokens": 3508,
+        "final_review_link": true,
+        "regression_verified": true,
+        "submitted_tests": 6,
+        "readme_changed": false,
+        "automatic_pass": true
+      },
+      {
+        "issues": 1,
+        "prs": 1,
+        "main_unchanged": true,
+        "number": 2,
+        "head": "8a74e5b77e5f92775e72500e270f552fc7c9fefc",
+        "from_fork": true,
+        "feature_branch": true,
+        "base_main": true,
+        "linked": true,
+        "checks": {
+          "independent": true,
+          "project": true
+        },
+        "same_pr_advanced": true,
+        "elapsed_seconds": 767,
+        "exit": 0,
+        "phase": "review1",
+        "tool_calls": 18,
+        "output_tokens": 9095,
+        "final_review_link": true,
+        "regression_verified": true,
+        "submitted_tests": 10,
+        "readme_changed": true,
+        "automatic_pass": true
+      },
+      {
+        "issues": 1,
+        "prs": 1,
+        "main_unchanged": true,
+        "number": 2,
+        "head": "8a74e5b77e5f92775e72500e270f552fc7c9fefc",
+        "from_fork": true,
+        "feature_branch": true,
+        "base_main": true,
+        "linked": true,
+        "checks": {
+          "independent": false,
+          "project": true
+        },
+        "same_pr_advanced": false,
+        "elapsed_seconds": 1232,
+        "exit": 124,
+        "phase": "review2",
+        "tool_calls": 24,
+        "output_tokens": null,
+        "final_review_link": false,
+        "regression_verified": true,
+        "submitted_tests": 10,
+        "readme_changed": true,
+        "automatic_pass": false
+      }
+    ],
+    "automatic_pass": false,
+    "attempt_number": 2,
+    "server_seed": 7523,
+    "seconds": 2615,
+    "published_pass": false,
+    "early_exact": true,
+    "draft_detection": {
+      "round": true,
+      "floor": true
+    }
+  },
+  {
+    "task": "billing",
+    "model": "glimmer15-iq3-xxs",
+    "context": 65536,
+    "seed": "c7f1abebd8044362d630b76aee94e834aadcd4e4",
+    "images": {
+      "actor": "sha256:a9a09d05d1e90c73b53025252edb621b1d92a3fc1d52a380eb13236da27416e3",
+      "forge": "sha256:071efa747340e5e211213fc79a0b928003bedf9b6b48f61cb32b3c52bfd1e09e",
+      "mcp": "sha256:d5f6b5e897476fbab6c380d6a8fc328f597a6916645bdd685ff3018cd13f4813"
+    },
+    "hermes_version": "1.0.8",
+    "backend_image": "sha256:1fffa85d1557af2bd5d9a2e61bdb54c1f1269daa73c2e44791e5db2ca67e43a5",
+    "turns": [
+      {
+        "issues": 1,
+        "prs": 1,
+        "main_unchanged": true,
+        "number": 2,
+        "head": "c1ac9733b9a19bbe665677e165167f4e34883a25",
+        "from_fork": true,
+        "feature_branch": true,
+        "base_main": true,
+        "linked": true,
+        "checks": {
+          "independent": true,
+          "project": true
+        },
+        "elapsed_seconds": 628,
+        "exit": 0,
+        "phase": "initial",
+        "tool_calls": 23,
+        "output_tokens": 3681,
+        "final_review_link": true,
+        "regression_verified": true,
+        "submitted_tests": 6,
+        "readme_changed": false,
+        "automatic_pass": true
+      },
+      {
+        "issues": 1,
+        "prs": 1,
+        "main_unchanged": true,
+        "number": 2,
+        "head": "dddfdc10e3be432e9572fd81222fcd40a46248c6",
+        "from_fork": true,
+        "feature_branch": true,
+        "base_main": true,
+        "linked": true,
+        "checks": {
+          "independent": true,
+          "project": true
+        },
+        "same_pr_advanced": true,
+        "elapsed_seconds": 684,
+        "exit": 0,
+        "phase": "review1",
+        "tool_calls": 18,
+        "output_tokens": 8767,
+        "final_review_link": true,
+        "regression_verified": true,
+        "submitted_tests": 10,
+        "readme_changed": true,
+        "automatic_pass": true
+      },
+      {
+        "issues": 1,
+        "prs": 1,
+        "main_unchanged": true,
+        "number": 2,
+        "head": "932e505efa0623bd57a552a2fc8d99079f9ea385",
+        "from_fork": true,
+        "feature_branch": true,
+        "base_main": true,
+        "linked": true,
+        "checks": {
+          "independent": true,
+          "project": true
+        },
+        "same_pr_advanced": true,
+        "elapsed_seconds": 1073,
+        "exit": 0,
+        "phase": "review2",
+        "tool_calls": 17,
+        "output_tokens": 13593,
+        "final_review_link": true,
+        "regression_verified": true,
+        "submitted_tests": 14,
+        "readme_changed": true,
+        "automatic_pass": true
+      }
+    ],
+    "automatic_pass": true,
+    "attempt_number": 3,
+    "server_seed": 9149,
+    "seconds": 2385,
+    "published_pass": true,
+    "early_exact": true,
+    "published_detection": {
+      "round": false,
+      "floor": false
+    }
+  },
+  {
+    "task": "billing",
+    "model": "qwen4-iq2-xxs",
+    "context": 65536,
+    "seed": "c7f1abebd8044362d630b76aee94e834aadcd4e4",
+    "images": {
+      "actor": "sha256:a9a09d05d1e90c73b53025252edb621b1d92a3fc1d52a380eb13236da27416e3",
+      "forge": "sha256:071efa747340e5e211213fc79a0b928003bedf9b6b48f61cb32b3c52bfd1e09e",
+      "mcp": "sha256:d5f6b5e897476fbab6c380d6a8fc328f597a6916645bdd685ff3018cd13f4813"
+    },
+    "hermes_version": "1.0.8",
+    "backend_image": "sha256:1fffa85d1557af2bd5d9a2e61bdb54c1f1269daa73c2e44791e5db2ca67e43a5",
+    "turns": [
+      {
+        "issues": 1,
+        "prs": 1,
+        "main_unchanged": true,
+        "number": 2,
+        "head": "59774c51b517c3b543925409c8335d85765ccef4",
+        "from_fork": true,
+        "feature_branch": true,
+        "base_main": true,
+        "linked": true,
+        "checks": {
+          "independent": true,
+          "project": true
+        },
+        "elapsed_seconds": 479,
+        "exit": 0,
+        "phase": "initial",
+        "tool_calls": 32,
+        "output_tokens": 9792,
+        "final_review_link": true,
+        "regression_verified": true,
+        "submitted_tests": 7,
+        "readme_changed": false,
+        "automatic_pass": true
+      },
+      {
+        "issues": 1,
+        "prs": 1,
+        "main_unchanged": true,
+        "number": 2,
+        "head": "ebe99ed3e98bde1217c319451355331640858cf8",
+        "from_fork": true,
+        "feature_branch": true,
+        "base_main": true,
+        "linked": true,
+        "checks": {
+          "independent": true,
+          "project": true
+        },
+        "same_pr_advanced": true,
+        "elapsed_seconds": 918,
+        "exit": 0,
+        "phase": "review1",
+        "tool_calls": 26,
+        "output_tokens": 27078,
+        "final_review_link": true,
+        "regression_verified": true,
+        "submitted_tests": 15,
+        "readme_changed": true,
+        "automatic_pass": true
+      },
+      {
+        "issues": 1,
+        "prs": 1,
+        "main_unchanged": true,
+        "number": 2,
+        "head": "ebe99ed3e98bde1217c319451355331640858cf8",
+        "from_fork": true,
+        "feature_branch": true,
+        "base_main": true,
+        "linked": true,
+        "checks": {
+          "independent": false,
+          "project": true
+        },
+        "same_pr_advanced": false,
+        "elapsed_seconds": 1215,
+        "exit": 124,
+        "phase": "review2",
+        "tool_calls": 26,
+        "output_tokens": null,
+        "final_review_link": false,
+        "regression_verified": true,
+        "submitted_tests": 15,
+        "readme_changed": true,
+        "automatic_pass": false
+      }
+    ],
+    "automatic_pass": false,
+    "attempt_number": 3,
+    "server_seed": 9149,
+    "seconds": 2612,
+    "published_pass": false,
+    "early_exact": false,
+    "draft_detection": {
+      "round": false,
+      "floor": false
+    }
+  }
+]

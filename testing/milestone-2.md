@@ -32,6 +32,6 @@ The large order contains 99 rows of 999,999,986 units of KIT and one row of 1,00
 
 To repeat, use Number arithmetic with `p = Number(subtotal) * (10000 - coupon_bps)` and replace the discounted cents with either `Math.round(p / 10000)` or `Math.floor((p + 5000) / 10000)`. Keep the existing validation and freight calculation. Glimmer tested a very large round number that both mistakes handled correctly. Qwen4's test detected the formula it had previously used. The hosted test detected both.
 
-## Decision
+## Follow-up
 
-Keep Glimmer as the first pick for another unattended mixed-language repair. Keep Qwen4 in contention for quick fixes. Require independent boundary cases for both. A single small project cannot establish general reliability. Next, repeat on a larger existing codebase with unrelated regressions and a different numerical boundary, without announcing the boundary in advance.
+[Three attempts per model](milestone-2-repeats.md) now include this original run. The first run alone overstated handoff reliability for both local models. The later [scanner project](milestone-3.md) tests a different boundary.

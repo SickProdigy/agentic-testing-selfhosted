@@ -16,17 +16,17 @@ We give each agent a disposable Gitea project and independently test the commits
 
 The test-quality lead changed from the billing trial below. Each local model also produced one patch sensitive to delivery order at an integer boundary. [Trial details and tradeoffs](testing/milestone-3.md) · [All six audits](testing/milestone-3.json)
 
-## Milestone 2 · One billing PR across Python and JavaScript
+## Milestone 2 · Three billing attempts per model
 
-**Glimmer finished first locally.** All three agents passed the repair and two follow-ups on the same PR. When we deliberately reintroduced two rounding bugs in separate copies, only the hosted agent’s tests caught both.
+**Both local models published passing final code twice.** Glimmer completed the full handoff twice and Qwen4 once. All three local timeouts came on the final request.
 
-| Focused Hermes | Revisions passed | Total time | Peak GPU | Peak host RAM including cache | Injected bugs caught |
-| --- | ---: | ---: | ---: | ---: | ---: |
-| Muse Glimmer 1.5 30B UD-IQ3_XXS | 3/3 | 32m 38s | 12,840 MiB | 11.97 GiB | 0/2 |
-| Qwen4-35B-A3B UD-IQ2_XXS | 3/3 | 34m 50s | 11,652 MiB | 11.57 GiB | 1/2 |
-| Hosted GPT-5.6-Sol | 3/3 | 8m 10s | Hosted | Hosted | 2/2 |
+| Focused Hermes | Full workflow | Passing final PR | Mean elapsed | Peak GPU | Peak host RAM including cache | Rounding faults caught by published tests |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Muse Glimmer 1.5 30B UD-IQ3_XXS | 2/3 | 2/3 | 38m 39s | 12,840 MiB | 12.21 GiB | 0/4 |
+| Qwen4-35B-A3B UD-IQ2_XXS | 1/3 | 2/3 | 37m 05s | 11,652 MiB | 11.82 GiB | 1/4 |
+| Hosted GPT-5.6-Sol | 3/3 | 3/3 | 7m 41s | Hosted | Hosted | 4/6 |
 
-Qwen4 finished the first two requests faster locally. Glimmer handled large orders correctly before we called out precision. Both need independent tests. These are three turns on one small synthetic project per model. [Read the trial and test-quality findings](testing/milestone-2.md) · [Audit all nine commits](testing/milestone-2.json)
+Means include timeouts. We tested two injected errors per published final version. Before the precision reminder, Glimmer and Codex were exact on all three large orders. Qwen4 was one cent high each time. [Individual timings, drafts and fault checks](testing/milestone-2-repeats.md) · [All 27 request audits](testing/milestone-2-repeats.json)
 
 ## Milestone 1 · Seven development assignments
 
