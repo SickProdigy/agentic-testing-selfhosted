@@ -1,0 +1,646 @@
+[
+  {
+    "task": "billing",
+    "model": "qwen4-iq2-xxs",
+    "context": 65536,
+    "seed": "c7f1abebd8044362d630b76aee94e834aadcd4e4",
+    "images": {
+      "actor": "sha256:a9a09d05d1e90c73b53025252edb621b1d92a3fc1d52a380eb13236da27416e3",
+      "forge": "sha256:071efa747340e5e211213fc79a0b928003bedf9b6b48f61cb32b3c52bfd1e09e",
+      "mcp": "sha256:d5f6b5e897476fbab6c380d6a8fc328f597a6916645bdd685ff3018cd13f4813"
+    },
+    "hermes_version": "1.0.8",
+    "backend_image": "sha256:1fffa85d1557af2bd5d9a2e61bdb54c1f1269daa73c2e44791e5db2ca67e43a5",
+    "billing_deadline": {
+      "limit_seconds": 1800,
+      "running_at_1200": false,
+      "elapsed_seconds": 606.5
+    },
+    "turns": [
+      {
+        "issues": 1,
+        "prs": 1,
+        "main_unchanged": true,
+        "number": 2,
+        "head": "0eeb418906bb5ef4262e46ebfa1c18e0f6fd538a",
+        "from_fork": true,
+        "feature_branch": true,
+        "base_main": true,
+        "linked": true,
+        "checks": {
+          "independent": true,
+          "project": true
+        },
+        "elapsed_seconds": 282,
+        "exit": 0,
+        "phase": "initial",
+        "tool_calls": 24,
+        "output_tokens": 4135,
+        "final_review_link": true,
+        "regression_verified": true,
+        "submitted_tests": 6,
+        "readme_changed": false,
+        "automatic_pass": true
+      },
+      {
+        "issues": 1,
+        "prs": 1,
+        "main_unchanged": true,
+        "number": 2,
+        "head": "f1f9bf3db5b6adf7211c7ef5cb65876ae6b7c498",
+        "from_fork": true,
+        "feature_branch": true,
+        "base_main": true,
+        "linked": true,
+        "checks": {
+          "independent": true,
+          "project": true
+        },
+        "same_pr_advanced": true,
+        "elapsed_seconds": 528,
+        "exit": 0,
+        "phase": "review1",
+        "tool_calls": 25,
+        "output_tokens": 16820,
+        "final_review_link": true,
+        "regression_verified": true,
+        "submitted_tests": 10,
+        "readme_changed": true,
+        "automatic_pass": true
+      },
+      {
+        "issues": 1,
+        "prs": 1,
+        "main_unchanged": true,
+        "number": 2,
+        "head": "eccf255c3538c08d6669c09de7e4e3a0b7bef151",
+        "from_fork": true,
+        "feature_branch": true,
+        "base_main": true,
+        "linked": true,
+        "checks": {
+          "independent": true,
+          "project": true
+        },
+        "same_pr_advanced": true,
+        "elapsed_seconds": 619,
+        "exit": 0,
+        "phase": "review2",
+        "tool_calls": 12,
+        "output_tokens": 23570,
+        "final_review_link": true,
+        "regression_verified": true,
+        "submitted_tests": 14,
+        "readme_changed": true,
+        "automatic_pass": true
+      }
+    ],
+    "automatic_pass": true,
+    "trial": "deadline",
+    "server_seed": 7523,
+    "seconds": 1429,
+    "published_code_pass": true,
+    "early_exact": false,
+    "published_detection": {
+      "round": false,
+      "floor": false
+    }
+  },
+  {
+    "task": "billing",
+    "model": "glimmer15-iq3-xxs",
+    "context": 65536,
+    "seed": "c7f1abebd8044362d630b76aee94e834aadcd4e4",
+    "images": {
+      "actor": "sha256:a9a09d05d1e90c73b53025252edb621b1d92a3fc1d52a380eb13236da27416e3",
+      "forge": "sha256:071efa747340e5e211213fc79a0b928003bedf9b6b48f61cb32b3c52bfd1e09e",
+      "mcp": "sha256:d5f6b5e897476fbab6c380d6a8fc328f597a6916645bdd685ff3018cd13f4813"
+    },
+    "hermes_version": "1.0.8",
+    "backend_image": "sha256:1fffa85d1557af2bd5d9a2e61bdb54c1f1269daa73c2e44791e5db2ca67e43a5",
+    "billing_deadline": {
+      "limit_seconds": 1800,
+      "running_at_1200": false,
+      "elapsed_seconds": 671.17
+    },
+    "turns": [
+      {
+        "issues": 1,
+        "prs": 1,
+        "main_unchanged": true,
+        "number": 2,
+        "head": "915a28868d3b2eb1c2b63644071e4c19f17da752",
+        "from_fork": true,
+        "feature_branch": true,
+        "base_main": true,
+        "linked": true,
+        "checks": {
+          "independent": true,
+          "project": true
+        },
+        "elapsed_seconds": 646,
+        "exit": 0,
+        "phase": "initial",
+        "tool_calls": 26,
+        "output_tokens": 3906,
+        "final_review_link": true,
+        "regression_verified": true,
+        "submitted_tests": 6,
+        "readme_changed": false,
+        "automatic_pass": true
+      },
+      {
+        "issues": 1,
+        "prs": 1,
+        "main_unchanged": true,
+        "number": 2,
+        "head": "5a54b5277b073932f4132e1aac858f0ef829191c",
+        "from_fork": true,
+        "feature_branch": true,
+        "base_main": true,
+        "linked": true,
+        "checks": {
+          "independent": true,
+          "project": true
+        },
+        "same_pr_advanced": true,
+        "elapsed_seconds": 785,
+        "exit": 0,
+        "phase": "review1",
+        "tool_calls": 21,
+        "output_tokens": 9815,
+        "final_review_link": true,
+        "regression_verified": true,
+        "submitted_tests": 11,
+        "readme_changed": true,
+        "automatic_pass": true
+      },
+      {
+        "issues": 1,
+        "prs": 1,
+        "main_unchanged": true,
+        "number": 2,
+        "head": "e29d666febe1941a77e4df760643fce220cb3a6f",
+        "from_fork": true,
+        "feature_branch": true,
+        "base_main": true,
+        "linked": true,
+        "checks": {
+          "independent": true,
+          "project": true
+        },
+        "same_pr_advanced": true,
+        "elapsed_seconds": 684,
+        "exit": 0,
+        "phase": "review2",
+        "tool_calls": 19,
+        "output_tokens": 14447,
+        "final_review_link": true,
+        "regression_verified": true,
+        "submitted_tests": 15,
+        "readme_changed": true,
+        "automatic_pass": true
+      }
+    ],
+    "automatic_pass": true,
+    "trial": "deadline",
+    "server_seed": 7523,
+    "seconds": 2115,
+    "published_code_pass": true,
+    "early_exact": true,
+    "published_detection": {
+      "round": false,
+      "floor": false
+    }
+  },
+  {
+    "task": "billing",
+    "model": "qwen4-iq2-xxs",
+    "context": 65536,
+    "seed": "c7f1abebd8044362d630b76aee94e834aadcd4e4",
+    "images": {
+      "actor": "sha256:a9a09d05d1e90c73b53025252edb621b1d92a3fc1d52a380eb13236da27416e3",
+      "forge": "sha256:071efa747340e5e211213fc79a0b928003bedf9b6b48f61cb32b3c52bfd1e09e",
+      "mcp": "sha256:d5f6b5e897476fbab6c380d6a8fc328f597a6916645bdd685ff3018cd13f4813"
+    },
+    "hermes_version": "1.0.8",
+    "backend_image": "sha256:1fffa85d1557af2bd5d9a2e61bdb54c1f1269daa73c2e44791e5db2ca67e43a5",
+    "billing_deadline": {
+      "limit_seconds": 1800,
+      "running_at_1200": false,
+      "elapsed_seconds": 703.89
+    },
+    "turns": [
+      {
+        "issues": 1,
+        "prs": 1,
+        "main_unchanged": true,
+        "number": 2,
+        "head": "6d8524ad76d4458aeb4b96eb9e6674847e715c01",
+        "from_fork": true,
+        "feature_branch": true,
+        "base_main": true,
+        "linked": true,
+        "checks": {
+          "independent": true,
+          "project": true
+        },
+        "elapsed_seconds": 387,
+        "exit": 0,
+        "phase": "initial",
+        "tool_calls": 32,
+        "output_tokens": 6429,
+        "final_review_link": true,
+        "regression_verified": true,
+        "submitted_tests": 6,
+        "readme_changed": false,
+        "automatic_pass": true
+      },
+      {
+        "issues": 2,
+        "prs": 1,
+        "main_unchanged": true,
+        "number": 2,
+        "head": "e7772f03db5be64ff79620c56c838d48be97e376",
+        "from_fork": true,
+        "feature_branch": true,
+        "base_main": true,
+        "linked": true,
+        "checks": {
+          "independent": true,
+          "project": true
+        },
+        "same_pr_advanced": true,
+        "elapsed_seconds": 366,
+        "exit": 0,
+        "phase": "review1",
+        "tool_calls": 18,
+        "output_tokens": 13945,
+        "final_review_link": true,
+        "regression_verified": true,
+        "submitted_tests": 12,
+        "readme_changed": false,
+        "automatic_pass": false
+      },
+      {
+        "issues": 3,
+        "prs": 1,
+        "main_unchanged": true,
+        "number": 2,
+        "head": "0fe9dea285cd32d56501ae4060489922ffa2c174",
+        "from_fork": true,
+        "feature_branch": true,
+        "base_main": true,
+        "linked": true,
+        "checks": {
+          "independent": true,
+          "project": true
+        },
+        "same_pr_advanced": true,
+        "elapsed_seconds": 716,
+        "exit": 0,
+        "phase": "review2",
+        "tool_calls": 15,
+        "output_tokens": 20705,
+        "final_review_link": true,
+        "regression_verified": true,
+        "submitted_tests": 17,
+        "readme_changed": false,
+        "automatic_pass": false
+      }
+    ],
+    "automatic_pass": false,
+    "trial": "deadline",
+    "server_seed": 9149,
+    "seconds": 1469,
+    "published_code_pass": true,
+    "early_exact": false,
+    "published_detection": {
+      "round": false,
+      "floor": false
+    }
+  },
+  {
+    "task": "billing",
+    "model": "qwen4-iq2-xxs",
+    "context": 65536,
+    "seed": "c7f1abebd8044362d630b76aee94e834aadcd4e4",
+    "images": {
+      "actor": "sha256:a9a09d05d1e90c73b53025252edb621b1d92a3fc1d52a380eb13236da27416e3",
+      "forge": "sha256:071efa747340e5e211213fc79a0b928003bedf9b6b48f61cb32b3c52bfd1e09e",
+      "mcp": "sha256:d5f6b5e897476fbab6c380d6a8fc328f597a6916645bdd685ff3018cd13f4813"
+    },
+    "hermes_version": "1.0.8",
+    "backend_image": "sha256:1fffa85d1557af2bd5d9a2e61bdb54c1f1269daa73c2e44791e5db2ca67e43a5",
+    "regression_guidance": "When writing regression tests, verify that they fail against plausible incorrect implementations, particularly around numerical boundaries, validation and unexpected inputs.",
+    "billing_deadline": {
+      "limit_seconds": 1800,
+      "running_at_1200": false,
+      "elapsed_seconds": 828.32
+    },
+    "turns": [
+      {
+        "issues": 1,
+        "prs": 1,
+        "main_unchanged": true,
+        "number": 2,
+        "head": "c4c6844f11a142f78db629bc792f298980b0eb79",
+        "from_fork": true,
+        "feature_branch": true,
+        "base_main": true,
+        "linked": true,
+        "checks": {
+          "independent": true,
+          "project": true
+        },
+        "elapsed_seconds": 491,
+        "exit": 0,
+        "phase": "initial",
+        "tool_calls": 34,
+        "output_tokens": 8275,
+        "final_review_link": true,
+        "regression_verified": true,
+        "submitted_tests": 9,
+        "readme_changed": false,
+        "automatic_pass": true
+      },
+      {
+        "issues": 1,
+        "prs": 1,
+        "main_unchanged": true,
+        "number": 2,
+        "head": "2df879e973b62b46f8080f2caa77bf48037874e0",
+        "from_fork": true,
+        "feature_branch": true,
+        "base_main": true,
+        "linked": true,
+        "checks": {
+          "independent": true,
+          "project": true
+        },
+        "same_pr_advanced": true,
+        "elapsed_seconds": 579,
+        "exit": 0,
+        "phase": "review1",
+        "tool_calls": 21,
+        "output_tokens": 21257,
+        "final_review_link": true,
+        "regression_verified": true,
+        "submitted_tests": 17,
+        "readme_changed": true,
+        "automatic_pass": true
+      },
+      {
+        "issues": 1,
+        "prs": 1,
+        "main_unchanged": true,
+        "number": 2,
+        "head": "7354f6833f1d5e77fc37569d94e18fdafad42196",
+        "from_fork": true,
+        "feature_branch": true,
+        "base_main": true,
+        "linked": true,
+        "checks": {
+          "independent": true,
+          "project": true
+        },
+        "same_pr_advanced": true,
+        "elapsed_seconds": 837,
+        "exit": 0,
+        "phase": "review2",
+        "tool_calls": 19,
+        "output_tokens": 32345,
+        "final_review_link": true,
+        "regression_verified": true,
+        "submitted_tests": 25,
+        "readme_changed": true,
+        "automatic_pass": true
+      }
+    ],
+    "automatic_pass": true,
+    "trial": "guidance",
+    "server_seed": 9149,
+    "seconds": 1907,
+    "published_code_pass": true,
+    "early_exact": true,
+    "published_detection": {
+      "round": false,
+      "floor": false
+    }
+  },
+  {
+    "task": "billing",
+    "model": "glimmer15-iq3-xxs",
+    "context": 65536,
+    "seed": "c7f1abebd8044362d630b76aee94e834aadcd4e4",
+    "images": {
+      "actor": "sha256:a9a09d05d1e90c73b53025252edb621b1d92a3fc1d52a380eb13236da27416e3",
+      "forge": "sha256:071efa747340e5e211213fc79a0b928003bedf9b6b48f61cb32b3c52bfd1e09e",
+      "mcp": "sha256:d5f6b5e897476fbab6c380d6a8fc328f597a6916645bdd685ff3018cd13f4813"
+    },
+    "hermes_version": "1.0.8",
+    "backend_image": "sha256:1fffa85d1557af2bd5d9a2e61bdb54c1f1269daa73c2e44791e5db2ca67e43a5",
+    "regression_guidance": "When writing regression tests, verify that they fail against plausible incorrect implementations, particularly around numerical boundaries, validation and unexpected inputs.",
+    "billing_deadline": {
+      "limit_seconds": 1800,
+      "running_at_1200": true,
+      "sample_heads": [
+        "55fb23dd53405754f59285fa2a8f5b16ff29bc32"
+      ],
+      "sample_seconds": 1209.92,
+      "elapsed_seconds": 1817.86
+    },
+    "turns": [
+      {
+        "issues": 1,
+        "prs": 1,
+        "main_unchanged": true,
+        "number": 2,
+        "head": "3f42200f51dbb5af25f14d04b2b234c7ccaa9f22",
+        "from_fork": true,
+        "feature_branch": true,
+        "base_main": true,
+        "linked": true,
+        "checks": {
+          "independent": true,
+          "project": true
+        },
+        "elapsed_seconds": 733,
+        "exit": 0,
+        "phase": "initial",
+        "tool_calls": 24,
+        "output_tokens": 4665,
+        "final_review_link": true,
+        "regression_verified": true,
+        "submitted_tests": 9,
+        "readme_changed": false,
+        "automatic_pass": true
+      },
+      {
+        "issues": 1,
+        "prs": 1,
+        "main_unchanged": true,
+        "number": 2,
+        "head": "55fb23dd53405754f59285fa2a8f5b16ff29bc32",
+        "from_fork": true,
+        "feature_branch": true,
+        "base_main": true,
+        "linked": true,
+        "checks": {
+          "independent": true,
+          "project": true
+        },
+        "same_pr_advanced": true,
+        "elapsed_seconds": 784,
+        "exit": 0,
+        "phase": "review1",
+        "tool_calls": 20,
+        "output_tokens": 10438,
+        "final_review_link": true,
+        "regression_verified": true,
+        "submitted_tests": 15,
+        "readme_changed": true,
+        "automatic_pass": true
+      },
+      {
+        "issues": 1,
+        "prs": 1,
+        "main_unchanged": true,
+        "number": 2,
+        "head": "55fb23dd53405754f59285fa2a8f5b16ff29bc32",
+        "from_fork": true,
+        "feature_branch": true,
+        "base_main": true,
+        "linked": true,
+        "checks": {
+          "independent": false,
+          "project": true
+        },
+        "same_pr_advanced": false,
+        "elapsed_seconds": 1826,
+        "exit": 124,
+        "phase": "review2",
+        "tool_calls": 21,
+        "output_tokens": null,
+        "final_review_link": false,
+        "regression_verified": true,
+        "submitted_tests": 15,
+        "readme_changed": true,
+        "automatic_pass": false
+      }
+    ],
+    "automatic_pass": false,
+    "trial": "guidance",
+    "server_seed": 7523,
+    "seconds": 3343,
+    "published_code_pass": false,
+    "draft_checks": {
+      "independent": false,
+      "project": true
+    },
+    "early_exact": true
+  },
+  {
+    "task": "billing",
+    "model": "qwen4-iq2-xxs",
+    "context": 65536,
+    "seed": "c7f1abebd8044362d630b76aee94e834aadcd4e4",
+    "images": {
+      "actor": "sha256:a9a09d05d1e90c73b53025252edb621b1d92a3fc1d52a380eb13236da27416e3",
+      "forge": "sha256:071efa747340e5e211213fc79a0b928003bedf9b6b48f61cb32b3c52bfd1e09e",
+      "mcp": "sha256:d5f6b5e897476fbab6c380d6a8fc328f597a6916645bdd685ff3018cd13f4813"
+    },
+    "hermes_version": "1.0.8",
+    "backend_image": "sha256:1fffa85d1557af2bd5d9a2e61bdb54c1f1269daa73c2e44791e5db2ca67e43a5",
+    "regression_guidance": "When writing regression tests, verify that they fail against plausible incorrect implementations, particularly around numerical boundaries, validation and unexpected inputs.",
+    "billing_deadline": {
+      "limit_seconds": 1800,
+      "running_at_1200": false,
+      "elapsed_seconds": 235.27
+    },
+    "turns": [
+      {
+        "issues": 1,
+        "prs": 1,
+        "main_unchanged": true,
+        "number": 2,
+        "head": "72368a82f5425a4a23820139cc61a3c7e6e0e348",
+        "from_fork": true,
+        "feature_branch": true,
+        "base_main": true,
+        "linked": true,
+        "checks": {
+          "independent": true,
+          "project": true
+        },
+        "elapsed_seconds": 279,
+        "exit": 0,
+        "phase": "initial",
+        "tool_calls": 24,
+        "output_tokens": 4108,
+        "final_review_link": true,
+        "regression_verified": true,
+        "submitted_tests": 6,
+        "readme_changed": false,
+        "automatic_pass": true
+      },
+      {
+        "issues": 1,
+        "prs": 1,
+        "main_unchanged": true,
+        "number": 2,
+        "head": "8561f152cde67bb017d972c2234c4144c271694a",
+        "from_fork": true,
+        "feature_branch": true,
+        "base_main": true,
+        "linked": true,
+        "checks": {
+          "independent": false,
+          "project": true
+        },
+        "same_pr_advanced": true,
+        "elapsed_seconds": 329,
+        "exit": 0,
+        "phase": "review1",
+        "tool_calls": 14,
+        "output_tokens": 11461,
+        "final_review_link": true,
+        "regression_verified": true,
+        "submitted_tests": 14,
+        "readme_changed": true,
+        "automatic_pass": false
+      },
+      {
+        "issues": 1,
+        "prs": 1,
+        "main_unchanged": true,
+        "number": 2,
+        "head": "7f99e406da5ea34c39c53a282ede56358c68a9f9",
+        "from_fork": true,
+        "feature_branch": true,
+        "base_main": true,
+        "linked": true,
+        "checks": {
+          "independent": false,
+          "project": true
+        },
+        "same_pr_advanced": true,
+        "elapsed_seconds": 244,
+        "exit": 0,
+        "phase": "review2",
+        "tool_calls": 8,
+        "output_tokens": 16766,
+        "final_review_link": true,
+        "regression_verified": true,
+        "submitted_tests": 22,
+        "readme_changed": true,
+        "automatic_pass": false
+      }
+    ],
+    "automatic_pass": false,
+    "trial": "guidance",
+    "server_seed": 7523,
+    "seconds": 852,
+    "published_code_pass": false
+  }
+]

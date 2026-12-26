@@ -4,6 +4,12 @@ The goal is a self-hosted coding agent I can work with the way I use Codex or Cl
 
 We give each agent a disposable Gitea project and independently test the commits it publishes. Local models run through Hermes and llama.cpp on one 16 GiB Tesla P100. A hosted Hermes-Codex run provides a reference on the same assignments.
 
+## Latest trial · Can more time improve PR delivery?
+
+We replayed the three billing cases that previously timed out. With a 30-minute final limit, all three standard-profile runs actually finished the final request in under 12 minutes. Two completed the full workflow. The third opened extra issues. With a test-writing instruction, only one of three completed the full workflow. One PR passed its own 22 tests while rounding a half-cent the wrong way.
+
+**Keep independent checks and the 20-minute default.** These six selected attempts give us no evidence that the extra time rescued a handoff. [Read the paired comparison](testing/billing-deadline.md) · [Audit all six attempts](testing/billing-deadline.json)
+
 ## Milestone 3 · Two fresh runs per model
 
 **All six scanner repairs passed.** Qwen4 was faster locally. Glimmer's tests caught all six deliberately introduced replay errors in both runs. We tested each PR on separate copies to measure what its tests would catch later.
