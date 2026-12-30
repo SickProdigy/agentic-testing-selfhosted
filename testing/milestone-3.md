@@ -10,7 +10,7 @@ The task was to repair an 11-file stockroom project. Python handles reconciliati
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | Glimmer 1.5 30B UD-IQ3_XXS | 15m 29s | 18m 23s | 16m 56s | 2/2 | 6/6 | 6/6 | 12.29 GiB | 12,840 MiB |
 | Qwen4-35B-A3B UD-IQ2_XXS | 11m 03s | 9m 32s | 10m 17.5s | 2/2 | 2/6 | 2/6 | 11.96 GiB | 11,652 MiB |
-| Hosted GPT-5.6-Sol | 3m 25s | 3m 33s | 3m 29s | 2/2 | 6/6 | 6/6 | Hosted | Hosted |
+| Codex GPT-5.6-Sol | 3m 25s | 3m 33s | 3m 29s | 2/2 | 6/6 | 6/6 | N/A | N/A |
 
 ## What counted as a pass
 
@@ -20,13 +20,13 @@ Each attempt started at the same commit on a fresh disposable Gitea instance. Th
 
 We introduced three defects separately in Python and Node on disposable copies of every passing commit. The original six project tests missed all six faults on a working control. The independent checks rejected every modified copy. The figures above count detections by each agent's submitted suite alone.
 
-| Injected behavior | Glimmer | Qwen4 | Hosted |
+| Injected behavior | Glimmer | Qwen4 | Codex |
 | --- | ---: | ---: | ---: |
 | Count an identical delivery twice | 4/4 | 4/4 | 4/4 |
 | Admit a later sequence when floating-point conversion loses precision | 4/4 | 0/4 | 4/4 |
 | Drop future rows before validating conflicts | 4/4 | 0/4 | 4/4 |
 
-Each row covers two runtimes in two attempts. Qwen4's first suite used two very large numbers far apart. Both still compared correctly after conversion to floating point. Glimmer and the hosted agent used cases close enough to expose the precision loss. Test count alone was misleading. Qwen4's first submission contained 14 tests and Glimmer's contained 12.
+Each row covers two runtimes in two attempts. Qwen4's first suite used two very large numbers far apart. Both still compared correctly after conversion to floating point. Glimmer and Codex used cases close enough to expose the precision loss. Test count alone was misleading. Qwen4's first submission contained 14 tests and Glimmer's contained 12.
 
 ## A separate finding about event order
 
@@ -36,6 +36,6 @@ Qwen4 run 1 and Glimmer run 2 rejected the order that temporarily crossed the li
 
 ## Interpreting the comparison
 
-Mean time includes fetching and grading, excludes provisioning and weights loading, and uses both attempts. The agent had 20 minutes per request. Local order was Glimmer, Qwen4, Qwen4, Glimmer with fresh llama.cpp containers, server seeds 4271 and 7523 by round, and a 65,536-token slot on one 16 GiB P100. Hosted runs used provider defaults and overlapped the first Glimmer trial. Host peaks include loading and file cache. [Backend measurements](/SickProdigy/llm-backend-testing) under `p100.md` give per-run memory and speed.
+Mean time includes fetching and grading, excludes provisioning and weights loading, and uses both attempts. The agent had 20 minutes per request. Local order was Glimmer, Qwen4, Qwen4, Glimmer with fresh llama.cpp containers, server seeds 4271 and 7523 by round, and a 65,536-token slot on one 16 GiB P100. Codex runs used provider defaults for remote inference (memory marked N/A) and overlapped the first Glimmer trial. Host peaks include loading and file cache. [Backend measurements](/SickProdigy/llm-backend-testing) under `p100.md` give per-run memory and speed.
 
 These are repeats of one synthetic project. In [Milestone 2](milestone-2.md), Qwen4's tests caught one rounding mistake and Glimmer's missed both. The lead reversed here. Keep independent tests for both models. The [billing repeats](milestone-2-repeats.md) reuse the original prompts and two arithmetic probes. Keep billing and scanner scores separate.

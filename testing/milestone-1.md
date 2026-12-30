@@ -2,13 +2,13 @@
 
 December 22, 2026
 
-**Muse Glimmer 1.5 30B passed 7/7 assignments on a single 16 GiB P100. Qwen4 passed 6/7.** The hosted Hermes-Codex reference also passed 7/7. Glimmer is our first choice for the next mixed-language trial. Qwen4 finished the Python CLI, JavaScript repair and combined feature request faster than Glimmer.
+**Muse Glimmer 1.5 30B passed 7/7 assignments on a single 16 GiB P100. Qwen4 passed 6/7.** The Codex reference also passed 7/7. Glimmer is our first choice for the next mixed-language trial. Qwen4 finished the Python CLI, JavaScript repair and combined feature request faster than Glimmer.
 
 | Focused Hermes 1.0.8 | Passed | Total graded time | Sampled peak VRAM | Peak host RAM |
 | --- | ---: | ---: | ---: | ---: |
 | Muse Glimmer 1.5 30B UD-IQ3_XXS | 7/7 | 90m 36s | 12,840 MiB | 13.07 GiB |
 | Qwen4-35B-A3B UD-IQ2_XXS | 6/7 | 75m 52s | 11,654 MiB | 11.97 GiB |
-| Hosted GPT-5.6-Sol via Hermes-Codex | 7/7 | 21m 37s | Hosted | Hosted |
+| Codex GPT-5.6-Sol | 7/7 | 21m 37s | N/A | N/A |
 
 Times sum all ten requests per model, including the C++ miss. Host RAM is the llama.cpp container peak including charged cache and model loading. See [backend testing](/SickProdigy/llm-backend-testing) for sampling details. One run per assignment gives us a shortlist. It cannot establish parity with Codex in an editor or predict reliability on a large project.
 
@@ -43,15 +43,15 @@ Glimmer took longer than Qwen4 on the initial fix, then finished the overall seq
 
 One attempt per model per project. These are observed results from small projects with explicit acceptance criteria. They do not establish unattended reliability on an existing large application. The Docker task constrained the image recipe, and the Python greenfield task started with a project guide and a trivial test. Agents had a checkout and repository guidance. They did not have to initialize a forge account or an empty repository.
 
-The hosted reference used GPT-5.6-Sol through the Hermes-Codex provider with its default context. Each agent ran in a fresh container on the same Hermes 1.0.8 image, with the same focused Gitea tools, task-specific file permissions, starting commit and user request. Only synthetic work went to the hosted provider. We used a separate disposable Gitea server for every assignment. No real projects were modified.
+Hermes-Codex used GPT-5.6-Sol with the provider’s default context. Its remote inference memory is marked N/A. Each agent ran in a fresh container on the same Hermes 1.0.8 image, with the same focused Gitea tools, task-specific file permissions, starting commit and user request. Only synthetic work went to OpenAI. We used a separate disposable Gitea server for every assignment. No real projects were modified.
 
-Both local models used llama.cpp b13449 on the same 16 GiB P100, one 65,536-token slot, Q4_0 K/V cache, automatic placement, six CPU threads, seed 4271 and a 512-token reasoning budget. The local runs were sequential. Some hosted trials overlapped the Qwen4 window. Other workloads continued on the server. Elapsed time covers agent execution through grading and excludes model loading and fixture provisioning. Each request had a 20-minute limit and a 60-turn agent budget.
+Both local models used llama.cpp b13449 on the same 16 GiB P100, one 65,536-token slot, Q4_0 K/V cache, automatic placement, six CPU threads, seed 4271 and a 512-token reasoning budget. The local runs were sequential. Some Codex trials overlapped the Qwen4 window. Other workloads continued on the server. Elapsed time covers agent execution through grading and excludes model loading and fixture provisioning. Each request had a 20-minute limit and a 60-turn agent budget.
 
 ## Verification
 
 The operator fetched each PR head into a separate checkout. The grader checked the fork, feature branch, linked upstream issue, base branch and unchanged upstream main. The publication receipt binds tests to the submitted file tree. We checked that new tests failed on the original source and passed on the submission, ran the submitted tests again, checked independent behavior and verified the final reply contained the review URL. Follow-ups also needed to descend from the previous commit on the same PR. The independent checks rejected the starting code and accepted reference fixes before scoring.
 
-We manually checked usage examples for the incident CLI and combined alert options, plus build and run instructions for the container. Qwen4 put Docker instructions in the app module docstring. The Docker grader built only the specified recipe through an isolated builder and queried the non-root service from a second container. In the first hosted deployment check the grader copied a Git 100644 file as 0600, preventing the service user from reading it. We reproduced that error and rechecked the unchanged commit after fixing the mode. The original time includes the failed probe. The JSON lists the 2.7-second recheck separately.
+We manually checked usage examples for the incident CLI and combined alert options, plus build and run instructions for the container. Qwen4 put Docker instructions in the app module docstring. The Docker grader built only the specified recipe through an isolated builder and queried the non-root service from a second container. In the first Codex deployment check the grader copied a Git 100644 file as 0600, preventing the service user from reading it. We reproduced that error and rechecked the unchanged commit after fixing the mode. The original time includes the failed probe. The JSON lists the 2.7-second recheck separately.
 
 ## Why C++ changed the ranking
 

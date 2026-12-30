@@ -2,7 +2,9 @@
 
 The goal is a self-hosted coding agent I can work with the way I use Codex or Claude. I want to describe a feature or bug once, leave the agent working, and come back to a change I can review. It should find its way around the repository, choose the right tools, fix problems it discovers while testing, and carry a follow-up request through to the same pull request without needing each step spelled out.
 
-We give each agent a disposable Gitea project and independently test the commits it publishes. Local models run through Hermes and llama.cpp on one 16 GiB Tesla P100. A hosted Hermes-Codex run provides a reference on the same assignments.
+We give each agent a disposable Gitea project and independently test the commits it publishes. Local models run through Hermes and llama.cpp on one 16 GiB Tesla P100. Hermes-Codex ran the same assignments using OpenAI’s GPT-5.6-Sol. **N/A** in the memory columns means Codex ran inference remotely. We measured only the local llama.cpp servers.
+
+Future Codex comparisons will use GPT-6.2-Sol and report its results separately.
 
 [Upcoming Glimmer and Qwen4 trials](testing/worker-candidates.md) · Model identity checks and managed worker comparisons
 
@@ -20,7 +22,7 @@ We replayed the three billing cases that previously timed out. With a 30-minute 
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | Muse Glimmer 1.5 30B UD-IQ3_XXS | 2/2 | 15m 29s | 18m 23s | 16m 56s | 6/6, 6/6 | 12,840 MiB | 12.29 GiB |
 | Qwen4-35B-A3B UD-IQ2_XXS | 2/2 | 11m 03s | 9m 32s | 10m 17.5s | 2/6, 2/6 | 11,652 MiB | 11.96 GiB |
-| Hosted GPT-5.6-Sol | 2/2 | 3m 25s | 3m 33s | 3m 29s | 6/6, 6/6 | Hosted | Hosted |
+| Codex GPT-5.6-Sol | 2/2 | 3m 25s | 3m 33s | 3m 29s | 6/6, 6/6 | N/A | N/A |
 
 The test-quality lead changed from the billing trial below. Each local model also produced one patch sensitive to delivery order at an integer boundary. [Trial details and tradeoffs](testing/milestone-3.md) · [All six audits](testing/milestone-3.json)
 
@@ -32,19 +34,19 @@ The test-quality lead changed from the billing trial below. Each local model als
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
 | Muse Glimmer 1.5 30B UD-IQ3_XXS | 2/3 | 2/3 | 38m 39s | 12,840 MiB | 12.21 GiB | 0/4 |
 | Qwen4-35B-A3B UD-IQ2_XXS | 1/3 | 2/3 | 37m 05s | 11,652 MiB | 11.82 GiB | 1/4 |
-| Hosted GPT-5.6-Sol | 3/3 | 3/3 | 7m 41s | Hosted | Hosted | 4/6 |
+| Codex GPT-5.6-Sol | 3/3 | 3/3 | 7m 41s | N/A | N/A | 4/6 |
 
 Means include timeouts. We tested two injected errors per published final version. Before the precision reminder, Glimmer and Codex were exact on all three large orders. Qwen4 was one cent high each time. [Individual timings, drafts and fault checks](testing/milestone-2-repeats.md) · [All 27 request audits](testing/milestone-2-repeats.json)
 
 ## Milestone 1 · Seven development assignments
 
-**Muse Glimmer 1.5 30B passed 7/7 assignments on a single 16 GiB P100. Qwen4 passed 6/7.** The hosted Hermes-Codex reference also passed 7/7. That result led us to test Glimmer alongside Qwen4 in Milestone 2. Qwen4 finished the Python CLI, JavaScript repair and combined feature request faster than Glimmer.
+**Muse Glimmer 1.5 30B passed 7/7 assignments on a single 16 GiB P100. Qwen4 passed 6/7.** The Codex reference also passed 7/7. That result led us to test Glimmer alongside Qwen4 in Milestone 2. Qwen4 finished the Python CLI, JavaScript repair and combined feature request faster than Glimmer.
 
 | Focused Hermes 1.0.8 | Passed | Total graded time | Sampled peak VRAM | Peak host RAM |
 | --- | ---: | ---: | ---: | ---: |
 | Muse Glimmer 1.5 30B UD-IQ3_XXS | 7/7 | 90m 36s | 12,840 MiB | 13.07 GiB |
 | Qwen4-35B-A3B UD-IQ2_XXS | 6/7 | 75m 52s | 11,654 MiB | 11.97 GiB |
-| Hosted GPT-5.6-Sol via Hermes-Codex | 7/7 | 21m 37s | Hosted | Hosted |
+| Codex GPT-5.6-Sol | 7/7 | 21m 37s | N/A | N/A |
 
 Times sum all ten requests per model, including the C++ miss. Host RAM is the llama.cpp container peak including charged cache and model loading. See [backend testing](/SickProdigy/llm-backend-testing) for sampling details. One run per assignment gives us a shortlist. It cannot establish parity with Codex in an editor or predict reliability on a large project.
 
@@ -72,7 +74,7 @@ Qwen4 passed both requests on two distinct projects and finished fastest in both
 | Qwen4-35B-A3B UD-IQ2_XXS | Pass · 5m 35s | Pass · 5m 04s | 10m 39s | 12.01 GiB | 2.57 GiB | 11,652 MiB |
 | Muse Glimmer 1.5 30B UD-IQ3_XXS | Pass · 11m 40s | Pass · 10m 06s | 21m 46s | 11.95 GiB | 1.20 GiB | 12,840 MiB |
 
-Both stayed within the preferred 16 GiB host budget, including charged file cache, with a 24 GiB container ceiling. These times exclude model startup. The [seven-assignment comparison](testing/milestone-1.md) extends this work to more languages and a hosted reference. [Requests, independent checks and PR revisions](testing/worker-limit.md)
+Both stayed within the preferred 16 GiB host budget, including charged file cache, with a 24 GiB container ceiling. These times exclude model startup. The [seven-assignment comparison](testing/milestone-1.md) extends this work to more languages and a Codex reference. [Requests, independent checks and PR revisions](testing/worker-limit.md)
 
 A later [focused Hermes repeat](testing/worker-limit.md#backend-comparison) tested three Qwen4 quantizations on the same repair. All passed. IQ2_XXS used the least sampled VRAM and finished in 9m 29s with ordinary decoding. Built-in speculative decoding took 9m 18s.
 

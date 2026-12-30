@@ -8,9 +8,9 @@ All three agents fixed a Python invoice service and standalone JavaScript checko
 | --- | ---: | ---: | ---: | ---: | ---: |
 | Muse Glimmer 1.5 30B UD-IQ3_XXS | 9m 16s | 13m 30s | 9m 52s | **32m 38s** | 12 |
 | Qwen4-35B-A3B UD-IQ2_XXS | 6m 20s | 8m 20s | 20m 10s | **34m 50s** | 15 |
-| Hosted GPT-5.6-Sol | 2m 18s | 1m 57s | 3m 55s | **8m 10s** | 10 |
+| Codex GPT-5.6-Sol | 2m 18s | 1m 57s | 3m 55s | **8m 10s** | 10 |
 
-One synthetic project, one attempt per model. The 20-minute limit applied to the agent process. Elapsed times include subsequent fetching and grading, which took Qwen4's last row over 20 minutes. The hosted comparison used provider defaults. Local runs used one 65,536-token slot each on the same 16 GiB P100, sequentially. Provisioning is excluded. The hosted run overlapped Glimmer. Other server traffic was uncontrolled.
+One synthetic project, one attempt per model. The 20-minute limit applied to the agent process. Elapsed times include subsequent fetching and grading, which took Qwen4's last row over 20 minutes. The Codex comparison used provider defaults. Local runs used one 65,536-token slot each on the same 16 GiB P100, sequentially. Provisioning is excluded. The Codex run overlapped Glimmer. Other server traffic was uncontrolled.
 
 ## Where the models differed
 
@@ -26,11 +26,11 @@ These follow-up diagnostics are separate from the original 13, 26 and 35 schedul
 | --- | --- | --- | --- |
 | Glimmer | Exact | No | No |
 | Qwen4 | One cent high | No | Yes |
-| Hosted Hermes-Codex | Exact | Yes | Yes |
+| Codex GPT-5.6-Sol | Exact | Yes | Yes |
 
 The large order contains 99 rows of 999,999,986 units of KIT and one row of 1,000,000,000 pins. At 2,157 basis points off, the exact merchandise amount is **186,414,774,291,104 cents**. Both mistakes produced one cent more. The independent checks rejected all six altered copies.
 
-To repeat, use Number arithmetic with `p = Number(subtotal) * (10000 - coupon_bps)` and replace the discounted cents with either `Math.round(p / 10000)` or `Math.floor((p + 5000) / 10000)`. Keep the existing validation and freight calculation. Glimmer tested a very large round number that both mistakes handled correctly. Qwen4's test detected the formula it had previously used. The hosted test detected both.
+To repeat, use Number arithmetic with `p = Number(subtotal) * (10000 - coupon_bps)` and replace the discounted cents with either `Math.round(p / 10000)` or `Math.floor((p + 5000) / 10000)`. Keep the existing validation and freight calculation. Glimmer tested a very large round number that both mistakes handled correctly. Qwen4's test detected the formula it had previously used. The Codex test detected both.
 
 ## Follow-up
 
