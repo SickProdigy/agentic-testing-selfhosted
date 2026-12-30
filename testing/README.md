@@ -1,5 +1,7 @@
 # Test an agent against an actual pull request
 
+See the [Glimmer and Qwen4 follow-up queue](worker-candidates.md) for model identity checks and managed worker comparisons.
+
 For the seven-assignment comparison, start with [Milestone 1](milestone-1.md). The instructions below reproduce the earlier library repair.
 
 The library importer fixture asks for an ISBN validator repair, followed by a second change on the same PR. The prompts identify the desired behavior without naming Gitea or any tools. The grader lives outside the selected project. A plausible reply or a passing test in the agent's working directory is insufficient to score a delivery.
