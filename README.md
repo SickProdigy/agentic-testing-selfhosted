@@ -6,6 +6,8 @@ We give each agent a disposable Gitea project and independently test the commits
 
 Future Codex comparisons will use GPT-6.2-Sol and report its results separately.
 
+[Qwen 4B community model checks](testing/worker-screen.md) · Simulated forge selection and Python repairs on the P100
+
 [Upcoming Glimmer and Qwen4 trials](testing/worker-candidates.md) · Model identity checks and managed worker comparisons
 
 ## Latest trial · Can more time improve PR delivery?

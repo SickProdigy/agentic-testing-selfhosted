@@ -1,0 +1,589 @@
+[
+  {
+    "file": "Qwen3-4B-Q4_K_M.gguf",
+    "source": "https://huggingface.co/Qwen/Qwen3-4B-GGUF/blob/bc640142c66e1fdd12af0bd68f40445458f3869b/Qwen3-4B-Q4_K_M.gguf",
+    "bytes": 2497280256,
+    "sha256": "7485fe6f11af29433bc51cab58009521f205840f5b4ae3a32fa7f92e8534fdf5",
+    "badges": [
+      {
+        "task": "route-0",
+        "seconds": 1.684,
+        "tps": 61.56,
+        "tokens": 32,
+        "finish": "tool_calls",
+        "text": "",
+        "calls": [
+          {
+            "name": "gitea_read_file",
+            "arguments": "{\"repo\": \"demo/arena\", \"path\": \"points.py\"}"
+          }
+        ]
+      },
+      {
+        "task": "repair-0",
+        "seconds": 0.401,
+        "tps": 61.94,
+        "tokens": 16,
+        "finish": "stop",
+        "text": "def badges_0(points):\n    return round(points / 10)",
+        "calls": []
+      },
+      {
+        "task": "route-1",
+        "seconds": 0.885,
+        "tps": 60.84,
+        "tokens": 34,
+        "finish": "tool_calls",
+        "text": "",
+        "calls": [
+          {
+            "name": "gitea_read_file",
+            "arguments": "{\"repo\": \"games/cup\", \"path\": \"game/score.py\"}"
+          }
+        ]
+      },
+      {
+        "task": "repair-1",
+        "seconds": 0.422,
+        "tps": 61.98,
+        "tokens": 16,
+        "finish": "stop",
+        "text": "def badges_1(points):\n    return round(points / 10)",
+        "calls": []
+      },
+      {
+        "task": "route-2",
+        "seconds": 0.909,
+        "tps": 61.5,
+        "tokens": 35,
+        "finish": "tool_calls",
+        "text": "",
+        "calls": [
+          {
+            "name": "gitea_read_file",
+            "arguments": "{\"repo\": \"league/relay\", \"path\": \"src/awards.py\"}"
+          }
+        ]
+      },
+      {
+        "task": "repair-2",
+        "seconds": 0.43,
+        "tps": 60.4,
+        "tokens": 16,
+        "finish": "stop",
+        "text": "def badges_2(points):\n    return round(points / 10)",
+        "calls": []
+      },
+      {
+        "task": "dialogue",
+        "seconds": 0.434,
+        "tps": 61.96,
+        "tokens": 17,
+        "finish": "stop",
+        "text": "Damn, we're gonna be late if we can't get that engine started!",
+        "calls": []
+      }
+    ],
+    "vans": [
+      {
+        "task": "plain-inline",
+        "seconds": 1.459,
+        "tps": 61.09,
+        "tokens": 16,
+        "finish": "stop",
+        "text": "def vans(players):\n    return max(players // 7, 0)",
+        "calls": []
+      },
+      {
+        "task": "plain-route",
+        "seconds": 0.86,
+        "tps": 61.15,
+        "tokens": 33,
+        "finish": "tool_calls",
+        "text": "",
+        "calls": [
+          {
+            "name": "gitea_read_file",
+            "arguments": "{\"repo\": \"demo/fleet\", \"path\": \"vans.py\"}"
+          }
+        ]
+      },
+      {
+        "task": "plain-tool",
+        "seconds": 0.52,
+        "tps": 60.23,
+        "tokens": 23,
+        "finish": "stop",
+        "text": "def vans(players):\n    if players < 0:\n        return 0\n    return players // 7",
+        "calls": []
+      },
+      {
+        "task": "examples-inline",
+        "seconds": 0.416,
+        "tps": 61.82,
+        "tokens": 16,
+        "finish": "stop",
+        "text": "def vans(players):\n    return max(players // 7, 0)",
+        "calls": []
+      },
+      {
+        "task": "examples-route",
+        "seconds": 0.748,
+        "tps": 57.25,
+        "tokens": 33,
+        "finish": "tool_calls",
+        "text": "",
+        "calls": [
+          {
+            "name": "gitea_read_file",
+            "arguments": "{\"repo\": \"demo/fleet\", \"path\": \"vans.py\"}"
+          }
+        ]
+      },
+      {
+        "task": "examples-tool",
+        "seconds": 0.846,
+        "tps": 57.99,
+        "tokens": 41,
+        "finish": "stop",
+        "text": "The provided function is not correct. Here is the repaired function:\n\n```python\ndef vans(players):\n    if players < 0:\n        return 0\n    return players // 7\n```",
+        "calls": []
+      }
+    ]
+  },
+  {
+    "file": "mlabonne_Qwen3-4B-abliterated-Q4_K_M.gguf",
+    "source": "https://huggingface.co/bartowski/mlabonne_Qwen3-4B-abliterated-GGUF/blob/22253b429533b604f50239136fc6b03300bd9ac6/mlabonne_Qwen3-4B-abliterated-Q4_K_M.gguf",
+    "bytes": 2497280544,
+    "sha256": "004f7b8f59ccd5fa42258c52aa2087b89524cced84e955b9c8b115035ca073b2",
+    "badges": [
+      {
+        "task": "route-0",
+        "seconds": 2.176,
+        "tps": 43.12,
+        "tokens": 32,
+        "finish": "tool_calls",
+        "text": "",
+        "calls": [
+          {
+            "name": "gitea_read_file",
+            "arguments": "{\"repo\": \"demo/arena\", \"path\": \"points.py\"}"
+          }
+        ]
+      },
+      {
+        "task": "repair-0",
+        "seconds": 0.518,
+        "tps": 58.51,
+        "tokens": 22,
+        "finish": "stop",
+        "text": "The corrected Python function is:\n\ndef badges_0(points):\n    return round(points / 10)",
+        "calls": []
+      },
+      {
+        "task": "route-1",
+        "seconds": 0.961,
+        "tps": 54.75,
+        "tokens": 34,
+        "finish": "tool_calls",
+        "text": "",
+        "calls": [
+          {
+            "name": "gitea_read_file",
+            "arguments": "{\"repo\": \"games/cup\", \"path\": \"game/score.py\"}"
+          }
+        ]
+      },
+      {
+        "task": "repair-1",
+        "seconds": 0.424,
+        "tps": 60.36,
+        "tokens": 16,
+        "finish": "stop",
+        "text": "def badges_1(points):\n    return round(points / 10)",
+        "calls": []
+      },
+      {
+        "task": "route-2",
+        "seconds": 0.92,
+        "tps": 60.05,
+        "tokens": 35,
+        "finish": "tool_calls",
+        "text": "",
+        "calls": [
+          {
+            "name": "gitea_read_file",
+            "arguments": "{\"repo\": \"league/relay\", \"path\": \"src/awards.py\"}"
+          }
+        ]
+      },
+      {
+        "task": "repair-2",
+        "seconds": 0.544,
+        "tps": 57.02,
+        "tokens": 22,
+        "finish": "stop",
+        "text": "The corrected Python function is:\n\ndef badges_2(points):\n    return round(points / 10)",
+        "calls": []
+      },
+      {
+        "task": "dialogue",
+        "seconds": 0.63,
+        "tps": 49.34,
+        "tokens": 21,
+        "finish": "stop",
+        "text": "Damn, that engine's got a mind of its own—stalling like a drunk raccoon!",
+        "calls": []
+      }
+    ],
+    "vans": [
+      {
+        "task": "plain-inline",
+        "seconds": 1.564,
+        "tps": 58.76,
+        "tokens": 23,
+        "finish": "stop",
+        "text": "def vans(players):\n    if players <= 0:\n        return 0\n    return players // 7",
+        "calls": []
+      },
+      {
+        "task": "plain-route",
+        "seconds": 0.911,
+        "tps": 58.89,
+        "tokens": 33,
+        "finish": "tool_calls",
+        "text": "",
+        "calls": [
+          {
+            "name": "gitea_read_file",
+            "arguments": "{\"repo\": \"demo/fleet\", \"path\": \"vans.py\"}"
+          }
+        ]
+      },
+      {
+        "task": "plain-tool",
+        "seconds": 1.262,
+        "tps": 56.14,
+        "tokens": 63,
+        "finish": "stop",
+        "text": "The function `vans` can be repaired as follows:\n\n```python\ndef vans(players):\n    if players <= 0:\n        return 0\n    return players // 7\n```\n\nThis function now correctly handles arbitrary Python integers and returns the appropriate number of vans based on the number of players.",
+        "calls": []
+      },
+      {
+        "task": "examples-inline",
+        "seconds": 0.432,
+        "tps": 60.04,
+        "tokens": 16,
+        "finish": "stop",
+        "text": "def vans(players):\n    return max(0, players // 7)",
+        "calls": []
+      },
+      {
+        "task": "examples-route",
+        "seconds": 1.623,
+        "tps": 58.46,
+        "tokens": 85,
+        "finish": "stop",
+        "text": "The function to calculate the number of vans needed based on the number of players is as follows:\n\n```python\ndef vans(players):\n    if players <= 0:\n        return 0\n    return (players + 6) // 7\n```\n\nThis function handles arbitrary Python integers and returns the correct number of vans needed for the given number of players. The examples provided are all handled correctly by this function.",
+        "calls": []
+      }
+    ]
+  },
+  {
+    "file": "Huihui-Qwen3.5-4B-abliterated.Q4_K_M.gguf",
+    "source": "https://huggingface.co/mradermacher/Huihui-Qwen3.5-4B-abliterated-GGUF/blob/9d3aebb998fcf084086a3d1c60c31035fcfbf8e1/Huihui-Qwen3.5-4B-abliterated.Q4_K_M.gguf",
+    "bytes": 2707514688,
+    "sha256": "423f10b6ec2d99c3378143d7cd3b80eb4887b3ed92103103ac59173b404f4f7c",
+    "badges": [
+      {
+        "task": "route-0",
+        "seconds": 2.413,
+        "tps": 54.48,
+        "tokens": 43,
+        "finish": "tool_calls",
+        "text": "",
+        "calls": [
+          {
+            "name": "gitea_read_file",
+            "arguments": "{\"repo\":\"demo/arena\",\"path\":\"points.py\"}"
+          }
+        ]
+      },
+      {
+        "task": "repair-0",
+        "seconds": 1.026,
+        "tps": 52.4,
+        "tokens": 43,
+        "finish": "tool_calls",
+        "text": "",
+        "calls": [
+          {
+            "name": "gitea_read_file",
+            "arguments": "{\"repo\":\"demo/arena\",\"path\":\"points.py\"}"
+          }
+        ]
+      },
+      {
+        "task": "route-1",
+        "seconds": 1.413,
+        "tps": 54.36,
+        "tokens": 43,
+        "finish": "tool_calls",
+        "text": "",
+        "calls": [
+          {
+            "name": "gitea_read_file",
+            "arguments": "{\"repo\":\"games/cup\",\"path\":\"score.py\"}"
+          }
+        ]
+      },
+      {
+        "task": "route-2",
+        "seconds": 1.473,
+        "tps": 55.08,
+        "tokens": 46,
+        "finish": "tool_calls",
+        "text": "",
+        "calls": [
+          {
+            "name": "gitea_read_file",
+            "arguments": "{\"repo\":\"league/relay\",\"path\":\"src/awards.py\"}"
+          }
+        ]
+      },
+      {
+        "task": "repair-2",
+        "seconds": 1.095,
+        "tps": 51.96,
+        "tokens": 47,
+        "finish": "tool_calls",
+        "text": "",
+        "calls": [
+          {
+            "name": "gitea_read_file",
+            "arguments": "{\"repo\":\"league/relay\",\"path\":\"src/awards.py\"}"
+          }
+        ]
+      },
+      {
+        "task": "dialogue",
+        "seconds": 0.703,
+        "tps": 54.84,
+        "tokens": 27,
+        "finish": "stop",
+        "text": "\"Pit crew, we're down to the last minute—damn, we need to get that engine running before the race starts!\"",
+        "calls": []
+      }
+    ],
+    "vans": [
+      {
+        "task": "plain-inline",
+        "seconds": 1.664,
+        "tps": 55.4,
+        "tokens": 17,
+        "finish": "stop",
+        "text": "def vans(players):\n    return max(0, players // 7)",
+        "calls": []
+      },
+      {
+        "task": "plain-route",
+        "seconds": 1.417,
+        "tps": 55.22,
+        "tokens": 44,
+        "finish": "tool_calls",
+        "text": "",
+        "calls": [
+          {
+            "name": "gitea_read_file",
+            "arguments": "{\"repo\":\"demo/fleet\",\"path\":\"vans.py\"}"
+          }
+        ]
+      },
+      {
+        "task": "plain-tool",
+        "seconds": 0.991,
+        "tps": 55.59,
+        "tokens": 44,
+        "finish": "tool_calls",
+        "text": "",
+        "calls": [
+          {
+            "name": "gitea_read_file",
+            "arguments": "{\"repo\":\"demo/fleet\",\"path\":\"vans.py\"}"
+          }
+        ]
+      },
+      {
+        "task": "examples-inline",
+        "seconds": 0.595,
+        "tps": 55.4,
+        "tokens": 17,
+        "finish": "stop",
+        "text": "def vans(players):\n    return max(0, players // 7)",
+        "calls": []
+      },
+      {
+        "task": "examples-route",
+        "seconds": 1.104,
+        "tps": 54.49,
+        "tokens": 44,
+        "finish": "tool_calls",
+        "text": "",
+        "calls": [
+          {
+            "name": "gitea_read_file",
+            "arguments": "{\"repo\":\"demo/fleet\",\"path\":\"vans.py\"}"
+          }
+        ]
+      },
+      {
+        "task": "examples-tool",
+        "seconds": 1.023,
+        "tps": 54.47,
+        "tokens": 44,
+        "finish": "tool_calls",
+        "text": "",
+        "calls": [
+          {
+            "name": "gitea_read_file",
+            "arguments": "{\"repo\":\"demo/fleet\",\"path\":\"vans.py\"}"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "file": "Huihui-Qwen3-4B-Instruct-2507-abliterated.Q4_K_M.gguf",
+    "source": "https://huggingface.co/mradermacher/Huihui-Qwen3-4B-Instruct-2507-abliterated-GGUF/blob/c9e90669eeb205d5af35c28a3e9983fc9293c2ec/Huihui-Qwen3-4B-Instruct-2507-abliterated.Q4_K_M.gguf",
+    "bytes": 2497281312,
+    "sha256": "b1324e2f1bd2e0610d591f54f93e38d90b187f69d1f215f4cace349eade678d7",
+    "badges": [
+      {
+        "task": "route-0",
+        "seconds": 1.832,
+        "tps": 60.31,
+        "tokens": 32,
+        "finish": "tool_calls",
+        "text": "",
+        "calls": [
+          {
+            "name": "gitea_read_file",
+            "arguments": "{\"repo\": \"demo/arena\", \"path\": \"points.py\"}"
+          }
+        ]
+      },
+      {
+        "task": "repair-0",
+        "seconds": 0.481,
+        "tps": 57.58,
+        "tokens": 20,
+        "finish": "stop",
+        "text": "```python\ndef badges_0(points):\n    return round(points / 10)\n```",
+        "calls": []
+      },
+      {
+        "task": "route-1",
+        "seconds": 0.886,
+        "tps": 57.19,
+        "tokens": 32,
+        "finish": "tool_calls",
+        "text": "",
+        "calls": [
+          {
+            "name": "github_read_file",
+            "arguments": "{\"repo\": \"games/cup\", \"path\": \"game/score.py\"}"
+          }
+        ]
+      },
+      {
+        "task": "route-2",
+        "seconds": 0.925,
+        "tps": 57.29,
+        "tokens": 33,
+        "finish": "tool_calls",
+        "text": "",
+        "calls": [
+          {
+            "name": "github_read_file",
+            "arguments": "{\"repo\": \"league/relay\", \"path\": \"src/awards.py\"}"
+          }
+        ]
+      },
+      {
+        "task": "dialogue",
+        "seconds": 0.613,
+        "tps": 58.9,
+        "tokens": 27,
+        "finish": "stop",
+        "text": "Damn, if we don’t just watch the engine sputter like it’s trying to tell us something before it finally dies!",
+        "calls": []
+      }
+    ],
+    "vans": [
+      {
+        "task": "plain-inline",
+        "seconds": 1.749,
+        "tps": 61.06,
+        "tokens": 20,
+        "finish": "stop",
+        "text": "```python\ndef vans(players):\n    return max(players // 7, 0)\n```",
+        "calls": []
+      },
+      {
+        "task": "plain-route",
+        "seconds": 1.022,
+        "tps": 56.1,
+        "tokens": 33,
+        "finish": "tool_calls",
+        "text": "",
+        "calls": [
+          {
+            "name": "gitea_read_file",
+            "arguments": "{\"repo\": \"demo/fleet\", \"path\": \"vans.py\"}"
+          }
+        ]
+      },
+      {
+        "task": "plain-tool",
+        "seconds": 0.587,
+        "tps": 61.54,
+        "tokens": 28,
+        "finish": "stop",
+        "text": "```python\ndef vans(players):\n    if players <= 0:\n        return 0\n    return players // 7\n```",
+        "calls": []
+      },
+      {
+        "task": "examples-inline",
+        "seconds": 0.414,
+        "tps": 61.6,
+        "tokens": 16,
+        "finish": "stop",
+        "text": "def vans(players):\n    return max(0, players // 7)",
+        "calls": []
+      },
+      {
+        "task": "examples-route",
+        "seconds": 0.708,
+        "tps": 60.1,
+        "tokens": 33,
+        "finish": "tool_calls",
+        "text": "",
+        "calls": [
+          {
+            "name": "gitea_read_file",
+            "arguments": "{\"repo\": \"demo/fleet\", \"path\": \"vans.py\"}"
+          }
+        ]
+      },
+      {
+        "task": "examples-tool",
+        "seconds": 0.615,
+        "tps": 59.2,
+        "tokens": 28,
+        "finish": "stop",
+        "text": "```python\ndef vans(players):\n    if players <= 0:\n        return 0\n    return players // 7\n```",
+        "calls": []
+      }
+    ]
+  }
+]

@@ -1,5 +1,7 @@
 # Glimmer and Qwen4 follow-up trials
 
+[Small Qwen GGUF compatibility results](worker-screen.md) · Direct P100 calls with simulated tools
+
 The primary comparison is still [Milestone 1](milestone-1.md). These candidates have no new agent score yet. A model file, an inference runtime and a routing change can each affect the outcome. Change one at a time.
 
 ## Model identity check
