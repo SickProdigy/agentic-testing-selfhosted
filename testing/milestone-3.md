@@ -1,5 +1,7 @@
 # Milestone 3 · Scanner replay
 
+[January follow-up with OpenUncensored Qwen4 IQ2_M](openq-milestones.md#scanner-replay--2-of-2-complete)
+
 December 22, 2026 · [Six commit audits and individual fault results](milestone-3.json) · [Harness repository](/SickProdigy/llm-harness-testing) under `fixtures/milestone/warehouse` at `61811c3`
 
 **All six independent attempts delivered passing fork PRs.** Qwen4 finished sooner locally. Glimmer wrote tests that caught more of the replay errors. Neither local model consistently handled a separate ambiguous boundary the same way twice.

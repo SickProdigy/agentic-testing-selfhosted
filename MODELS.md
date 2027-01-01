@@ -21,19 +21,20 @@ The original [December prompts, results and C++ overflow](testing/milestone-1.md
 
 ## Longer projects
 
-Only the original UD Glimmer and UD Qwen4 configurations have results for both projects below. Their other quantizations and community variants have separate evidence.
+[January OpenUncensored Qwen4 attempts](testing/openq-milestones.md) · [Five commit audits](testing/openq-milestones.json) · December results below use the original UD files and Codex reference.
 
 ### Billing accuracy and PR handoff
 
-**Both local models published passing final code twice.** Glimmer completed the full handoff twice and Qwen4 once. All three local timeouts came on the final request.
+**Each local build delivered two passing final PRs in three attempts.** OpenUncensored Qwen4 was fastest on average. Its third coupon revision charged shipping incorrectly and the final request timed out.
 
 | Focused Hermes | Full workflow | Passing final PR | Mean elapsed | Peak GPU | Peak host RAM including cache | Rounding faults caught by published tests |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| OpenUncensored Qwen4 35B A3B IQ2_M | 2/3 | 2/3 | 24m 36s | 13,436 MiB | 9.42 GiB | 1/4 |
 | Muse Glimmer 1.5 30B UD-IQ3_XXS | 2/3 | 2/3 | 38m 39s | 12,840 MiB | 12.21 GiB | 0/4 |
 | Qwen4-35B-A3B UD-IQ2_XXS | 1/3 | 2/3 | 37m 05s | 11,652 MiB | 11.82 GiB | 1/4 |
 | Codex GPT-5.6-Sol | 3/3 | 3/3 | 7m 41s | N/A | N/A | 4/6 |
 
-Means include timeouts. We tested two injected errors per published final version. Before the precision reminder, Glimmer and Codex were exact on all three large orders. Qwen4 was one cent high each time. [Individual timings, drafts and fault checks](testing/milestone-2-repeats.md) · [All 27 request audits](testing/milestone-2-repeats.json)
+Means include timeouts. We tested two injected errors per passing final PR. Before the precision reminder, UD Glimmer and Codex were exact on all three large orders. Both Qwen4 builds were one cent high each time. [December timings and fault checks](testing/milestone-2-repeats.md) · [December request audits](testing/milestone-2-repeats.json)
 
 ### Extended billing deadline
 
@@ -43,15 +44,16 @@ We replayed the three billing cases that previously timed out. With a 30-minute 
 
 ### Scanner regression tests
 
-**All six scanner repairs passed.** Qwen4 was faster locally. Glimmer's tests caught all six deliberately introduced replay errors in both runs. We tested each PR on separate copies to measure what its tests would catch later.
+**All eight scanner repairs passed.** OpenUncensored Qwen4 finished fastest. UD Glimmer and Codex caught all six injected faults on both attempts.
 
 | Model | PRs passed | Run 1 | Run 2 | Mean | Faults caught per run | Peak GPU | Peak host RAM including cache |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| OpenUncensored Qwen4 35B A3B IQ2_M | 2/2 | 9m 10s | 9m 13s | 9m 11.5s | 6/6, 3/6 | 13,436 MiB | 9.16 GiB |
 | Muse Glimmer 1.5 30B UD-IQ3_XXS | 2/2 | 15m 29s | 18m 23s | 16m 56s | 6/6, 6/6 | 12,840 MiB | 12.29 GiB |
 | Qwen4-35B-A3B UD-IQ2_XXS | 2/2 | 11m 03s | 9m 32s | 10m 17.5s | 2/6, 2/6 | 11,652 MiB | 11.96 GiB |
 | Codex GPT-5.6-Sol | 2/2 | 3m 25s | 3m 33s | 3m 29s | 6/6, 6/6 | N/A | N/A |
 
-The test-quality lead changed from the billing trial above. Each local model also produced one patch sensitive to delivery order at an integer boundary. [Trial details and tradeoffs](testing/milestone-3.md) · [All six audits](testing/milestone-3.json)
+In a separate event-order probe, OpenUncensored Qwen4 accepted both orders twice. UD Qwen4 and UD Glimmer each produced one order-sensitive patch. [December trial details](testing/milestone-3.md) · [Six December audits](testing/milestone-3.json)
 
 ## Multi-file CLI repair
 

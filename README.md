@@ -26,7 +26,13 @@ January 1, 2027 · Focused Hermes 1.0.8 · llama.cpp b13449 · 65,536-token cont
 
 The agent had to open an upstream issue, work on a fork, add a regression test, publish a linked PR and return the review URL. We ran the submitted tests and independent checks against the published code. For example, an earlier Qwen4 build passed its own ten C++ tests but returned **−1** for an interval lasting **4,294,967,295** units. The January build passed that boundary check.
 
-The [longer billing and scanner trials](MODELS.md#longer-projects) used earlier model files. They show why we track code correctness, delivery and how well the agent’s tests catch new bugs separately.
+## Longer projects
+
+**OpenUncensored Qwen4 delivered 2/3 billing changes and 2/2 scanner repairs.** It averaged 24m 36s on billing and 9m 11.5s on scanner work, fastest locally on both. One billing PR charged $4.99 for free shipping even though its own tests passed. Its final revision never reached the PR.
+
+For scanner test coverage, the earlier UD Glimmer build caught 12/12 injected faults across two attempts. OpenUncensored Qwen4 caught 9/12. The two Glimmer files in the top three still need these longer trials.
+
+[Compare longer projects side by side](MODELS.md#longer-projects) · [Five Qwen4 attempts and failure details](testing/openq-milestones.md)
 
 ## Run the two services
 

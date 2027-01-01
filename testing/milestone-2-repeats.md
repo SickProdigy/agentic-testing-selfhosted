@@ -1,5 +1,7 @@
 # Milestone 2 · Three billing attempts per model
 
+[January follow-up with OpenUncensored Qwen4 IQ2_M](openq-milestones.md#billing--2-of-3-complete)
+
 December 22–23, 2026 UTC · [Per-request evidence](milestone-2-repeats.json) · [Recalculate totals](summarize_billing.py) · [Original trial and rounding formulas](milestone-2.md)
 
 Both local models published the correct final change twice. Glimmer also returned the review link twice, Qwen4 once. Codex GPT-5.6-Sol completed the entire workflow three times. All nine attempts passed the scheduled first and second stages. Every missed handoff occurred on the third request.
