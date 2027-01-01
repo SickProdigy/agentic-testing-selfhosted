@@ -19,7 +19,7 @@ The operator fetched each published head, checked the upstream issue link and fo
 
 Startup through grading used a 16 GiB Docker reservation, a 24 GiB host limit and disabled container swap. The resource logger read the cgroup memory peak (including file cache) and sampled anonymous memory and GPU memory about every ten seconds. Sampled container swap stayed at zero. Earlier batching-trial RAM values cover the graded requests only. One fresh attempt per model on each project measures observed delivery and timing; no hosted Codex control was run.
 
-[Model comparison and memory measurements](../README.md#multi-file-cli-repair)
+[Model comparison and memory measurements](../MODELS.md#multi-file-cli-repair)
 
 ## Same model across harnesses
 

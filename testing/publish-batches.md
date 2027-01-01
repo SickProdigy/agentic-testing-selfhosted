@@ -21,7 +21,7 @@ For each request, the runner fetched the published PR head and ran the project s
 | Qwen3.8 | `b4597783` | 3/3 · 6/6 | `8a85e6c6` | 7/7 · 17/17 |
 | Qwen3.6 | `7c45157d` | 0/3 · 8/8 | `22b3680b` | 2/7 · 22/22 |
 
-Project test counts vary because the agents added their own regression tests. Each published revision faced the same independent checks for its phase. [Model quantizations and elapsed times](../README.md#results-from-the-two-turn-coding-trial)
+Project test counts vary because the agents added their own regression tests. Each published revision faced the same independent checks for its phase. [Model quantizations and elapsed times](../MODELS.md#results-from-the-two-turn-coding-trial)
 
 ## Memory and timing for repeat runs
 

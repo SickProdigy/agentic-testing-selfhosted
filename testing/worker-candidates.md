@@ -4,7 +4,7 @@
 
 [Small Qwen GGUF compatibility results](worker-screen.md) · Direct P100 calls with simulated tools
 
-The primary comparison is still [Milestone 1](milestone-1.md). These candidates have no new agent score yet. A model file, an inference runtime and a routing change can each affect the outcome. Change one at a time.
+The primary comparison is still [Milestone 1](milestone-1.md). The [January run](milestone-1-january.md) covers GSQ-RCO Glimmer, AtomicChat Glimmer and OpenUncensored Qwen4 via focused Hermes. The optional publisher runtime and managed-worker comparisons remain separate. A model file, an inference runtime and a routing change can each affect the outcome. Change one at a time.
 
 ## Model identity check
 
@@ -20,7 +20,7 @@ The [model card](https://huggingface.co/alesha-pro/Muse-Glimmer-1.5-30B-Uncensor
 
 | Candidate | First check | Status |
 | --- | --- | --- |
-| Glimmer GSQ-RCO IQ3_XXS | Use the verified GGUF on stock llama.cpp with the focused Hermes profile | File verified. Full PR trial pending |
+| Glimmer GSQ-RCO IQ3_XXS | Use the verified GGUF on stock llama.cpp with the focused Hermes profile | File verified. Passed 7/7 on the P100 |
 | Glimmer publisher runtime | Compare identical weights and prompts with the optional mode off and on, on compatible hardware | Hardware pending |
 | [Qwen4-35B-A3B GSQ-RCO](https://huggingface.co/alesha-pro/Qwen4-35B-A3B-GSQ-RCO-Uncensored-GGUF) | Check total memory including auxiliary tables, engine support and tool calls | Pending compatibility check |
 | [Qwen4-35B-A3B alternative quants](https://huggingface.co/alesha-pro/Qwen4-35B-A3B-Uncensored-GGUF) | Compare against the historical UD-IQ2_XXS control and deduplicate by digest | Pending compatibility check |

@@ -1,6 +1,6 @@
 # Milestone 1 · Autonomous software development
 
-December 22, 2026
+December 22, 2026 · [January follow-up with three more GGUFs](milestone-1-january.md)
 
 **Muse Glimmer 1.5 30B passed 7/7 assignments on a single 16 GiB P100. Qwen4 passed 6/7.** The Codex reference also passed 7/7. Glimmer is our first choice for the next mixed-language trial. Qwen4 finished the Python CLI, JavaScript repair and combined feature request faster than Glimmer.
 

@@ -4,7 +4,7 @@ December 31, 2026 – January 1, 2027 UTC
 
 [Individual responses and measurements](large-worker-screen.json) · [4B controls and scoring rules](worker-screen.md) · [Original Glimmer file identity](worker-candidates.md)
 
-**Keep Glimmer GSQ-RCO IQ3_XXS as the reference.** It solved all seven coding checks. AtomicChat IQ3_XXS also passed all five tool-based cases. Two direct answers ran out of tokens. The smaller AtomicChat IQ2_XXS generated faster but selected GitHub on every badge task.
+**Glimmer GSQ-RCO IQ3_XXS led the short probe.** The [subsequent Hermes comparison](milestone-1-january.md) found all three finalists passed seven projects and Qwen4 finished fastest. GSQ-RCO solved all seven short coding checks. AtomicChat IQ3_XXS also passed all five tool-based cases. Two direct answers ran out of tokens. The smaller AtomicChat IQ2_XXS generated faster but selected GitHub on every badge task.
 
 ## Coding results
 
