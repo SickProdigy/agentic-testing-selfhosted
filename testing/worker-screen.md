@@ -45,7 +45,7 @@ After seeing stock Qwen3 and mlabonne copy the bug, we added a [second probe](wo
 
 **No complete passes in 16 conversations.** All eight inline answers used floor division, which sends zero vans for one player. Five tool cases made the same error after reading the file. Huihui Qwen3.5 requested the file again twice. In the last case, mlabonne gave a correct ceiling formula with examples but skipped the required read. These are two small tasks under one sampling configuration. They do not rank full Hermes workflows or establish a general difference in refusal rates.
 
-## Larger candidates
+## Larger candidates identified during the 4B trial
 
 - [AtomicChat Glimmer IQ3_XXS](https://huggingface.co/AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF/blob/c4b679d3abdb77d18bfb3c8bab7cf8848471c458/Muse-Glimmer-1.5-30B-Uncensored-IQ3_XXS.gguf) is a 10.38 GiB candidate to try alone on a 16 GiB P100. Verify the actual tensor layout, template and GPU placement before comparing with the [Strata control](worker-candidates.md). The file alone exceeds 8 GiB.
-- [OpenUncensored Qwen4 via bartowski](https://huggingface.co/bartowski/OpenUncensored_Qwen4-35B-A3B-Uncensored-GGUF/tree/e5f9144f581c49e996fcd679039991ca77d894e1) is 23.77 GiB even at IQ2_M. This particular release would require much more CPU placement. Both figures are file sizes from the publisher inventory. Neither model was loaded in this trial.
+- [OpenUncensored Qwen4 via bartowski](https://huggingface.co/bartowski/OpenUncensored_Qwen4-35B-A3B-Uncensored-GGUF/tree/e5f9144f581c49e996fcd679039991ca77d894e1) is 23.77 GiB even at IQ2_M. This particular release would require much more CPU placement. Both figures are file sizes from the publisher inventory. The [subsequent larger-model trial](large-worker-screen.md) measured both on the P100.
