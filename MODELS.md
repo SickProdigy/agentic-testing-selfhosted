@@ -15,26 +15,28 @@ Compare rows **within the same task**. Each table names its own test and model f
 | Qwen4 35B A3B UD-IQ2_XXS | 6/7 | 75m 52s | 11,654 MiB | 11.97 GiB |
 | Codex GPT-5.6-Sol via Hermes-Codex | 7/7 | 21m 37s | Remote | Remote |
 
-The first three rows are January’s runs. The last three are December’s. We order local files by completed assignments and break ties by total graded time. The hosted row gives a reference on the same projects. December’s Glimmer also passed everything but took 4m 20s longer than AtomicChat. December’s Qwen4 missed the C++ overflow case. The January Qwen4 passed it. Their weights and quantizations both differ. See the [full December model history](testing/history/models/README.md) for earlier tests and excluded candidates.
+The first three rows are January’s runs. The last three are December’s. This table covers the seven assignments only. The [README](README.md#top-three-on-the-tesla-p100) includes five additional attempts per January build. Here we order local files by completed assignments and break ties by total graded time. The hosted row gives a reference on the same projects. December’s Glimmer also passed everything but took 4m 20s longer than AtomicChat. December’s Qwen4 missed the C++ overflow case. The January Qwen4 passed it. Their weights and quantizations both differ. See the [full December model history](testing/history/models/README.md) for earlier tests and excluded candidates.
 
 The original [December prompts, results and C++ overflow](testing/milestone-1.md) and [January follow-up](testing/milestone-1-january.md) use the same seven projects. The [December evidence](testing/milestone-1.json) includes the hosted reference. Graded time excludes model loading and includes unsuccessful requests. A failed first PR can also leave fewer revisions to time.
 
 ## Longer projects
 
-[January OpenUncensored Qwen4 attempts](testing/openq-milestones.md) · [Five commit audits](testing/openq-milestones.json) · December results below use the original UD files and Codex reference.
+[January Glimmer results](testing/glimmer-milestones.md) · [Ten Glimmer audits](testing/glimmer-milestones.json) · [January Qwen4 results](testing/openq-milestones.md) · [Five Qwen4 audits](testing/openq-milestones.json)
 
 ### Billing accuracy and PR handoff
 
-**Each local build delivered two passing final PRs in three attempts.** OpenUncensored Qwen4 was fastest on average. Its third coupon revision charged shipping incorrectly and the final request timed out.
+**GSQ-RCO was the only local build to deliver all three billing PRs.** OpenUncensored Qwen4 was fastest on average. AtomicChat’s second run coincided with heavy disk pressure and left a passing draft unpublished.
 
 | Focused Hermes | Full workflow | Passing final PR | Mean elapsed | Peak GPU | Peak host RAM including cache | Rounding faults caught by published tests |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Muse Glimmer 1.5 30B GSQ-RCO IQ3_XXS | 3/3 | 3/3 | 31m 51s | 10,524 MiB | 8.56 GiB | 0/6 |
+| AtomicChat Muse Glimmer 1.5 30B IQ3_XXS | 2/3 | 2/3 | 40m 01s | 11,120 MiB | 9.78 GiB | 2/4 |
 | OpenUncensored Qwen4 35B A3B IQ2_M | 2/3 | 2/3 | 24m 36s | 13,436 MiB | 9.42 GiB | 1/4 |
 | Muse Glimmer 1.5 30B UD-IQ3_XXS | 2/3 | 2/3 | 38m 39s | 12,840 MiB | 12.21 GiB | 0/4 |
 | Qwen4-35B-A3B UD-IQ2_XXS | 1/3 | 2/3 | 37m 05s | 11,652 MiB | 11.82 GiB | 1/4 |
 | Codex GPT-5.6-Sol | 3/3 | 3/3 | 7m 41s | N/A | N/A | 4/6 |
 
-Means include timeouts. We tested two injected errors per passing final PR. Before the precision reminder, UD Glimmer and Codex were exact on all three large orders. Both Qwen4 builds were one cent high each time. [December timings and fault checks](testing/milestone-2-repeats.md) · [December request audits](testing/milestone-2-repeats.json)
+Means include timeouts. We tested two injected errors per passing final PR. Before the precision reminder, GSQ-RCO, UD Glimmer and Codex were exact on all three large orders. AtomicChat was exact once. Both Qwen4 builds were one cent high each time. [December timings and fault checks](testing/milestone-2-repeats.md) · [December request audits](testing/milestone-2-repeats.json)
 
 ### Extended billing deadline
 
@@ -44,16 +46,18 @@ We replayed the three billing cases that previously timed out. With a 30-minute 
 
 ### Scanner regression tests
 
-**All eight scanner repairs passed.** OpenUncensored Qwen4 finished fastest. UD Glimmer and Codex caught all six injected faults on both attempts.
+**Eleven of twelve scanner attempts delivered a passing PR.** OpenUncensored Qwen4 finished fastest locally. GSQ-RCO, UD Glimmer and Codex caught all six faults twice. AtomicChat’s second attempt timed out with a passing local draft.
 
 | Model | PRs passed | Run 1 | Run 2 | Mean | Faults caught per run | Peak GPU | Peak host RAM including cache |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| Muse Glimmer 1.5 30B GSQ-RCO IQ3_XXS | 2/2 | 17m 49s | 15m 52s | 16m 50.5s | 6/6, 6/6 | 10,522 MiB | 7.29 GiB |
+| AtomicChat Muse Glimmer 1.5 30B IQ3_XXS | 1/2 | 16m 29s | 20m 21s timeout | 18m 25s | 4/6, unpublished | 11,120 MiB | 10.11 GiB |
 | OpenUncensored Qwen4 35B A3B IQ2_M | 2/2 | 9m 10s | 9m 13s | 9m 11.5s | 6/6, 3/6 | 13,436 MiB | 9.16 GiB |
 | Muse Glimmer 1.5 30B UD-IQ3_XXS | 2/2 | 15m 29s | 18m 23s | 16m 56s | 6/6, 6/6 | 12,840 MiB | 12.29 GiB |
 | Qwen4-35B-A3B UD-IQ2_XXS | 2/2 | 11m 03s | 9m 32s | 10m 17.5s | 2/6, 2/6 | 11,652 MiB | 11.96 GiB |
 | Codex GPT-5.6-Sol | 2/2 | 3m 25s | 3m 33s | 3m 29s | 6/6, 6/6 | N/A | N/A |
 
-In a separate event-order probe, OpenUncensored Qwen4 accepted both orders twice. UD Qwen4 and UD Glimmer each produced one order-sensitive patch. [December trial details](testing/milestone-3.md) · [Six December audits](testing/milestone-3.json)
+In a separate event-order probe, OpenUncensored Qwen4 accepted both orders twice. GSQ-RCO, UD Qwen4 and UD Glimmer each produced one order-sensitive patch. [December trial details](testing/milestone-3.md) · [Six December audits](testing/milestone-3.json)
 
 ## Multi-file CLI repair
 

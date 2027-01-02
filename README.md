@@ -6,19 +6,17 @@ We give Hermes a coding request and a fresh Gitea repository. A pass means we ca
 
 ## Top three on the Tesla P100
 
-**OpenUncensored Qwen4 finished five of seven assignments fastest.** It took 7m 42s to repair a roster tool and handle three more requests on the same PR. Both Glimmer builds took over 20 minutes. For C#, GSQ-RCO Glimmer finished almost six minutes ahead of Qwen4.
+**GSQ-RCO Glimmer delivered all 12 PRs. OpenUncensored Qwen4 was faster.** For unattended work we’d start with GSQ-RCO. For quick iteration with a reviewer available, Qwen4 finished five of the first seven assignments fastest and had the lowest local mean on both longer projects.
 
-| Model and GGUF | Passed | Total time | Peak VRAM | Peak host RAM |
-| --- | ---: | ---: | ---: | ---: |
-| **1. OpenUncensored Qwen4 35B A3B IQ2_M** | 7/7 | 57m 49s | 13.12 GiB | 10.28 GiB |
-| **2. Muse Glimmer 1.5 30B GSQ-RCO IQ3_XXS** | 7/7 | 80m 19s | 10.28 GiB | 10.92 GiB |
-| **3. AtomicChat Muse Glimmer 1.5 30B IQ3_XXS** | 7/7 | 86m 16s | 10.86 GiB | 10.28 GiB |
+| Model and GGUF | PRs delivered | Seven assignments | Billing | Scanner | Peak VRAM | Peak host RAM |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| **1. Muse Glimmer 1.5 30B GSQ-RCO IQ3_XXS** | 12/12 | 80m 19s | 3/3 | 2/2 | 10.28 GiB | 10.92 GiB |
+| **2. OpenUncensored Qwen4 35B A3B IQ2_M** | 11/12 | 57m 49s | 2/3 | 2/2 | 13.12 GiB | 10.28 GiB |
+| **3. AtomicChat Muse Glimmer 1.5 30B IQ3_XXS** | 10/12 | 86m 16s | 2/3 | 1/2 | 10.86 GiB | 10.28 GiB |
 
-- **For speed**, start with Qwen4 if you have spare system RAM. Its 23.77 GiB file ran across the GPU and CPU.
-- **For less GPU memory use**, choose GSQ-RCO Glimmer. It also finished the Docker service and C# assignments fastest. We used standard llama.cpp without Strata steering.
-- **For a smaller download**, AtomicChat’s 10.38 GiB file passed every assignment, including the full PR revision sequence.
+All three passed the first seven assignments once. We rank these January builds by complete workflows across those seven plus three billing attempts and two scanner attempts. That’s nine distinct projects. The time column covers only the first seven. [All ten Glimmer attempts](testing/glimmer-milestones.md) · [All five Qwen4 attempts](testing/openq-milestones.md)
 
-January 1, 2027 · Focused Hermes 1.0.8 · llama.cpp b13449 · 65,536-token context. We order local models by passes, then total graded time. VRAM was sampled about every 15 seconds. Host RAM includes charged file cache. Times exclude model loading. Each file had one attempt per project, so differences in timing need repeat runs.
+January 1–2, 2027 · Focused Hermes 1.0.8 · llama.cpp b13449 · 65,536-token context. We sampled VRAM about every 15 seconds. Host peaks include charged file cache. Qwen4’s 23.77 GiB file ran across GPU and CPU. GSQ-RCO ran without Strata steering. Times exclude model loading.
 
 [Exact model downloads and all five local results](MODELS.md#seven-project-comparison) · [December Codex reference](testing/milestone-1.md) · [Original 28 configurations](MODELS.md#original-28-tested-configurations)
 
@@ -28,11 +26,11 @@ The agent had to open an upstream issue, work on a fork, add a regression test, 
 
 ## Longer projects
 
-**OpenUncensored Qwen4 delivered 2/3 billing changes and 2/2 scanner repairs.** It averaged 24m 36s on billing and 9m 11.5s on scanner work, fastest locally on both. One billing PR charged $4.99 for free shipping even though its own tests passed. Its final revision never reached the PR.
+GSQ-RCO averaged **31m 51s on billing** and **16m 51s on scanner repairs**. It calculated the large order correctly before the precision reminder every time. Its tests caught 12/12 scanner faults but missed all six rounding errors we injected into copies of its billing PRs. Keep independent money checks even when the agent’s tests pass.
 
-For scanner test coverage, the earlier UD Glimmer build caught 12/12 injected faults across two attempts. OpenUncensored Qwen4 caught 9/12. The two Glimmer files in the top three still need these longer trials.
+OpenUncensored Qwen4 averaged **24m 36s** and **9m 12s** respectively. One PR charged $4.99 for free shipping. AtomicChat left two working drafts unpublished. Both count as missed deliveries.
 
-[Compare longer projects side by side](MODELS.md#longer-projects) · [Five Qwen4 attempts and failure details](testing/openq-milestones.md)
+[Compare timings, memory and fault detection](MODELS.md#longer-projects) · [Review the ten Glimmer audits](testing/glimmer-milestones.json)
 
 ## Run the two services
 
